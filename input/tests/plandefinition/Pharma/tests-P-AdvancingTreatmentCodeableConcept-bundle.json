@@ -178,7 +178,7 @@
   }, {
     "resource": {
       "resourceType": "MedicationRequest",
-      "id": "medicationrequest-P-AdvancingTreatmentCodeableConcept-1",
+      "id": "medicationrequest-P-AdvancingTreatmentCodeableConcept-2",
       "status": "completed",
       "intent": "order",
       "medicationReference": {
@@ -195,7 +195,7 @@
     },
     "request": {
       "method": "PUT",
-      "url": "MedicationRequest/medicationrequest-P-AdvancingTreatmentCodeableConcept-1"
+      "url": "MedicationRequest/medicationrequest-P-AdvancingTreatmentCodeableConcept-2"
     }
   }, {
     "resource": {
@@ -231,7 +231,7 @@
           "code": "1011750",
           "display": "aliskiren 300 MG / hydrochlorothiazide 12.5 MG Oral Tablet"
         } ],
-        "text": "acetaminophen 300 MG / oxycodone hydrochloride 10 MG Oral Tablet"
+        "text": "aliskiren 300 MG / hydrochlorothiazide 12.5 MG Oral Tablet"
       },
       "subject": {
         "reference": "Patient/P-AdvancingTreatmentCodeableConcept"

@@ -137,7 +137,7 @@
   }, {
     "resource": {
       "resourceType": "Observation",
-      "id": "observation-NPI-AlcoholModerationReminder-10",
+      "id": "observation-NPI-BPGoalInProgress-10",
       "extension": [ {
         "url": "http://hl7.org/fhir/us/vitals/StructureDefinition/MeasurementSettingExt",
         "valueCoding": {
@@ -162,7 +162,7 @@
         "text": "Blood Pressure"
       },
       "subject": {
-        "reference": "Patient/NPI-AlcoholModerationReminder"
+        "reference": "Patient/NPI-BPGoalInProgress"
       },
       "effectiveDateTime": "2023-10-26T15:16:21-05:00",
       "note": [ {
@@ -202,12 +202,12 @@
     },
     "request": {
       "method": "PUT",
-      "url": "Observation/observation-NPI-AlcoholModerationReminder-10"
+      "url": "Observation/observation-NPI-BPGoalInProgress-10"
     }
   }, {
     "resource": {
       "resourceType": "Observation",
-      "id": "observation-NPI-AlcoholModerationReminder-11",
+      "id": "observation-NPI-BPGoalInProgress-11",
       "extension": [ {
         "url": "http://hl7.org/fhir/us/vitals/StructureDefinition/MeasurementSettingExt",
         "valueCoding": {
@@ -232,7 +232,7 @@
         "text": "Blood Pressure"
       },
       "subject": {
-        "reference": "Patient/NPI-AlcoholModerationReminder"
+        "reference": "Patient/NPI-BPGoalInProgress"
       },
       "effectiveDateTime": "2023-11-04T15:16:21-05:00",
       "note": [ {
@@ -272,12 +272,12 @@
     },
     "request": {
       "method": "PUT",
-      "url": "Observation/observation-NPI-AlcoholModerationReminder-11"
+      "url": "Observation/observation-NPI-BPGoalInProgress-11"
     }
   }, {
     "resource": {
       "resourceType": "Observation",
-      "id": "observation-NPI-AlcoholModerationReminder-12",
+      "id": "observation-NPI-BPGoalInProgress-12",
       "extension": [ {
         "url": "http://hl7.org/fhir/us/vitals/StructureDefinition/MeasurementSettingExt",
         "valueCoding": {
@@ -302,7 +302,7 @@
         "text": "Blood Pressure"
       },
       "subject": {
-        "reference": "Patient/NPI-AlcoholModerationReminder"
+        "reference": "Patient/NPI-BPGoalInProgress"
       },
       "effectiveDateTime": "2023-11-12T15:16:21-05:00",
       "note": [ {
@@ -342,12 +342,12 @@
     },
     "request": {
       "method": "PUT",
-      "url": "Observation/observation-NPI-AlcoholModerationReminder-12"
+      "url": "Observation/observation-NPI-BPGoalInProgress-12"
     }
   }, {
     "resource": {
       "resourceType": "Observation",
-      "id": "observation-NPI-AlcoholModerationReminder-13",
+      "id": "observation-NPI-BPGoalInProgress-13",
       "extension": [ {
         "url": "http://hl7.org/fhir/us/vitals/StructureDefinition/MeasurementSettingExt",
         "valueCoding": {
@@ -372,7 +372,7 @@
         "text": "Blood Pressure"
       },
       "subject": {
-        "reference": "Patient/NPI-AlcoholModerationReminder"
+        "reference": "Patient/NPI-BPGoalInProgress"
       },
       "effectiveDateTime": "2023-11-17T15:16:21-05:00",
       "note": [ {
@@ -412,7 +412,7 @@
     },
     "request": {
       "method": "PUT",
-      "url": "Observation/observation-NPI-AlcoholModerationReminder-13"
+      "url": "Observation/observation-NPI-BPGoalInProgress-13"
     }
   }, {
     "resource": {
@@ -907,7 +907,7 @@
   }, {
     "resource": {
       "resourceType": "Observation",
-      "id": "observation-NPI-AlcoholModerationReminder-9",
+      "id": "observation-NPI-BPGoalInProgress-9",
       "extension": [ {
         "url": "http://hl7.org/fhir/us/vitals/StructureDefinition/MeasurementSettingExt",
         "valueCoding": {
@@ -932,7 +932,7 @@
         "text": "Blood Pressure"
       },
       "subject": {
-        "reference": "Patient/NPI-AlcoholModerationReminder"
+        "reference": "Patient/NPI-BPGoalInProgress"
       },
       "effectiveDateTime": "2023-10-13T15:16:21-05:00",
       "note": [ {
@@ -972,7 +972,7 @@
     },
     "request": {
       "method": "PUT",
-      "url": "Observation/observation-NPI-AlcoholModerationReminder-9"
+      "url": "Observation/observation-NPI-BPGoalInProgress-9"
     }
   }, {
     "resource": {

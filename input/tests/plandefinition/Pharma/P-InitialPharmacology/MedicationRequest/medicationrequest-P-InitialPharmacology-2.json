@@ -1,6 +1,6 @@
 {
   "resourceType": "MedicationRequest",
-  "id": "medicationrequest-P-InitialPharmacology-1",
+  "id": "medicationrequest-P-InitialPharmacology-2",
   "note": [
     {
       "text": "Completed Request"

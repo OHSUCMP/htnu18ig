@@ -1,6 +1,6 @@
 {
   "resourceType": "MedicationRequest",
-  "id": "medicationrequest-P-InitialPharmacology-3",
+  "id": "medicationrequest-P-InitialPharmacology-4",
   "note": [
     {
       "text": "Active Request for Medication using CodeableConcept - Not an Antihypertensive"

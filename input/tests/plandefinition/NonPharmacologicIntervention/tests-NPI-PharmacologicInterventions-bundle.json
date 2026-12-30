@@ -178,7 +178,7 @@
   }, {
     "resource": {
       "resourceType": "MedicationRequest",
-      "id": "medicationrequest-NPI-PharmacologicInterventions-1",
+      "id": "medicationrequest-NPI-PharmacologicInterventions-2",
       "status": "completed",
       "intent": "order",
       "medicationReference": {
@@ -195,7 +195,7 @@
     },
     "request": {
       "method": "PUT",
-      "url": "MedicationRequest/medicationrequest-NPI-PharmacologicInterventions-1"
+      "url": "MedicationRequest/medicationrequest-NPI-PharmacologicInterventions-2"
     }
   }, {
     "resource": {

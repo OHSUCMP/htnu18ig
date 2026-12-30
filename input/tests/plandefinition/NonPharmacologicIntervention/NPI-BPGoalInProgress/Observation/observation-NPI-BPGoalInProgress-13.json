@@ -1,6 +1,6 @@
 {
   "resourceType": "Observation",
-  "id": "observation-NPI-AlcoholModerationReminder-13",
+  "id": "observation-NPI-BPGoalInProgress-13",
   "status": "final",
   "note": [
     {
@@ -38,7 +38,7 @@
     "text": "Blood Pressure"
   },
   "subject": {
-    "reference": "Patient/NPI-AlcoholModerationReminder"
+    "reference": "Patient/NPI-BPGoalInProgress"
   },
   "effectiveDateTime": "2023-11-17T15:16:21-05:00",
   "component": [
