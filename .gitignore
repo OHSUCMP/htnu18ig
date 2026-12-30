@@ -36,3 +36,8 @@ Thumbs.db
 /input/tests/**/*PHI*
 
 bundles/
+
+# IG Publisher caches #
+#######################
+/input-cache/txcache/
+/input-cache/schemas/
