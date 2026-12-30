@@ -49,6 +49,6 @@
     "reference": "Patient/NPI-SetBPGoalMissingGoal"
   },
   "onsetDateTime": "2021-01-03T19:02:10-04:00",
-  "abatementDateTime": "2021-09-23T17:04:12",
+  "abatementDateTime": "2021-09-23T17:04:12-04:00",
   "recordedDate": "2021-01-03T19:02:10-04:00"
 }
