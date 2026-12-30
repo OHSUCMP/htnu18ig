@@ -6,6 +6,7 @@
     "resource": {
       "resourceType": "AdverseEvent",
       "id": "adverseevent-AE-Excluded-1",
+      "actuality": "actual",
       "event": {
         "coding": [ {
           "system": "http://hl7.org/fhir/sid/icd-10-cm",
@@ -21,7 +22,7 @@
       "detected": "2023-10-09T07:25:02-07:00",
       "recordedDate": "2023-10-09T13:16:21-07:00",
       "resultingCondition": [ {
-        "reference": "Condition/condition-AE-TreatedAdverseEvent-2"
+        "reference": "Condition/condition-AE-Excluded-2"
       } ],
       "outcome": {
         "coding": [ {

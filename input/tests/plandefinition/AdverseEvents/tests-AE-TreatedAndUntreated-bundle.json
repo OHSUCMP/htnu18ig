@@ -6,6 +6,7 @@
     "resource": {
       "resourceType": "AdverseEvent",
       "id": "adverseevent-AE-TreatedAndUntreated-1",
+      "actuality": "actual",
       "event": {
         "coding": [ {
           "system": "http://hl7.org/fhir/sid/icd-10-cm",
@@ -42,6 +43,7 @@
     "resource": {
       "resourceType": "AdverseEvent",
       "id": "adverseevent-AE-TreatedAndUntreated-2",
+      "actuality": "actual",
       "event": {
         "coding": [ {
           "system": "http://snomed.info/sct",

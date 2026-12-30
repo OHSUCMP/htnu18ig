@@ -6,6 +6,7 @@
     "resource": {
       "resourceType": "AdverseEvent",
       "id": "adverseevent-AE-UntreatedAdverseEvent-1",
+      "actuality": "actual",
       "event": {
         "coding": [ {
           "system": "http://hl7.org/fhir/sid/icd-10-cm",
@@ -42,6 +43,7 @@
     "resource": {
       "resourceType": "AdverseEvent",
       "id": "adverseevent-AE-UntreatedAdverseEvent-2",
+      "actuality": "actual",
       "event": {
         "coding": [ {
           "system": "https://coach.ohsu.edu",
