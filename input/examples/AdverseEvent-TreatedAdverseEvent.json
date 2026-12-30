@@ -1,6 +1,7 @@
 {
   "resourceType": "AdverseEvent",
   "id": "example-TreatedAdverseEvent",
+  "actuality": "actual",
   "subject": {
     "reference": "Patient/12345"
   },
