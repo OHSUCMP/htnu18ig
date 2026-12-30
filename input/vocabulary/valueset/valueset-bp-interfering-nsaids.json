@@ -1,0 +1,4033 @@
+{
+  "resourceType": "ValueSet",
+  "id": "bp-interfering-nsaids",
+  "url": "http://fhir.org/guides/ohsuhypertensionig/ValueSet/bp-interfering-nsaids",
+  "version": "20261229",
+  "name": "NonsteroidalAntiInflammatoryDrugs",
+  "title": "Nonsteroidal Anti-Inflammatory Drugs",
+  "status": "draft",
+  "date": "2026-12-29",
+  "publisher": "Oregon Health and Science University (OHSU)",
+  "description": "Oral drug products in RxNorm containing an ingredient in ATC class(es) M01A, obtained from the NLM RxClass and RxNav APIs. Combination products are included in the value set of each class they contain. Excluded ingredients: glucosamine, chondroitin sulfates, diacetylrhein, oxaceprol, orgotein. This is a point-in-time expansion and should be regenerated periodically.",
+  "expansion": {
+    "timestamp": "2026-12-29T00:00:00-08:00",
+    "total": 669,
+    "offset": 0,
+    "contains": [
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "103161",
+        "display": "tolmetin 400 MG Oral Capsule [Tolectin DS]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1049589",
+        "display": "ibuprofen 400 MG / oxycodone hydrochloride 5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "105833",
+        "display": "fenbufen 300 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "105834",
+        "display": "fenbufen 300 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "105899",
+        "display": "naproxen 500 MG Oral Tablet [Naprosyn]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "105918",
+        "display": "naproxen 250 MG Delayed Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "105925",
+        "display": "phenylbutazone 200 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "105929",
+        "display": "piroxicam 10 MG Oral Capsule [Feldene]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "105930",
+        "display": "piroxicam 20 MG Oral Capsule [Feldene]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "105949",
+        "display": "acemetacin 60 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "105953",
+        "display": "nabumetone 100 MG/ML Oral Suspension"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "105954",
+        "display": "tenoxicam 20 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "107313",
+        "display": "phenylbutazone 100 MG Delayed Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1091876",
+        "display": "meloxicam 0.5 MG/ML Oral Suspension"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1091878",
+        "display": "meloxicam Oral Suspension [Metacam]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1091879",
+        "display": "meloxicam 0.5 MG/ML Oral Suspension [Metacam]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1092195",
+        "display": "meloxicam 1.5 MG/ML Oral Suspension [Metacam]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1100064",
+        "display": "famotidine / ibuprofen Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1100066",
+        "display": "famotidine 26.6 MG / ibuprofen 800 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1100069",
+        "display": "famotidine / ibuprofen Oral Tablet [Duexis]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1100070",
+        "display": "famotidine 26.6 MG / ibuprofen 800 MG Oral Tablet [Duexis]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1101918",
+        "display": "ibuprofen Oral Tablet [Counteract IB]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1101919",
+        "display": "ibuprofen 200 MG Oral Tablet [Counteract IB]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1112231",
+        "display": "naproxen sodium 220 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1112232",
+        "display": "naproxen Oral Capsule [Aleve]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1112233",
+        "display": "naproxen sodium 220 MG Oral Capsule [Aleve]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1116320",
+        "display": "24 HR naproxen 375 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1116331",
+        "display": "24 HR naproxen 375 MG Extended Release Oral Tablet [Naprelan]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1116339",
+        "display": "24 HR naproxen 500 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1116341",
+        "display": "24 HR naproxen 500 MG Extended Release Oral Tablet [Naprelan]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1116349",
+        "display": "24 HR naproxen 750 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1116351",
+        "display": "24 HR naproxen 750 MG Extended Release Oral Tablet [Naprelan]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1151144",
+        "display": "diclofenac / misoprostol Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1151145",
+        "display": "diclofenac / misoprostol Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1151152",
+        "display": "diclofenac Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1151153",
+        "display": "diclofenac Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1151552",
+        "display": "acetaminophen / ibuprofen Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1151553",
+        "display": "acetaminophen / ibuprofen Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1151578",
+        "display": "acetaminophen / naproxen Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1151579",
+        "display": "acetaminophen / naproxen Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1152222",
+        "display": "diphenhydramine / ibuprofen Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1152223",
+        "display": "diphenhydramine / ibuprofen Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1153253",
+        "display": "benzydamine Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1154020",
+        "display": "apazone Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1154021",
+        "display": "apazone Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1154544",
+        "display": "dexketoprofen Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1154545",
+        "display": "dexketoprofen Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1154776",
+        "display": "chlorpheniramine / ibuprofen / pseudoephedrine Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1154777",
+        "display": "chlorpheniramine / ibuprofen / pseudoephedrine Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1154818",
+        "display": "codeine / ibuprofen Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1154819",
+        "display": "codeine / ibuprofen Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1156277",
+        "display": "ibuprofen Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1156278",
+        "display": "ibuprofen Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1156905",
+        "display": "indomethacin Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1156906",
+        "display": "indomethacin Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1157003",
+        "display": "naproxen / pseudoephedrine Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1157004",
+        "display": "naproxen / pseudoephedrine Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1157005",
+        "display": "naproxen / sumatriptan Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1157512",
+        "display": "naproxen / sumatriptan Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1157517",
+        "display": "naproxen Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1157518",
+        "display": "naproxen Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1157578",
+        "display": "phenylbutazone Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1157580",
+        "display": "phenylbutazone Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1157646",
+        "display": "tolmetin Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1157647",
+        "display": "tolmetin Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1157924",
+        "display": "etodolac Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1157925",
+        "display": "etodolac Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1157978",
+        "display": "rofecoxib Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1157979",
+        "display": "rofecoxib Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1158379",
+        "display": "nabumetone Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1158380",
+        "display": "nabumetone Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1158493",
+        "display": "famotidine / ibuprofen Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1158692",
+        "display": "niflumic acid Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1159018",
+        "display": "famotidine / ibuprofen Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1159045",
+        "display": "fenoprofen Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1159046",
+        "display": "fenoprofen Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1159197",
+        "display": "mefenamate Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1159198",
+        "display": "mefenamate Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1159304",
+        "display": "piroxicam Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1159305",
+        "display": "piroxicam Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1160122",
+        "display": "oxaprozin Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1160123",
+        "display": "oxaprozin Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1160961",
+        "display": "ketoprofen Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1160962",
+        "display": "ketoprofen Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1160969",
+        "display": "ketorolac Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1160970",
+        "display": "ketorolac Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1161223",
+        "display": "celecoxib Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1161224",
+        "display": "celecoxib Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1161453",
+        "display": "flurbiprofen Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1161454",
+        "display": "flurbiprofen Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1161492",
+        "display": "tenoxicam Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1161493",
+        "display": "tenoxicam Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1162738",
+        "display": "tolfenamic acid Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1162739",
+        "display": "tolfenamic acid Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1162788",
+        "display": "hydrocodone / ibuprofen Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1162789",
+        "display": "hydrocodone / ibuprofen Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1163018",
+        "display": "sulindac Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1163019",
+        "display": "sulindac Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1163187",
+        "display": "etoricoxib Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1163188",
+        "display": "etoricoxib Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1163663",
+        "display": "aceclofenac Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1163664",
+        "display": "aceclofenac Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1163668",
+        "display": "acemetacin Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1163669",
+        "display": "acemetacin Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1163812",
+        "display": "fenbufen Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1163813",
+        "display": "fenbufen Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1163866",
+        "display": "lornoxicam Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1163867",
+        "display": "lornoxicam Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1163986",
+        "display": "valdecoxib Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1163987",
+        "display": "valdecoxib Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1164523",
+        "display": "esomeprazole / naproxen Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1164524",
+        "display": "esomeprazole / naproxen Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1165305",
+        "display": "ibuprofen / oxycodone Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1165306",
+        "display": "ibuprofen / oxycodone Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1165307",
+        "display": "ibuprofen / phenylephrine Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1165308",
+        "display": "ibuprofen / phenylephrine Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1165310",
+        "display": "ibuprofen / pseudoephedrine Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1165311",
+        "display": "ibuprofen / pseudoephedrine Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1165678",
+        "display": "meloxicam Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1165679",
+        "display": "meloxicam Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1166198",
+        "display": "Celebrex Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1166199",
+        "display": "Celebrex Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1166407",
+        "display": "Duexis Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1166408",
+        "display": "Duexis Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1166491",
+        "display": "Fenopron Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1166492",
+        "display": "Fenopron Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1166575",
+        "display": "Ibu Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1166576",
+        "display": "Ibu Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1166579",
+        "display": "Ibudone Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1166582",
+        "display": "Ibudone Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1166591",
+        "display": "Ibuprohm Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1166592",
+        "display": "Ibuprohm Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1168832",
+        "display": "Daypro Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1168833",
+        "display": "Daypro Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1169834",
+        "display": "Genpril Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1169835",
+        "display": "Genpril Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1170617",
+        "display": "Addaprin Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1170618",
+        "display": "Addaprin Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1171346",
+        "display": "Advil Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1171432",
+        "display": "Arthrotec Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1171435",
+        "display": "Arthrotec Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1171662",
+        "display": "Counteract IB Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1171663",
+        "display": "Counteract IB Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1172038",
+        "display": "Advil Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1172293",
+        "display": "Cambia Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1172730",
+        "display": "Indocin Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1174929",
+        "display": "Anaprox Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1174930",
+        "display": "Anaprox Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1175502",
+        "display": "Aleve Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1175503",
+        "display": "Aleve Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1176007",
+        "display": "Feldene Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1176009",
+        "display": "Feldene Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1176384",
+        "display": "Cataflam Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1176385",
+        "display": "Cataflam Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1176829",
+        "display": "Ansaid Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1176830",
+        "display": "Ansaid Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1177968",
+        "display": "Tolectin 600 Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1177969",
+        "display": "Tolectin DS Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1177970",
+        "display": "Tolectin DS Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1178232",
+        "display": "Pributazone Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1178233",
+        "display": "Pributazone Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1178732",
+        "display": "Nalfon Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1178733",
+        "display": "Nalfon Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1178761",
+        "display": "Naprelan Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1178762",
+        "display": "Naprelan Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1179114",
+        "display": "Tolectin 600 Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1179157",
+        "display": "Lodine Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1179158",
+        "display": "Lodine Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1179304",
+        "display": "Naprosyn Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1179305",
+        "display": "Naprosyn Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1179685",
+        "display": "Treximet Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1179686",
+        "display": "Treximet Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1180091",
+        "display": "Relafen Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1180092",
+        "display": "Relafen Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1181062",
+        "display": "Mobic Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1181063",
+        "display": "Mobic Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1181342",
+        "display": "Reprexain Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1181345",
+        "display": "Reprexain Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1182818",
+        "display": "Motrin Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1182819",
+        "display": "Motrin PM Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1182820",
+        "display": "Motrin PM Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1182821",
+        "display": "Motrin Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1184538",
+        "display": "Orudis Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1184539",
+        "display": "Orudis Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1185046",
+        "display": "Metacam Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1185399",
+        "display": "Samson 8 Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1185400",
+        "display": "Samson 8 Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1186574",
+        "display": "Vicoprofen Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1186575",
+        "display": "Vicoprofen Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1186604",
+        "display": "Vimovo Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1186607",
+        "display": "Vimovo Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1187666",
+        "display": "Zipsor Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1187667",
+        "display": "Zipsor Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1187794",
+        "display": "Wal-Profen Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1187795",
+        "display": "Wal-Profen Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1187796",
+        "display": "Wal-Proxen Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1187797",
+        "display": "Wal-Proxen Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1234844",
+        "display": "diclofenac sodium 25 MG Delayed Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1234853",
+        "display": "diclofenac sodium 50 MG Delayed Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1292465",
+        "display": "phenylbutazone 0.1 MG/MG Oral Powder"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1292468",
+        "display": "phenylbutazone Oral Powder [Equizone]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1292469",
+        "display": "Equizone Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1292470",
+        "display": "phenylbutazone 0.1 MG/MG Oral Powder [Equizone]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1297390",
+        "display": "chlorpheniramine maleate 2 MG / ibuprofen 200 MG / pseudoephedrine hydrochloride 30 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1299018",
+        "display": "ibuprofen 200 MG / pseudoephedrine hydrochloride 30 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1299021",
+        "display": "ibuprofen 200 MG / pseudoephedrine hydrochloride 30 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1300264",
+        "display": "ibuprofen Oral Tablet [Proprinal]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1300265",
+        "display": "Proprinal Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1300266",
+        "display": "Proprinal Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1300267",
+        "display": "ibuprofen 200 MG Oral Tablet [Proprinal]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1310487",
+        "display": "ibuprofen 20 MG/ML / pseudoephedrine hydrochloride 3 MG/ML Oral Suspension"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1310499",
+        "display": "chlorpheniramine / ibuprofen / phenylephrine Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1310500",
+        "display": "chlorpheniramine / ibuprofen / phenylephrine Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1310501",
+        "display": "chlorpheniramine / ibuprofen / phenylephrine Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1310503",
+        "display": "chlorpheniramine maleate 4 MG / ibuprofen 200 MG / phenylephrine hydrochloride 10 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1359105",
+        "display": "diclofenac sodium 75 MG / misoprostol 0.2 MG Delayed Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1359107",
+        "display": "diclofenac sodium 50 MG / misoprostol 0.2 MG Delayed Release Oral Tablet [Arthrotec]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1359109",
+        "display": "diclofenac sodium 75 MG / misoprostol 0.2 MG Delayed Release Oral Tablet [Arthrotec]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1367426",
+        "display": "12 HR naproxen sodium 220 MG / pseudoephedrine hydrochloride 120 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1369775",
+        "display": "ibuprofen 200 MG / phenylephrine hydrochloride 10 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1439979",
+        "display": "meloxicam Oral Suspension [Meloxidyl]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1439981",
+        "display": "Meloxidyl Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1439982",
+        "display": "meloxicam 1.5 MG/ML Oral Suspension [Meloxidyl]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1442116",
+        "display": "diclofenac 18 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1442119",
+        "display": "diclofenac Oral Capsule [Zorvolex]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1442120",
+        "display": "Zorvolex Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1442121",
+        "display": "Zorvolex Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1442122",
+        "display": "diclofenac 18 MG Oral Capsule [Zorvolex]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1442128",
+        "display": "diclofenac 35 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1442130",
+        "display": "diclofenac 35 MG Oral Capsule [Zorvolex]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1487276",
+        "display": "phenylbutazone Oral Tablet [Vetribute]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1487277",
+        "display": "Vetribute Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1487278",
+        "display": "Vetribute Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1487279",
+        "display": "phenylbutazone 1000 MG Oral Tablet [Vetribute]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1490727",
+        "display": "indomethacin 20 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1491524",
+        "display": "indomethacin Oral Capsule [Tivorbex]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1491525",
+        "display": "Tivorbex Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1491526",
+        "display": "Tivorbex Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1491527",
+        "display": "indomethacin 20 MG Oral Capsule [Tivorbex]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1491529",
+        "display": "indomethacin 40 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1491531",
+        "display": "indomethacin 40 MG Oral Capsule [Tivorbex]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "152544",
+        "display": "aceclofenac 100 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "152695",
+        "display": "meloxicam 15 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "152697",
+        "display": "meloxicam 7.5 MG Oral Tablet [Mobic]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "152698",
+        "display": "meloxicam 15 MG Oral Tablet [Mobic]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "153008",
+        "display": "ibuprofen 200 MG Oral Tablet [Advil]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "153522",
+        "display": "tolfenamic acid 200 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1550953",
+        "display": "diphenhydramine / naproxen Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1550954",
+        "display": "diphenhydramine / naproxen Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1550955",
+        "display": "diphenhydramine / naproxen Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1550957",
+        "display": "diphenhydramine hydrochloride 25 MG / naproxen sodium 220 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1550960",
+        "display": "diphenhydramine / naproxen Oral Tablet [Aleve PM]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1550961",
+        "display": "Aleve PM Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1550962",
+        "display": "Aleve PM Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1550963",
+        "display": "diphenhydramine hydrochloride 25 MG / naproxen sodium 220 MG Oral Tablet [Aleve PM]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1608797",
+        "display": "naproxen 200 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1648916",
+        "display": "meloxicam Oral Suspension [Loxicom]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1648918",
+        "display": "Loxicom Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1648919",
+        "display": "meloxicam 1.5 MG/ML Oral Suspension [Loxicom]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1649011",
+        "display": "meloxicam Oral Suspension [Ostilox]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1649013",
+        "display": "Ostilox Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1649014",
+        "display": "meloxicam 1.5 MG/ML Oral Suspension [Ostilox]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1722349",
+        "display": "meloxicam 5 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1722352",
+        "display": "meloxicam Oral Capsule [Vivlodex]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1722353",
+        "display": "Vivlodex Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1722354",
+        "display": "Vivlodex Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1722355",
+        "display": "meloxicam 5 MG Oral Capsule [Vivlodex]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1722357",
+        "display": "meloxicam 10 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1722359",
+        "display": "meloxicam 10 MG Oral Capsule [Vivlodex]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1808539",
+        "display": "diclofenac / misoprostol Delayed Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1808541",
+        "display": "diclofenac / misoprostol Delayed Release Oral Tablet [Arthrotec]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1856554",
+        "display": "diclofenac Powder for Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1856557",
+        "display": "diclofenac Powder for Oral Solution [Cambia]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197684",
+        "display": "etodolac 200 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197685",
+        "display": "etodolac 300 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197686",
+        "display": "etodolac 400 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197694",
+        "display": "fenoprofen 200 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197695",
+        "display": "fenoprofen 300 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197724",
+        "display": "flurbiprofen 100 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197725",
+        "display": "flurbiprofen 50 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197803",
+        "display": "ibuprofen 20 MG/ML Oral Suspension"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197804",
+        "display": "ibuprofen 300 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197805",
+        "display": "ibuprofen 400 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197806",
+        "display": "ibuprofen 600 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197807",
+        "display": "ibuprofen 800 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197817",
+        "display": "indomethacin 25 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197818",
+        "display": "indomethacin 50 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197854",
+        "display": "ketoprofen 25 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197855",
+        "display": "ketoprofen 50 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197856",
+        "display": "ketoprofen 75 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "198012",
+        "display": "naproxen 375 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "198013",
+        "display": "naproxen 250 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "198014",
+        "display": "naproxen 500 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "198107",
+        "display": "piroxicam 10 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "198108",
+        "display": "piroxicam 20 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "198238",
+        "display": "sulindac 150 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "198239",
+        "display": "sulindac 200 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "198295",
+        "display": "tolmetin 200 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "198296",
+        "display": "tolmetin 400 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "198297",
+        "display": "tolmetin 600 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "198405",
+        "display": "ibuprofen 100 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "199169",
+        "display": "ketoprofen 12.5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "199279",
+        "display": "sulindac 100 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "199390",
+        "display": "etodolac 500 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "199559",
+        "display": "piroxicam 10 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "199560",
+        "display": "piroxicam 20 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "199740",
+        "display": "fenbufen 450 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "199749",
+        "display": "flurbiprofen 200 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "201126",
+        "display": "ibuprofen 200 MG Oral Tablet [Motrin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "204442",
+        "display": "ibuprofen 40 MG/ML Oral Suspension"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2047711",
+        "display": "amlodipine / celecoxib Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2047712",
+        "display": "amlodipine / celecoxib Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2047713",
+        "display": "amlodipine / celecoxib Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2047715",
+        "display": "amlodipine 2.5 MG / celecoxib 200 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2047716",
+        "display": "amlodipine 5 MG / celecoxib 200 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2047717",
+        "display": "amlodipine 10 MG / celecoxib 200 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2049590",
+        "display": "amlodipine / celecoxib Oral Tablet [Consensi]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2049591",
+        "display": "Consensi Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2049592",
+        "display": "Consensi Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2049593",
+        "display": "amlodipine 2.5 MG / celecoxib 200 MG Oral Tablet [Consensi]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "205322",
+        "display": "celecoxib 100 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "205323",
+        "display": "celecoxib 200 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "205626",
+        "display": "flurbiprofen 100 MG Oral Tablet [Ansaid]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "206812",
+        "display": "etodolac 400 MG Oral Tablet [Lodine]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "206878",
+        "display": "ibuprofen 20 MG/ML Oral Suspension [Advil]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "206886",
+        "display": "ibuprofen 200 MG Oral Tablet [Genpril]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "206905",
+        "display": "ibuprofen 400 MG Oral Tablet [Ibu]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "206913",
+        "display": "ibuprofen 600 MG Oral Tablet [Ibu]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "206917",
+        "display": "ibuprofen 800 MG Oral Tablet [Ibu]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "206958",
+        "display": "nabumetone 500 MG Oral Tablet [Relafen]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "206959",
+        "display": "nabumetone 750 MG Oral Tablet [Relafen]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "206971",
+        "display": "indomethacin 5 MG/ML Oral Suspension [Indocin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "206992",
+        "display": "ketoprofen 75 MG Oral Capsule [Orudis]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "207093",
+        "display": "naproxen 25 MG/ML Oral Suspension [Naprosyn]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "207243",
+        "display": "oxaprozin 600 MG Oral Tablet [Daypro]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "208048",
+        "display": "tolmetin 600 MG Oral Tablet [Tolectin 600]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2118579",
+        "display": "meloxicam Disintegrating Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2118580",
+        "display": "meloxicam Disintegrating Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2118581",
+        "display": "meloxicam 15 MG Disintegrating Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2118584",
+        "display": "meloxicam Disintegrating Oral Tablet [Qmiiz]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2118585",
+        "display": "Qmiiz Disintegrating Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2118586",
+        "display": "Qmiiz Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2118587",
+        "display": "Qmiiz Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2118588",
+        "display": "meloxicam 15 MG Disintegrating Oral Tablet [Qmiiz]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2118589",
+        "display": "meloxicam 7.5 MG Disintegrating Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2118591",
+        "display": "meloxicam 7.5 MG Disintegrating Oral Tablet [Qmiiz]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "213468",
+        "display": "celecoxib 100 MG Oral Capsule [Celebrex]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "213469",
+        "display": "celecoxib 200 MG Oral Capsule [Celebrex]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2200291",
+        "display": "nabumetone 1000 MG Oral Tablet [Relafen]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2266816",
+        "display": "amlodipine 10 MG / celecoxib 200 MG Oral Tablet [Consensi]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2266818",
+        "display": "amlodipine 5 MG / celecoxib 200 MG Oral Tablet [Consensi]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "227159",
+        "display": "ibuprofen 200 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2373453",
+        "display": "celecoxib Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2373454",
+        "display": "celecoxib 25 MG/ML Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2373457",
+        "display": "celecoxib Oral Solution [Elyxyb]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2373459",
+        "display": "Elyxyb Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2373460",
+        "display": "celecoxib 25 MG/ML Oral Solution [Elyxyb]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2387532",
+        "display": "acetaminophen 250 MG / ibuprofen 125 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "243762",
+        "display": "phenylbutazone 1000 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "245417",
+        "display": "ibuprofen 400 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "250085",
+        "display": "acetaminophen 25 MG/ML / ibuprofen 20 MG/ML Oral Suspension"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "250418",
+        "display": "ibuprofen 800 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "250469",
+        "display": "fenoprofen 300 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "250643",
+        "display": "apazone 300 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "250644",
+        "display": "apazone 600 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "251255",
+        "display": "indomethacin 25 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2584347",
+        "display": "Lofena Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2584348",
+        "display": "Lofena Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2584349",
+        "display": "diclofenac Oral Tablet [Lofena]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2584350",
+        "display": "diclofenac potassium 25 MG Oral Tablet [Lofena]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2588475",
+        "display": "celecoxib / tramadol Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2588476",
+        "display": "celecoxib / tramadol Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2588477",
+        "display": "celecoxib / tramadol Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2588478",
+        "display": "celecoxib 56 MG / tramadol hydrochloride 44 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2588481",
+        "display": "Seglentis Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2588482",
+        "display": "Seglentis Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2588483",
+        "display": "celecoxib / tramadol Oral Tablet [Seglentis]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2588484",
+        "display": "celecoxib 56 MG / tramadol hydrochloride 44 MG Oral Tablet [Seglentis]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2668161",
+        "display": "oxaprozin Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2668162",
+        "display": "oxaprozin 300 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2668165",
+        "display": "Coxanto Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2668166",
+        "display": "Coxanto Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2668167",
+        "display": "oxaprozin Oral Capsule [Coxanto]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2668168",
+        "display": "oxaprozin 300 MG Oral Capsule [Coxanto]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2673690",
+        "display": "ibuprofen Oral Capsule [Proprinal]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2673691",
+        "display": "ibuprofen 200 MG Oral Capsule [Proprinal]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2673861",
+        "display": "Kiprofen Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2673862",
+        "display": "Kiprofen Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2673863",
+        "display": "ketoprofen Oral Capsule [Kiprofen]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2673864",
+        "display": "ketoprofen 25 MG Oral Capsule [Kiprofen]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2675760",
+        "display": "acetaminophen 325 MG / ibuprofen 97.5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2675762",
+        "display": "Combogesic Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2675763",
+        "display": "Combogesic Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2675764",
+        "display": "acetaminophen / ibuprofen Oral Tablet [Combogesic]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2675765",
+        "display": "acetaminophen 325 MG / ibuprofen 97.5 MG Oral Tablet [Combogesic]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2699826",
+        "display": "fenoprofen Oral Capsule [Fenopron]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2699827",
+        "display": "fenoprofen 300 MG Oral Capsule [Fenopron]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2711786",
+        "display": "meloxicam / rizatriptan Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2711787",
+        "display": "meloxicam / rizatriptan Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2711788",
+        "display": "meloxicam / rizatriptan Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2711789",
+        "display": "meloxicam 20 MG / rizatriptan 10 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2711792",
+        "display": "Symbravo Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2711793",
+        "display": "Symbravo Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2711794",
+        "display": "meloxicam / rizatriptan Oral Tablet [Symbravo]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2711795",
+        "display": "meloxicam 20 MG / rizatriptan 10 MG Oral Tablet [Symbravo]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2712489",
+        "display": "Lurbipr Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2712490",
+        "display": "Lurbipr Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2712491",
+        "display": "flurbiprofen Oral Tablet [Lurbipr]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2712492",
+        "display": "flurbiprofen 100 MG Oral Tablet [Lurbipr]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2720352",
+        "display": "Lurbiro Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2720353",
+        "display": "Lurbiro Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2720354",
+        "display": "flurbiprofen Oral Tablet [Lurbiro]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2720355",
+        "display": "flurbiprofen 100 MG Oral Tablet [Lurbiro]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2721528",
+        "display": "celecoxib Oral Suspension"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2721529",
+        "display": "celecoxib 10 MG/ML Oral Suspension"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2721532",
+        "display": "Vyscoxa Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2721534",
+        "display": "celecoxib Oral Suspension [Vyscoxa]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2721535",
+        "display": "celecoxib 10 MG/ML Oral Suspension [Vyscoxa]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2730293",
+        "display": "Zybic Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2730295",
+        "display": "meloxicam Oral Suspension [Zybic]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2730296",
+        "display": "meloxicam 1.5 MG/ML Oral Suspension [Zybic]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2743009",
+        "display": "meloxicam 0.5 MG/ML Oral Suspension [Loxicom]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2744500",
+        "display": "dextromethorphan / guaifenesin / naproxen Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2744501",
+        "display": "dextromethorphan / guaifenesin / naproxen Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2744502",
+        "display": "dextromethorphan / guaifenesin / naproxen Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2744506",
+        "display": "12 HR dextromethorphan hydrobromide 30 MG / guaifenesin 600 MG / naproxen sodium 110 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2744977",
+        "display": "meloxicam 0.5 MG/ML Oral Suspension [Ostilox]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2749403",
+        "display": "acetaminophen 325 MG / naproxen sodium 110 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2753518",
+        "display": "diclofenac potassium 75 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "310245",
+        "display": "24 HR etodolac 400 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "310247",
+        "display": "24 HR etodolac 600 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "310291",
+        "display": "fenoprofen 600 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "310963",
+        "display": "ibuprofen 100 MG Chewable Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "310964",
+        "display": "ibuprofen 200 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "310965",
+        "display": "ibuprofen 200 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "310991",
+        "display": "indomethacin 5 MG/ML Oral Suspension"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "310992",
+        "display": "indomethacin 75 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "311486",
+        "display": "meloxicam 7.5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "311892",
+        "display": "nabumetone 500 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "311893",
+        "display": "nabumetone 750 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "311913",
+        "display": "naproxen 25 MG/ML Oral Suspension"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "311915",
+        "display": "naproxen 500 MG Delayed Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "312132",
+        "display": "oxaprozin 600 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "312391",
+        "display": "phenylbutazone 100 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "312392",
+        "display": "phenylbutazone 100 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "312841",
+        "display": "rofecoxib 12.5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "312842",
+        "display": "rofecoxib 2.5 MG/ML Oral Suspension"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "312843",
+        "display": "rofecoxib 5 MG/ML Oral Suspension"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "312844",
+        "display": "rofecoxib 50 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "314047",
+        "display": "ibuprofen 50 MG Chewable Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "314059",
+        "display": "24 HR ketoprofen 100 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "314210",
+        "display": "rofecoxib 25 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "349319",
+        "display": "valdecoxib 10 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "349321",
+        "display": "valdecoxib 20 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "349514",
+        "display": "celecoxib 400 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "351398",
+        "display": "fenoprofen 600 MG Oral Tablet [Nalfon]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "352314",
+        "display": "celecoxib 400 MG Oral Capsule [Celebrex]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "359500",
+        "display": "24 HR etodolac 500 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "359697",
+        "display": "24 HR ketoprofen 200 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "365861",
+        "display": "ibuprofen Oral Suspension [Advil]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "366222",
+        "display": "ketoprofen Oral Capsule [Orudis]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "366226",
+        "display": "fenoprofen Oral Capsule [Nalfon]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "366276",
+        "display": "piroxicam Oral Capsule [Feldene]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "366291",
+        "display": "tolmetin Oral Capsule [Tolectin DS]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "366443",
+        "display": "celecoxib Oral Capsule [Celebrex]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "367620",
+        "display": "etodolac Oral Tablet [Lodine]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "368154",
+        "display": "meloxicam Oral Tablet [Mobic]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "368308",
+        "display": "hydrocodone / ibuprofen Oral Tablet [Vicoprofen]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "368447",
+        "display": "naproxen Oral Tablet [Aleve]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "368641",
+        "display": "fenoprofen Oral Tablet [Nalfon]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "368765",
+        "display": "oxaprozin Oral Tablet [Daypro]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "368811",
+        "display": "nabumetone Oral Tablet [Relafen]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "368823",
+        "display": "ibuprofen Oral Tablet [Ibu]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "368840",
+        "display": "ibuprofen Oral Tablet [Genpril]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "369164",
+        "display": "diclofenac Oral Tablet [Cataflam]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "369289",
+        "display": "tolmetin Oral Tablet [Tolectin 600]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "369463",
+        "display": "flurbiprofen Oral Tablet [Ansaid]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "369974",
+        "display": "naproxen Extended Release Oral Tablet [Naprelan]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "370672",
+        "display": "ibuprofen Oral Suspension"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "370673",
+        "display": "ibuprofen Chewable Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "370674",
+        "display": "ibuprofen Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "370675",
+        "display": "ibuprofen Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "370676",
+        "display": "hydrocodone / ibuprofen Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "370677",
+        "display": "ibuprofen / pseudoephedrine Oral Suspension"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "370678",
+        "display": "ibuprofen / pseudoephedrine Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "370686",
+        "display": "indomethacin Oral Suspension"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "370687",
+        "display": "indomethacin Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "370689",
+        "display": "indomethacin Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "370739",
+        "display": "aceclofenac Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "370740",
+        "display": "acemetacin Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "370926",
+        "display": "apazone Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "370927",
+        "display": "apazone Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "371343",
+        "display": "celecoxib Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "371793",
+        "display": "diclofenac Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "371794",
+        "display": "diclofenac Delayed Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "371798",
+        "display": "diclofenac Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "371799",
+        "display": "diclofenac Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "372125",
+        "display": "etodolac Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "372126",
+        "display": "etodolac Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "372146",
+        "display": "fenbufen Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "372147",
+        "display": "fenbufen Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "372153",
+        "display": "fenoprofen Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "372154",
+        "display": "fenoprofen Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "372245",
+        "display": "flurbiprofen Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "372249",
+        "display": "flurbiprofen Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "372449",
+        "display": "ibuprofen Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "372451",
+        "display": "acetaminophen / ibuprofen Oral Suspension"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "372452",
+        "display": "acetaminophen / ibuprofen Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "372455",
+        "display": "codeine / ibuprofen Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "372456",
+        "display": "codeine / ibuprofen Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "372535",
+        "display": "ketoprofen Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "372536",
+        "display": "ketoprofen Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "372540",
+        "display": "ketoprofen Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "372547",
+        "display": "ketorolac Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "372754",
+        "display": "meloxicam Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "372976",
+        "display": "nabumetone Oral Suspension"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "373002",
+        "display": "naproxen Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "373004",
+        "display": "naproxen Oral Suspension"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "373005",
+        "display": "naproxen Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "373006",
+        "display": "naproxen Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "373008",
+        "display": "acetaminophen / naproxen Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "373009",
+        "display": "naproxen Delayed Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "373169",
+        "display": "oxaprozin Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "373356",
+        "display": "phenylbutazone Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "373357",
+        "display": "phenylbutazone Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "373358",
+        "display": "phenylbutazone Delayed Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "373485",
+        "display": "piroxicam Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "373486",
+        "display": "piroxicam Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "373693",
+        "display": "ibuprofen / pseudoephedrine Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "374003",
+        "display": "sulindac Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "374032",
+        "display": "tenoxicam Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "374155",
+        "display": "tolmetin Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "374157",
+        "display": "tolmetin Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "374618",
+        "display": "naproxen / pseudoephedrine Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "376352",
+        "display": "diclofenac Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "376431",
+        "display": "rofecoxib Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "378238",
+        "display": "phenylbutazone Oral Powder"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "378684",
+        "display": "nabumetone Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "378686",
+        "display": "valdecoxib Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "379117",
+        "display": "rofecoxib Oral Suspension"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "379169",
+        "display": "etodolac Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "380812",
+        "display": "ibuprofen Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "380813",
+        "display": "ibuprofen 300 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "385584",
+        "display": "tolfenamic acid Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "388087",
+        "display": "lornoxicam 8 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "388088",
+        "display": "lornoxicam 4 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "388519",
+        "display": "etoricoxib 60 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "388520",
+        "display": "etoricoxib 90 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "388521",
+        "display": "etoricoxib 120 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "389243",
+        "display": "dexketoprofen 25 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "392073",
+        "display": "indomethacin 75 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "392295",
+        "display": "fenbufen 200 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "392296",
+        "display": "fenbufen 600 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "392641",
+        "display": "nabumetone 2.5 MG/ML Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "393225",
+        "display": "diclofenac Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "393319",
+        "display": "lornoxicam Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "393348",
+        "display": "etoricoxib Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "393430",
+        "display": "dexketoprofen Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "393528",
+        "display": "nabumetone Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "401933",
+        "display": "valdecoxib 40 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "401976",
+        "display": "ibuprofen 300 MG / pseudoephedrine 45 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "405928",
+        "display": "chlorpheniramine / ibuprofen / pseudoephedrine Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "411846",
+        "display": "24 HR diclofenac sodium 100 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "411848",
+        "display": "24 HR diclofenac sodium 75 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "427726",
+        "display": "nabumetone 1000 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "430890",
+        "display": "celecoxib 200 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "438395",
+        "display": "celecoxib Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "438955",
+        "display": "diclofenac Delayed Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "446251",
+        "display": "meloxicam Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "483322",
+        "display": "ibuprofen / oxycodone Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "541712",
+        "display": "ibuprofen Oral Tablet [Samson 8]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "541713",
+        "display": "ibuprofen 800 MG Oral Tablet [Samson 8]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "544392",
+        "display": "ibuprofen Oral Suspension [Motrin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "544393",
+        "display": "ibuprofen 20 MG/ML Oral Suspension [Motrin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "597405",
+        "display": "meloxicam Oral Suspension"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "597406",
+        "display": "meloxicam 1.5 MG/ML Oral Suspension"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "603103",
+        "display": "naproxen 375 MG Delayed Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "606989",
+        "display": "ibuprofen Oral Capsule [Motrin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "606990",
+        "display": "ibuprofen 200 MG Oral Capsule [Motrin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "608792",
+        "display": "naproxen Delayed Release Oral Tablet [Naprosyn]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "608793",
+        "display": "naproxen 375 MG Delayed Release Oral Tablet [Naprosyn]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "618249",
+        "display": "mefenamate Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "618386",
+        "display": "mefenamate Oral Suspension"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "618388",
+        "display": "mefenamate Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "643059",
+        "display": "diphenhydramine / ibuprofen Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "643101",
+        "display": "ibuprofen Oral Tablet [Wal-Profen]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "643102",
+        "display": "ibuprofen 200 MG Oral Tablet [Wal-Profen]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "643132",
+        "display": "naproxen Oral Tablet [Wal-Proxen]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "644385",
+        "display": "ibuprofen Oral Capsule [Wal-Profen]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "644386",
+        "display": "ibuprofen 200 MG Oral Capsule [Wal-Profen]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "645634",
+        "display": "diphenhydramine / ibuprofen Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "686379",
+        "display": "celecoxib 50 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "686381",
+        "display": "celecoxib 50 MG Oral Capsule [Celebrex]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "724134",
+        "display": "hydrocodone / ibuprofen Oral Tablet [Reprexain]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "731528",
+        "display": "ibuprofen Chewable Tablet [Advil]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "731531",
+        "display": "ibuprofen 40 MG/ML Oral Suspension [Advil]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "731532",
+        "display": "ibuprofen Oral Capsule [Advil]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "731533",
+        "display": "ibuprofen 200 MG Oral Capsule [Advil]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "731535",
+        "display": "ibuprofen 100 MG Oral Tablet [Advil]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "731536",
+        "display": "ibuprofen 100 MG Chewable Tablet [Advil]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "758973",
+        "display": "hydrocodone / ibuprofen Oral Tablet [Ibudone]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "792241",
+        "display": "ibuprofen Chewable Tablet [Motrin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "792242",
+        "display": "ibuprofen 100 MG Chewable Tablet [Motrin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "794763",
+        "display": "naproxen / sumatriptan Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "794767",
+        "display": "naproxen / sumatriptan Oral Tablet [Treximet]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "829498",
+        "display": "mefenamic acid 10 MG/ML Oral Suspension"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "829500",
+        "display": "mefenamic acid 250 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "829613",
+        "display": "mefenamic acid 500 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "834022",
+        "display": "ketorolac tromethamine 10 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "835560",
+        "display": "naproxen 500 MG Delayed Release Oral Tablet [Naprosyn]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "849398",
+        "display": "naproxen sodium 275 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "849431",
+        "display": "naproxen sodium 550 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "849438",
+        "display": "naproxen sodium 550 MG Oral Tablet [Anaprox]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "849450",
+        "display": "naproxen sodium 500 MG / sumatriptan 85 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "849452",
+        "display": "naproxen sodium 500 MG / sumatriptan 85 MG Oral Tablet [Treximet]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "849574",
+        "display": "naproxen sodium 220 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "849728",
+        "display": "naproxen sodium 220 MG Oral Tablet [Aleve]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "849737",
+        "display": "naproxen sodium 220 MG Oral Tablet [Wal-Proxen]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "850423",
+        "display": "ibuprofen Oral Tablet [Ibuprohm]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "850424",
+        "display": "ibuprofen 200 MG Oral Tablet [Ibuprohm]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "854762",
+        "display": "ibuprofen 40 MG/ML Oral Suspension [Motrin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "855657",
+        "display": "24 HR diclofenac sodium 100 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "855664",
+        "display": "diclofenac sodium 25 MG Delayed Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "855906",
+        "display": "diclofenac sodium 50 MG Delayed Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "855926",
+        "display": "diclofenac sodium 75 MG Delayed Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "855942",
+        "display": "diclofenac potassium 50 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "855944",
+        "display": "diclofenac potassium 50 MG Oral Tablet [Cataflam]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "857689",
+        "display": "diclofenac sodium 0.25 MG/ML Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "857702",
+        "display": "diclofenac potassium 25 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "857706",
+        "display": "diclofenac sodium 50 MG / misoprostol 0.2 MG Delayed Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "857713",
+        "display": "diclofenac sodium 75 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "858116",
+        "display": "fenoprofen 400 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "858118",
+        "display": "fenoprofen 400 MG Oral Capsule [Nalfon]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "858342",
+        "display": "diclofenac 25 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "858345",
+        "display": "diclofenac Oral Capsule [Zipsor]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "858346",
+        "display": "diclofenac 25 MG Oral Capsule [Zipsor]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "858770",
+        "display": "hydrocodone bitartrate 2.5 MG / ibuprofen 200 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "858772",
+        "display": "hydrocodone bitartrate 2.5 MG / ibuprofen 200 MG Oral Tablet [Reprexain]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "858778",
+        "display": "hydrocodone bitartrate 5 MG / ibuprofen 200 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "858798",
+        "display": "hydrocodone bitartrate 7.5 MG / ibuprofen 200 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "858838",
+        "display": "hydrocodone bitartrate 7.5 MG / ibuprofen 200 MG Oral Tablet [Vicoprofen]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "859063",
+        "display": "diclofenac potassium 50 MG Powder for Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "859066",
+        "display": "diclofenac potassium 50 MG Powder for Oral Solution [Cambia]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "859315",
+        "display": "hydrocodone bitartrate 10 MG / ibuprofen 200 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "859317",
+        "display": "hydrocodone bitartrate 10 MG / ibuprofen 200 MG Oral Tablet [Ibudone]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "895658",
+        "display": "diphenhydramine / ibuprofen Oral Tablet [Motrin PM]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "895664",
+        "display": "diphenhydramine citrate 38 MG / ibuprofen 200 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "895666",
+        "display": "diphenhydramine citrate 38 MG / ibuprofen 200 MG Oral Tablet [Motrin PM]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "900433",
+        "display": "ibuprofen Oral Tablet [Addaprin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "900434",
+        "display": "ibuprofen 200 MG Oral Tablet [Addaprin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "901814",
+        "display": "diphenhydramine hydrochloride 25 MG / ibuprofen 200 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "91703",
+        "display": "ibuprofen Oral Tablet [Advil]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "91796",
+        "display": "naproxen Oral Tablet [Anaprox]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "92965",
+        "display": "indomethacin Oral Suspension [Indocin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "93358",
+        "display": "ibuprofen Oral Tablet [Motrin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "93416",
+        "display": "naproxen Oral Suspension [Naprosyn]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "93417",
+        "display": "naproxen Oral Tablet [Naprosyn]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "977953",
+        "display": "esomeprazole / naproxen Delayed Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "977957",
+        "display": "esomeprazole / naproxen Delayed Release Oral Tablet [Vimovo]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "993798",
+        "display": "ibuprofen / phenylephrine Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "994005",
+        "display": "esomeprazole 20 MG / naproxen 375 MG Delayed Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "994007",
+        "display": "esomeprazole 20 MG / naproxen 375 MG Delayed Release Oral Tablet [Vimovo]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "994008",
+        "display": "esomeprazole 20 MG / naproxen 500 MG Delayed Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "994010",
+        "display": "esomeprazole 20 MG / naproxen 500 MG Delayed Release Oral Tablet [Vimovo]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "995496",
+        "display": "phenylbutazone Oral Tablet [Pributazone]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "995497",
+        "display": "phenylbutazone 1000 MG Oral Tablet [Pributazone]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "997164",
+        "display": "codeine phosphate 12.5 MG / ibuprofen 200 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "997165",
+        "display": "codeine phosphate 12.8 MG / ibuprofen 200 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "997280",
+        "display": "codeine phosphate 20 MG / ibuprofen 300 MG Extended Release Oral Tablet"
+      }
+    ]
+  }
+}

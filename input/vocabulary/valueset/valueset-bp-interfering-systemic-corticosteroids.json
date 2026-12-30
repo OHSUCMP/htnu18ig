@@ -1,0 +1,1573 @@
+{
+  "resourceType": "ValueSet",
+  "id": "bp-interfering-systemic-corticosteroids",
+  "url": "http://fhir.org/guides/ohsuhypertensionig/ValueSet/bp-interfering-systemic-corticosteroids",
+  "version": "20261229",
+  "name": "SystemicCorticosteroids",
+  "title": "Systemic Corticosteroids",
+  "status": "draft",
+  "date": "2026-12-29",
+  "publisher": "Oregon Health and Science University (OHSU)",
+  "description": "Oral drug products in RxNorm containing an ingredient in ATC class(es) H02A, obtained from the NLM RxClass and RxNav APIs. Combination products are included in the value set of each class they contain. This is a point-in-time expansion and should be regenerated periodically.",
+  "expansion": {
+    "timestamp": "2026-12-29T00:00:00-08:00",
+    "total": 259,
+    "offset": 0,
+    "contains": [
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1005830",
+        "display": "{48 (prednisolone 5 MG Oral Tablet) } Pack"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1013114",
+        "display": "{21 (prednisolone 5 MG Oral Tablet) } Pack"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "105389",
+        "display": "betamethasone 0.5 MG Disintegrating Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "105392",
+        "display": "dexamethasone 0.5 MG Oral Tablet [Decadron]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "105408",
+        "display": "prednisolone 2.5 MG Delayed Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "105409",
+        "display": "prednisolone 5 MG Delayed Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "105410",
+        "display": "prednisolone 5 MG Disintegrating Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1153800",
+        "display": "betamethasone Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1153802",
+        "display": "betamethasone Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1154535",
+        "display": "dexamethasone Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1154537",
+        "display": "dexamethasone Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1155528",
+        "display": "cortisone Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1155815",
+        "display": "cortisone Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1156758",
+        "display": "prednisolone Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1157200",
+        "display": "deflazacort Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1157201",
+        "display": "deflazacort Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1158228",
+        "display": "triamcinolone Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1158230",
+        "display": "triamcinolone Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1160242",
+        "display": "fludrocortisone Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1160243",
+        "display": "fludrocortisone Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1161705",
+        "display": "prednisone Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1161706",
+        "display": "prednisone Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1163488",
+        "display": "methylprednisolone Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1163489",
+        "display": "methylprednisolone Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1164007",
+        "display": "hydrocortisone Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1164010",
+        "display": "hydrocortisone Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1165753",
+        "display": "prednisolone / trimeprazine Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1165754",
+        "display": "prednisolone / trimeprazine Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1165759",
+        "display": "prednisolone Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1170297",
+        "display": "Decadron Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1170298",
+        "display": "Decadron Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1170955",
+        "display": "Cortef Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1170956",
+        "display": "Cortef Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1172410",
+        "display": "Deltasone Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1172411",
+        "display": "Deltasone Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1181408",
+        "display": "Temaril-P Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1181409",
+        "display": "Temaril-P Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1183428",
+        "display": "Oralone Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1183438",
+        "display": "Orapred Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1183439",
+        "display": "Orapred Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1183796",
+        "display": "Medrol Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1183797",
+        "display": "Medrol Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1184006",
+        "display": "Pediapred Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1184934",
+        "display": "MILLIPRED Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1184935",
+        "display": "MILLIPRED Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1187895",
+        "display": "Veripred Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1191680",
+        "display": "prednisolone Oral Tablet [Prednistab]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1191681",
+        "display": "Prednistab Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1191682",
+        "display": "Prednistab Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1191683",
+        "display": "prednisolone 20 MG Oral Tablet [Prednistab]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1191686",
+        "display": "prednisolone 5 MG Oral Tablet [Prednistab]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1295250",
+        "display": "betamethasone Disintegrating Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1295508",
+        "display": "prednisolone Disintegrating Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1296584",
+        "display": "Orapred Disintegrating Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1303124",
+        "display": "prednisone Delayed Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1303125",
+        "display": "prednisone 1 MG Delayed Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1303128",
+        "display": "prednisone Delayed Release Oral Tablet [Rayos]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1303129",
+        "display": "Rayos Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1303130",
+        "display": "Rayos Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1303131",
+        "display": "prednisone 1 MG Delayed Release Oral Tablet [Rayos]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1303132",
+        "display": "prednisone 2 MG Delayed Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1303134",
+        "display": "prednisone 2 MG Delayed Release Oral Tablet [Rayos]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1303135",
+        "display": "prednisone 5 MG Delayed Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1303137",
+        "display": "prednisone 5 MG Delayed Release Oral Tablet [Rayos]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "153098",
+        "display": "deflazacort 6 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "153880",
+        "display": "deflazacort 30 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1869595",
+        "display": "{27 (dexamethasone 1.5 MG Oral Tablet) } Pack"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1870947",
+        "display": "deflazacort Oral Tablet [Emflaza]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1870948",
+        "display": "Emflaza Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1870949",
+        "display": "Emflaza Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1870950",
+        "display": "deflazacort 6 MG Oral Tablet [Emflaza]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1870952",
+        "display": "deflazacort 30 MG Oral Tablet [Emflaza]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1870954",
+        "display": "deflazacort 18 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1870956",
+        "display": "deflazacort 18 MG Oral Tablet [Emflaza]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1870958",
+        "display": "deflazacort 36 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1870960",
+        "display": "deflazacort 36 MG Oral Tablet [Emflaza]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1870963",
+        "display": "deflazacort Oral Suspension"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1870964",
+        "display": "deflazacort 22.75 MG/ML Oral Suspension"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1870966",
+        "display": "deflazacort Oral Suspension [Emflaza]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1870968",
+        "display": "deflazacort 22.75 MG/ML Oral Suspension [Emflaza]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1943550",
+        "display": "{49 (dexamethasone 1.5 MG Oral Tablet) } Pack"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197545",
+        "display": "cortisone 5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197576",
+        "display": "dexamethasone 0.25 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197577",
+        "display": "dexamethasone 0.5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197579",
+        "display": "dexamethasone 1 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197580",
+        "display": "dexamethasone 1.5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197581",
+        "display": "dexamethasone 2 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197582",
+        "display": "dexamethasone 4 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197583",
+        "display": "dexamethasone 6 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197782",
+        "display": "hydrocortisone 10 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197783",
+        "display": "hydrocortisone 20 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197787",
+        "display": "hydrocortisone 5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197969",
+        "display": "methylprednisolone 2 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197971",
+        "display": "methylprednisolone 32 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197973",
+        "display": "methylprednisolone 8 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "198142",
+        "display": "prednisolone 5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "198144",
+        "display": "prednisone 1 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "198145",
+        "display": "prednisone 10 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "198146",
+        "display": "prednisone 2.5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "198148",
+        "display": "prednisone 50 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "198301",
+        "display": "triamcinolone 1 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "198303",
+        "display": "triamcinolone 4 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "199343",
+        "display": "prednisolone 1 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "199771",
+        "display": "methylprednisolone 100 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1998481",
+        "display": "{49 (dexamethasone 1.5 MG Oral Tablet) } Pack [TaperDex 12 Day Taper]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1998482",
+        "display": "{21 (dexamethasone 1.5 MG Oral Tablet) } Pack [TaperDex 6 Day Taper]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "199967",
+        "display": "prednisolone 25 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "205301",
+        "display": "prednisone 5 MG/ML Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "205712",
+        "display": "dexamethasone 4 MG Oral Tablet [Decadron]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "205717",
+        "display": "dexamethasone 6 MG Oral Tablet [Decadron]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "206997",
+        "display": "prednisone 20 MG Oral Tablet [Deltasone]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "207136",
+        "display": "methylprednisolone 2 MG Oral Tablet [Medrol]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "207137",
+        "display": "methylprednisolone 8 MG Oral Tablet [Medrol]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "207138",
+        "display": "methylprednisolone 16 MG Oral Tablet [Medrol]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "208680",
+        "display": "hydrocortisone 5 MG Oral Tablet [Cortef]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "208712",
+        "display": "hydrocortisone 10 MG Oral Tablet [Cortef]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "208816",
+        "display": "hydrocortisone 20 MG Oral Tablet [Cortef]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2118829",
+        "display": "{21 (dexamethasone 1.5 MG Oral Tablet) } Pack [HiDex 6-Day Taper]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2118835",
+        "display": "{27 (dexamethasone 1.5 MG Oral Tablet) } Pack [TaperDex 7-Day Taper]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2121587",
+        "display": "{39 (dexamethasone 1.5 MG Oral Tablet) } Pack"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2121735",
+        "display": "{39 (dexamethasone 1.5 MG Oral Tablet) } Pack [Dxevo 11 Day Taper]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2261802",
+        "display": "dexamethasone 20 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "226432",
+        "display": "deflazacort 1 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2286258",
+        "display": "dexamethasone Oral Tablet [Hemady]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2286259",
+        "display": "Hemady Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2286260",
+        "display": "Hemady Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2286261",
+        "display": "dexamethasone 20 MG Oral Tablet [Hemady]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2387355",
+        "display": "{25 (dexamethasone 1.5 MG Oral Tablet) } Pack"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2387356",
+        "display": "{25 (dexamethasone 1.5 MG Oral Tablet) } Pack [Zcort 7 Day Taper]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2399643",
+        "display": "hydrocortisone Oral Granules"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2399644",
+        "display": "hydrocortisone 0.5 MG Oral Granules"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2399647",
+        "display": "hydrocortisone Oral Granules [Alkindi]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2399649",
+        "display": "Alkindi Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2399650",
+        "display": "hydrocortisone 0.5 MG Oral Granules [Alkindi]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2399652",
+        "display": "hydrocortisone 1 MG Oral Granules"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2399654",
+        "display": "hydrocortisone 1 MG Oral Granules [Alkindi]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2399656",
+        "display": "hydrocortisone 2 MG Oral Granules"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2399658",
+        "display": "hydrocortisone 2 MG Oral Granules [Alkindi]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2399659",
+        "display": "hydrocortisone 5 MG Oral Granules"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2399661",
+        "display": "hydrocortisone 5 MG Oral Granules [Alkindi]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "245258",
+        "display": "betamethasone 0.5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "249066",
+        "display": "prednisolone 5 MG/ML Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "259966",
+        "display": "methylprednisolone 4 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "260330",
+        "display": "methylprednisolone 4 MG Oral Tablet [Medrol]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "260409",
+        "display": "prednisolone 1 MG/ML Oral Solution [Pediapred]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2665612",
+        "display": "Kourzeq Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2669801",
+        "display": "vamorolone Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2669803",
+        "display": "vamorolone Oral Suspension"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2669804",
+        "display": "vamorolone 40 MG/ML Oral Suspension"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2669807",
+        "display": "Agamree Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2669809",
+        "display": "vamorolone Oral Suspension [Agamree]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2669810",
+        "display": "vamorolone 40 MG/ML Oral Suspension [Agamree]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2712712",
+        "display": "prednisolone 2 MG / trimeprazine 5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2712715",
+        "display": "Cortamine Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2712716",
+        "display": "Cortamine Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2712717",
+        "display": "prednisolone / trimeprazine Oral Tablet [Cortamine]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2712718",
+        "display": "prednisolone 2 MG / trimeprazine 5 MG Oral Tablet [Cortamine]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2716549",
+        "display": "hydrocortisone Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2716550",
+        "display": "hydrocortisone 1 MG/ML Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2716553",
+        "display": "Khindivi Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2716555",
+        "display": "hydrocortisone Oral Solution [Khindivi]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2716556",
+        "display": "hydrocortisone 1 MG/ML Oral Solution [Khindivi]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2716701",
+        "display": "Jaythari Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2716702",
+        "display": "Jaythari Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2716703",
+        "display": "deflazacort Oral Tablet [Jaythari]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2716704",
+        "display": "deflazacort 18 MG Oral Tablet [Jaythari]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2716706",
+        "display": "deflazacort 30 MG Oral Tablet [Jaythari]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2716708",
+        "display": "deflazacort 36 MG Oral Tablet [Jaythari]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2716710",
+        "display": "deflazacort 6 MG Oral Tablet [Jaythari]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2719195",
+        "display": "Pyquvi Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2719197",
+        "display": "deflazacort Oral Suspension [Pyquvi]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2719198",
+        "display": "deflazacort 22.75 MG/ML Oral Suspension [Pyquvi]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2725488",
+        "display": "Kymbee Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2725489",
+        "display": "Kymbee Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2725490",
+        "display": "deflazacort Oral Tablet [Kymbee]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2725491",
+        "display": "deflazacort 6 MG Oral Tablet [Kymbee]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2725493",
+        "display": "deflazacort 18 MG Oral Tablet [Kymbee]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2725495",
+        "display": "deflazacort 30 MG Oral Tablet [Kymbee]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2725497",
+        "display": "deflazacort 36 MG Oral Tablet [Kymbee]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2727380",
+        "display": "deflazacort Oral Suspension [Jaythari]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2727381",
+        "display": "deflazacort 22.75 MG/ML Oral Suspension [Jaythari]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2744449",
+        "display": "Dexlyt Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2744450",
+        "display": "Dexlyt Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2744451",
+        "display": "dexamethasone Oral Tablet [Dexlyt]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2744452",
+        "display": "dexamethasone 0.25 MG Oral Tablet [Dexlyt]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2745409",
+        "display": "deflazacort Oral Suspension [Kymbee]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2745410",
+        "display": "deflazacort 22.75 MG/ML Oral Suspension [Kymbee]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "283077",
+        "display": "prednisolone 3 MG/ML Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "308709",
+        "display": "betamethasone 0.6 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "309684",
+        "display": "dexamethasone 1 MG/ML Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "309686",
+        "display": "dexamethasone 0.1 MG/ML Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "310899",
+        "display": "hydrocortisone 2 MG/ML Oral Suspension"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "312614",
+        "display": "prednisolone 1 MG/ML Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "312615",
+        "display": "prednisone 20 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "312617",
+        "display": "prednisone 5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "313979",
+        "display": "fludrocortisone acetate 0.1 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "315187",
+        "display": "prednisone 1 MG/ML Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "328161",
+        "display": "methylprednisolone 16 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "343033",
+        "display": "dexamethasone 0.75 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "343040",
+        "display": "dexamethasone 0.75 MG Oral Tablet [Decadron]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "348428",
+        "display": "prednisolone 50 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "368772",
+        "display": "methylprednisolone Oral Tablet [Medrol]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "369183",
+        "display": "hydrocortisone Oral Tablet [Cortef]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "369461",
+        "display": "dexamethasone Oral Tablet [Decadron]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "370647",
+        "display": "hydrocortisone Oral Suspension"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "370649",
+        "display": "hydrocortisone Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "371053",
+        "display": "betamethasone Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "371056",
+        "display": "betamethasone Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "371635",
+        "display": "cortisone Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "371693",
+        "display": "deflazacort Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "371728",
+        "display": "dexamethasone Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "371729",
+        "display": "dexamethasone Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "372213",
+        "display": "fludrocortisone Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "372868",
+        "display": "methylprednisolone Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "373572",
+        "display": "prednisolone Delayed Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "373575",
+        "display": "prednisolone Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "373578",
+        "display": "prednisolone Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "373583",
+        "display": "prednisone Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "373585",
+        "display": "prednisone Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "379264",
+        "display": "prednisolone Disintegrating Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "379265",
+        "display": "betamethasone Disintegrating Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "429199",
+        "display": "prednisolone 20 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "643123",
+        "display": "prednisolone 10 MG Disintegrating Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "643125",
+        "display": "prednisolone 15 MG Disintegrating Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "643127",
+        "display": "prednisolone 30 MG Disintegrating Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "647126",
+        "display": "prednisolone Disintegrating Oral Tablet [Orapred]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "647127",
+        "display": "prednisolone 15 MG Disintegrating Oral Tablet [Orapred]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "668658",
+        "display": "prednisolone 10 MG Disintegrating Oral Tablet [Orapred]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "668660",
+        "display": "prednisolone 30 MG Disintegrating Oral Tablet [Orapred]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "670084",
+        "display": "betamethasone 0.12 MG/ML Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "702306",
+        "display": "prednisolone 4 MG/ML Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "759481",
+        "display": "{51 (dexamethasone 1.5 MG Oral Tablet) } Pack"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "759696",
+        "display": "{12 (dexamethasone 0.75 MG Oral Tablet) } Pack"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "759697",
+        "display": "{35 (dexamethasone 1.5 MG Oral Tablet) } Pack"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "762675",
+        "display": "{21 (methylprednisolone 4 MG Oral Tablet) } Pack"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "763179",
+        "display": "{48 (prednisone 5 MG Oral Tablet) } Pack"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "763181",
+        "display": "{21 (prednisone 5 MG Oral Tablet) } Pack"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "763183",
+        "display": "{48 (prednisone 10 MG Oral Tablet) } Pack"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "763185",
+        "display": "{21 (prednisone 10 MG Oral Tablet) } Pack"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "792956",
+        "display": "prednisolone Oral Suspension"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "792957",
+        "display": "prednisolone 1 MG/ML Oral Suspension"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "793099",
+        "display": "prednisolone 3 MG/ML Oral Suspension"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "794979",
+        "display": "prednisolone 2 MG/ML Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "797022",
+        "display": "{35 (dexamethasone 1.5 MG Oral Tablet) } Pack [DexPak TaperPak Junior 10 Day]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "797023",
+        "display": "{51 (dexamethasone 1.5 MG Oral Tablet) } Pack [DexPak TaperPak 13 Day]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "808117",
+        "display": "prednisolone Oral Tablet [MILLIPRED]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "808118",
+        "display": "prednisolone 5 MG Oral Tablet [MILLIPRED]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "824888",
+        "display": "prednisolone Oral Solution [Veripred]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "824889",
+        "display": "prednisolone 4 MG/ML Oral Solution [Veripred]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "828248",
+        "display": "cortisone acetate 25 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "846192",
+        "display": "{21 (dexamethasone 1.5 MG Oral Tablet) } Pack"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "847225",
+        "display": "{21 (dexamethasone 1.5 MG Oral Tablet) } Pack [DexPak TaperPak 6 Day]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "897058",
+        "display": "prednisolone / trimeprazine Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "897059",
+        "display": "prednisolone 2 MG / trimeprazine tartrate 5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "897062",
+        "display": "prednisolone / trimeprazine Oral Tablet [Temaril-P]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "897063",
+        "display": "prednisolone 2 MG / trimeprazine tartrate 5 MG Oral Tablet [Temaril-P]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "92354",
+        "display": "prednisone Oral Tablet [Deltasone]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "93720",
+        "display": "prednisolone Oral Solution [Pediapred]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "96819",
+        "display": "triamcinolone Oral Tablet"
+      }
+    ]
+  }
+}

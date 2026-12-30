@@ -1,0 +1,2089 @@
+{
+  "resourceType": "ValueSet",
+  "id": "antihypertensive-beta-blockers",
+  "url": "http://fhir.org/guides/ohsuhypertensionig/ValueSet/antihypertensive-beta-blockers",
+  "version": "20261229",
+  "name": "BetaBlockers",
+  "title": "Beta Blockers",
+  "status": "draft",
+  "date": "2026-12-29",
+  "publisher": "Oregon Health and Science University (OHSU)",
+  "description": "Oral drug products in RxNorm containing an ingredient in ATC class(es) C07A, obtained from the NLM RxClass and RxNav APIs. Combination products are included in the value set of each class they contain. Also includes oral products with these ingredients carried over from VSAC value sets 2.16.840.1.113762.1.4.1178.10 and 2.16.840.1.113762.1.4.1200.242, some of which are retired RxNorm concepts. This is a point-in-time expansion and should be regenerated periodically.",
+  "expansion": {
+    "timestamp": "2026-12-29T00:00:00-08:00",
+    "total": 345,
+    "offset": 0,
+    "contains": [
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1111439",
+        "display": "24 HR hydrochlorothiazide 25 MG / metoprolol tartrate 200 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1151296",
+        "display": "bendroflumethiazide / propranolol Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1151297",
+        "display": "bendroflumethiazide / propranolol Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1151304",
+        "display": "bendroflumethiazide / timolol Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1151305",
+        "display": "bendroflumethiazide / timolol Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1151590",
+        "display": "amiloride / atenolol / hydrochlorothiazide Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1151591",
+        "display": "amiloride / atenolol / hydrochlorothiazide Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1151604",
+        "display": "amiloride / hydrochlorothiazide / timolol Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1151605",
+        "display": "amiloride / hydrochlorothiazide / timolol Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1151733",
+        "display": "carteolol Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1151734",
+        "display": "carteolol Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1152421",
+        "display": "celiprolol Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1152422",
+        "display": "celiprolol Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1153651",
+        "display": "acebutolol / hydrochlorothiazide Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1153652",
+        "display": "acebutolol / hydrochlorothiazide Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1153659",
+        "display": "acebutolol Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1153660",
+        "display": "acebutolol Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1153807",
+        "display": "betaxolol Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1153808",
+        "display": "betaxolol Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1153903",
+        "display": "clopamide / pindolol Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1153904",
+        "display": "clopamide / pindolol Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1154366",
+        "display": "atenolol / bendroflumethiazide Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1154367",
+        "display": "atenolol / bendroflumethiazide Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1154370",
+        "display": "atenolol / chlorthalidone Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1154371",
+        "display": "atenolol / chlorthalidone Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1154374",
+        "display": "atenolol / nifedipine Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1154375",
+        "display": "atenolol / nifedipine Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1154378",
+        "display": "atenolol Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1154379",
+        "display": "atenolol Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1154704",
+        "display": "bisoprolol / hydrochlorothiazide Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1154705",
+        "display": "bisoprolol / hydrochlorothiazide Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1154706",
+        "display": "bisoprolol Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1154707",
+        "display": "bisoprolol Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1156023",
+        "display": "bendroflumethiazide / nadolol Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1156024",
+        "display": "bendroflumethiazide / nadolol Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1156174",
+        "display": "cyclopenthiazide / oxprenolol Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1156175",
+        "display": "cyclopenthiazide / oxprenolol Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1156399",
+        "display": "nadolol Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1156400",
+        "display": "nadolol Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1157086",
+        "display": "timolol Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1157101",
+        "display": "timolol Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1158401",
+        "display": "nebivolol Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1158402",
+        "display": "nebivolol Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1159271",
+        "display": "pindolol Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1159272",
+        "display": "pindolol Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1160589",
+        "display": "carvedilol Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1160590",
+        "display": "carvedilol Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1161104",
+        "display": "sotalol Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1161105",
+        "display": "sotalol Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1161586",
+        "display": "labetalol Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1161587",
+        "display": "labetalol Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1161678",
+        "display": "oxprenolol Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1161679",
+        "display": "oxprenolol Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1162122",
+        "display": "hydrochlorothiazide / labetalol Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1162123",
+        "display": "hydrochlorothiazide / labetalol Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1162132",
+        "display": "hydrochlorothiazide / metoprolol Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1162133",
+        "display": "hydrochlorothiazide / metoprolol Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1162138",
+        "display": "hydrochlorothiazide / propranolol Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1162139",
+        "display": "hydrochlorothiazide / propranolol Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1162148",
+        "display": "hydrochlorothiazide / timolol Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1162149",
+        "display": "hydrochlorothiazide / timolol Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1162936",
+        "display": "propranolol Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1162937",
+        "display": "propranolol Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1163523",
+        "display": "metoprolol Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1163524",
+        "display": "metoprolol Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1164758",
+        "display": "penbutolol Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1164759",
+        "display": "penbutolol Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1169416",
+        "display": "Bystolic Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1169417",
+        "display": "Bystolic Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1169532",
+        "display": "Coreg Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1169533",
+        "display": "Coreg Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1169536",
+        "display": "Corgard Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1169537",
+        "display": "Corgard Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1172016",
+        "display": "Inderal Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1172017",
+        "display": "Inderal Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1172765",
+        "display": "InnoPran Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1172766",
+        "display": "InnoPran Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1172920",
+        "display": "Betapace Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1172921",
+        "display": "Betapace Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1178006",
+        "display": "Toprol Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1178007",
+        "display": "Toprol Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1179177",
+        "display": "Trandate Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1179178",
+        "display": "Trandate Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1180272",
+        "display": "Lopressor HCT Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1180275",
+        "display": "Lopressor HCT Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1180279",
+        "display": "Lopressor Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1180280",
+        "display": "Lopressor Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1182013",
+        "display": "Tenoretic Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1182014",
+        "display": "Tenoretic Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1182019",
+        "display": "Tenormin Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1182020",
+        "display": "Tenormin Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1191185",
+        "display": "penbutolol sulfate 20 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1297753",
+        "display": "betaxolol hydrochloride 10 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1297757",
+        "display": "betaxolol hydrochloride 20 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1495058",
+        "display": "propranolol hydrochloride 4.28 MG/ML Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1495061",
+        "display": "propranolol Oral Solution [Hemangeol]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1495063",
+        "display": "Hemangeol Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1495064",
+        "display": "propranolol hydrochloride 4.28 MG/ML Oral Solution [Hemangeol]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "150723",
+        "display": "celiprolol 400 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "150750",
+        "display": "atenolol 25 MG Oral Tablet [Tenormin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "150751",
+        "display": "oxprenolol 160 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "152414",
+        "display": "atenolol 50 MG Oral Tablet [Tenormin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "152916",
+        "display": "atenolol 50 MG / chlorthalidone 12.5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "153155",
+        "display": "atenolol 25 MG / bendroflumethiazide 1.25 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1593724",
+        "display": "sotalol Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1593725",
+        "display": "sotalol hydrochloride 5 MG/ML Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1593728",
+        "display": "sotalol Oral Solution [Sotylize]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1593730",
+        "display": "Sotylize Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1593731",
+        "display": "sotalol hydrochloride 5 MG/ML Oral Solution [Sotylize]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1606347",
+        "display": "metoprolol tartrate 37.5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1606349",
+        "display": "metoprolol tartrate 75 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1798277",
+        "display": "nebivolol / valsartan Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1798278",
+        "display": "nebivolol / valsartan Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1798279",
+        "display": "nebivolol / valsartan Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1798281",
+        "display": "nebivolol 5 MG / valsartan 80 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1798284",
+        "display": "nebivolol / valsartan Oral Tablet [Byvalson]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1798285",
+        "display": "Byvalson Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1798286",
+        "display": "Byvalson Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1798287",
+        "display": "nebivolol 5 MG / valsartan 80 MG Oral Tablet [Byvalson]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1922720",
+        "display": "Atrial Fibrillation sotalol hydrochloride 120 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1922721",
+        "display": "Atrial Fibrillation sotalol hydrochloride 120 MG Oral Tablet [Betapace]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1922763",
+        "display": "Atrial Fibrillation sotalol hydrochloride 160 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1922764",
+        "display": "Atrial Fibrillation sotalol hydrochloride 160 MG Oral Tablet [Betapace]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1922765",
+        "display": "Atrial Fibrillation sotalol hydrochloride 80 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1922766",
+        "display": "Atrial Fibrillation sotalol hydrochloride 80 MG Oral Tablet [Betapace]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1923422",
+        "display": "sotalol hydrochloride 120 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1923423",
+        "display": "sotalol hydrochloride 120 MG Oral Tablet [Betapace]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1923424",
+        "display": "sotalol hydrochloride 160 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1923425",
+        "display": "sotalol hydrochloride 160 MG Oral Tablet [Betapace]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1923426",
+        "display": "sotalol hydrochloride 80 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1923427",
+        "display": "sotalol hydrochloride 80 MG Oral Tablet [Betapace]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197379",
+        "display": "atenolol 100 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197380",
+        "display": "atenolol 25 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197381",
+        "display": "atenolol 50 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197382",
+        "display": "atenolol 100 MG / chlorthalidone 25 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197383",
+        "display": "atenolol 50 MG / chlorthalidone 25 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "198000",
+        "display": "bendroflumethiazide 5 MG / nadolol 40 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "198001",
+        "display": "bendroflumethiazide 5 MG / nadolol 80 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "198004",
+        "display": "nadolol 120 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "198005",
+        "display": "nadolol 160 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "198006",
+        "display": "nadolol 20 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "198007",
+        "display": "nadolol 40 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "198008",
+        "display": "nadolol 80 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "198104",
+        "display": "pindolol 10 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "198105",
+        "display": "pindolol 5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "198284",
+        "display": "timolol 10 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "198285",
+        "display": "timolol 20 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "198286",
+        "display": "timolol 5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "199277",
+        "display": "pindolol 15 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "199494",
+        "display": "oxprenolol 20 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "199495",
+        "display": "oxprenolol 40 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "199704",
+        "display": "celiprolol 200 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "199717",
+        "display": "clopamide 5 MG / pindolol 10 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "199786",
+        "display": "oxprenolol 80 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "199787",
+        "display": "oxprenolol 160 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1999027",
+        "display": "metoprolol Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1999031",
+        "display": "24 HR metoprolol succinate 100 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1999033",
+        "display": "24 HR metoprolol succinate 200 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1999035",
+        "display": "24 HR metoprolol succinate 25 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1999037",
+        "display": "24 HR metoprolol succinate 50 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "200031",
+        "display": "carvedilol 6.25 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "200032",
+        "display": "carvedilol 12.5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "200033",
+        "display": "carvedilol 25 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "201322",
+        "display": "atenolol 100 MG Oral Tablet [Tenormin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "201337",
+        "display": "nadolol 40 MG Oral Tablet [Corgard]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "201338",
+        "display": "nadolol 80 MG Oral Tablet [Corgard]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2047763",
+        "display": "metoprolol Extended Release Oral Capsule [Kapspargo]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2047764",
+        "display": "Kapspargo Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2047765",
+        "display": "Kapspargo Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2047766",
+        "display": "24 HR metoprolol succinate 100 MG Extended Release Oral Capsule [Kapspargo]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2047769",
+        "display": "24 HR metoprolol succinate 200 MG Extended Release Oral Capsule [Kapspargo]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2047772",
+        "display": "24 HR metoprolol succinate 25 MG Extended Release Oral Capsule [Kapspargo]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2047775",
+        "display": "24 HR metoprolol succinate 50 MG Extended Release Oral Capsule [Kapspargo]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "206961",
+        "display": "nadolol 20 MG Oral Tablet [Corgard]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "212388",
+        "display": "carvedilol 6.25 MG Oral Tablet [Coreg]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "212389",
+        "display": "carvedilol 12.5 MG Oral Tablet [Coreg]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "212390",
+        "display": "carvedilol 25 MG Oral Tablet [Coreg]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "250543",
+        "display": "bendroflumethiazide 2.5 MG / timolol 10 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "250553",
+        "display": "cyclopenthiazide 0.25 MG / oxprenolol 160 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2712144",
+        "display": "metoprolol Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2712147",
+        "display": "metoprolol tartrate 10 MG/ML Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2712150",
+        "display": "metoprolol Oral Solution [Lopressor]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2712152",
+        "display": "metoprolol tartrate 10 MG/ML Oral Solution [Lopressor]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2723025",
+        "display": "metoprolol tartrate 12.5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2723027",
+        "display": "metoprolol tartrate 12.5 MG Oral Tablet [Lopressor]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "310811",
+        "display": "hydrochlorothiazide 25 MG / timolol 10 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "367639",
+        "display": "sotalol Oral Tablet [Betapace]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "367659",
+        "display": "atenolol Oral Tablet [Tenormin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "368387",
+        "display": "carvedilol Oral Tablet [Coreg]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "368577",
+        "display": "labetalol Oral Tablet [Trandate]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "368757",
+        "display": "metoprolol Oral Tablet [Lopressor]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "370505",
+        "display": "acebutolol Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "370619",
+        "display": "atenolol Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "370620",
+        "display": "atenolol / chlorthalidone Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "370737",
+        "display": "acebutolol Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "370738",
+        "display": "acebutolol / hydrochlorothiazide Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "371065",
+        "display": "betaxolol Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "371103",
+        "display": "bisoprolol / hydrochlorothiazide Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "371104",
+        "display": "bisoprolol Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "371295",
+        "display": "carteolol Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "371296",
+        "display": "carvedilol Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "371344",
+        "display": "celiprolol Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "372553",
+        "display": "hydrochlorothiazide / labetalol Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "372554",
+        "display": "labetalol Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "372889",
+        "display": "hydrochlorothiazide / metoprolol Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "372890",
+        "display": "hydrochlorothiazide / metoprolol Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "372891",
+        "display": "metoprolol Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "372977",
+        "display": "bendroflumethiazide / nadolol Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "372978",
+        "display": "nadolol Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "373183",
+        "display": "oxprenolol Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "373184",
+        "display": "oxprenolol Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "373186",
+        "display": "cyclopenthiazide / oxprenolol Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "373255",
+        "display": "penbutolol Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "373460",
+        "display": "pindolol Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "373461",
+        "display": "clopamide / pindolol Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "373651",
+        "display": "hydrochlorothiazide / propranolol Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "373652",
+        "display": "propranolol Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "373653",
+        "display": "propranolol Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "373654",
+        "display": "propranolol Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "373655",
+        "display": "bendroflumethiazide / propranolol Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "373656",
+        "display": "bendroflumethiazide / propranolol Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "373937",
+        "display": "sotalol Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "374135",
+        "display": "timolol Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "374136",
+        "display": "bendroflumethiazide / timolol Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "374419",
+        "display": "hydrochlorothiazide / timolol Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "378660",
+        "display": "metoprolol Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "379256",
+        "display": "amiloride / hydrochlorothiazide / timolol Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "379257",
+        "display": "amiloride / atenolol / hydrochlorothiazide Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "385565",
+        "display": "atenolol / bendroflumethiazide Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "387013",
+        "display": "nebivolol 5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "393275",
+        "display": "atenolol 50 MG / nifedipine 20 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "393276",
+        "display": "atenolol / nifedipine Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "393308",
+        "display": "nebivolol Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "393497",
+        "display": "propranolol Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "491323",
+        "display": "propranolol Extended Release Oral Capsule [Inderal]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "664767",
+        "display": "carvedilol Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "664770",
+        "display": "carvedilol Extended Release Oral Capsule [Coreg]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "686924",
+        "display": "carvedilol 3.125 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "686926",
+        "display": "carvedilol 3.125 MG Oral Tablet [Coreg]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "746022",
+        "display": "atenolol / chlorthalidone Oral Tablet [Tenoretic]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "746023",
+        "display": "atenolol 100 MG / chlorthalidone 25 MG Oral Tablet [Tenoretic]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "746030",
+        "display": "atenolol 50 MG / chlorthalidone 25 MG Oral Tablet [Tenoretic]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "751612",
+        "display": "nebivolol 10 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "751615",
+        "display": "nebivolol Oral Tablet [Bystolic]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "751616",
+        "display": "nebivolol 10 MG Oral Tablet [Bystolic]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "751618",
+        "display": "nebivolol 2.5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "751620",
+        "display": "nebivolol 2.5 MG Oral Tablet [Bystolic]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "751623",
+        "display": "nebivolol 5 MG Oral Tablet [Bystolic]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "755528",
+        "display": "atenolol 5 MG/ML Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "756436",
+        "display": "atenolol Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "827073",
+        "display": "nebivolol 20 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "827075",
+        "display": "nebivolol 20 MG Oral Tablet [Bystolic]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "854901",
+        "display": "bisoprolol fumarate 10 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "854905",
+        "display": "bisoprolol fumarate 5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "854908",
+        "display": "bisoprolol fumarate 10 MG / hydrochlorothiazide 6.25 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "854916",
+        "display": "bisoprolol fumarate 2.5 MG / hydrochlorothiazide 6.25 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "854919",
+        "display": "bisoprolol fumarate 5 MG / hydrochlorothiazide 6.25 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "856422",
+        "display": "hydrochlorothiazide 25 MG / propranolol hydrochloride 40 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "856429",
+        "display": "hydrochlorothiazide 25 MG / propranolol hydrochloride 80 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "856448",
+        "display": "propranolol hydrochloride 10 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "856457",
+        "display": "propranolol hydrochloride 20 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "856460",
+        "display": "24 HR propranolol hydrochloride 120 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "856462",
+        "display": "24 HR propranolol hydrochloride 120 MG Extended Release Oral Capsule [Inderal]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "856470",
+        "display": "propranolol Extended Release Oral Capsule [InnoPran]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "856471",
+        "display": "24 HR propranolol hydrochloride 120 MG Extended Release Oral Capsule [InnoPran]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "856481",
+        "display": "24 HR propranolol hydrochloride 160 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "856483",
+        "display": "24 HR propranolol hydrochloride 160 MG Extended Release Oral Capsule [Inderal]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "856519",
+        "display": "propranolol hydrochloride 40 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "856535",
+        "display": "24 HR propranolol hydrochloride 60 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "856537",
+        "display": "24 HR propranolol hydrochloride 60 MG Extended Release Oral Capsule [Inderal]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "856556",
+        "display": "propranolol hydrochloride 60 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "856569",
+        "display": "24 HR propranolol hydrochloride 80 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "856571",
+        "display": "24 HR propranolol hydrochloride 80 MG Extended Release Oral Capsule [Inderal]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "856576",
+        "display": "24 HR propranolol hydrochloride 80 MG Extended Release Oral Capsule [InnoPran]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "856578",
+        "display": "propranolol hydrochloride 80 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "856615",
+        "display": "bendroflumethiazide 2.5 MG / propranolol hydrochloride 80 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "856616",
+        "display": "bendroflumethiazide 5 MG / propranolol hydrochloride 160 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "856703",
+        "display": "propranolol hydrochloride 10 MG/ML Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "856704",
+        "display": "propranolol hydrochloride 1 MG/ML Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "856712",
+        "display": "propranolol hydrochloride 16 MG/ML Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "856713",
+        "display": "propranolol hydrochloride 160 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "856719",
+        "display": "propranolol hydrochloride 2 MG/ML Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "856724",
+        "display": "propranolol hydrochloride 4 MG/ML Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "856733",
+        "display": "propranolol hydrochloride 8 MG/ML Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "856735",
+        "display": "propranolol hydrochloride 80 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "856737",
+        "display": "propranolol hydrochloride 80 MG/ML Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "856739",
+        "display": "propranolol hydrochloride 90 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "860510",
+        "display": "24 HR carvedilol phosphate 10 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "860512",
+        "display": "24 HR carvedilol phosphate 10 MG Extended Release Oral Capsule [Coreg]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "860516",
+        "display": "24 HR carvedilol phosphate 20 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "860518",
+        "display": "24 HR carvedilol phosphate 20 MG Extended Release Oral Capsule [Coreg]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "860522",
+        "display": "24 HR carvedilol phosphate 40 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "860524",
+        "display": "24 HR carvedilol phosphate 40 MG Extended Release Oral Capsule [Coreg]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "860532",
+        "display": "24 HR carvedilol phosphate 80 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "860534",
+        "display": "24 HR carvedilol phosphate 80 MG Extended Release Oral Capsule [Coreg]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "865154",
+        "display": "bisoprolol fumarate 1.25 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "865155",
+        "display": "bisoprolol fumarate 2.5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "865157",
+        "display": "bisoprolol fumarate 3.75 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "865159",
+        "display": "bisoprolol fumarate 7.5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "865577",
+        "display": "metoprolol Extended Release Oral Tablet [Toprol]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "866412",
+        "display": "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "866414",
+        "display": "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet [Toprol]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "866419",
+        "display": "24 HR metoprolol succinate 200 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "866421",
+        "display": "24 HR metoprolol succinate 200 MG Extended Release Oral Tablet [Toprol]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "866427",
+        "display": "24 HR metoprolol succinate 25 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "866429",
+        "display": "24 HR metoprolol succinate 25 MG Extended Release Oral Tablet [Toprol]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "866436",
+        "display": "24 HR metoprolol succinate 50 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "866438",
+        "display": "24 HR metoprolol succinate 50 MG Extended Release Oral Tablet [Toprol]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "866452",
+        "display": "24 HR hydrochlorothiazide 12.5 MG / metoprolol succinate 100 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "866461",
+        "display": "24 HR hydrochlorothiazide 12.5 MG / metoprolol succinate 25 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "866472",
+        "display": "24 HR hydrochlorothiazide 12.5 MG / metoprolol succinate 50 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "866479",
+        "display": "hydrochlorothiazide 25 MG / metoprolol tartrate 100 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "866482",
+        "display": "hydrochlorothiazide 25 MG / metoprolol tartrate 50 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "866491",
+        "display": "hydrochlorothiazide 50 MG / metoprolol tartrate 100 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "866497",
+        "display": "hydrochlorothiazide / metoprolol Oral Tablet [Lopressor HCT]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "866498",
+        "display": "hydrochlorothiazide 25 MG / metoprolol tartrate 100 MG Oral Tablet [Lopressor HCT]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "866502",
+        "display": "hydrochlorothiazide 25 MG / metoprolol tartrate 50 MG Oral Tablet [Lopressor HCT]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "866511",
+        "display": "metoprolol tartrate 100 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "866513",
+        "display": "metoprolol tartrate 100 MG Oral Tablet [Lopressor]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "866514",
+        "display": "metoprolol tartrate 50 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "866516",
+        "display": "metoprolol tartrate 50 MG Oral Tablet [Lopressor]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "866924",
+        "display": "metoprolol tartrate 25 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "896758",
+        "display": "labetalol hydrochloride 100 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "896762",
+        "display": "labetalol hydrochloride 200 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "896766",
+        "display": "labetalol hydrochloride 300 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "896777",
+        "display": "labetalol hydrochloride 100 MG Oral Tablet [Trandate]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "896781",
+        "display": "labetalol hydrochloride 200 MG Oral Tablet [Trandate]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "896783",
+        "display": "labetalol hydrochloride 300 MG Oral Tablet [Trandate]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "896976",
+        "display": "hydrochlorothiazide 25 MG / labetalol hydrochloride 300 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "896983",
+        "display": "labetalol hydrochloride 400 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "896987",
+        "display": "labetalol hydrochloride 50 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "904589",
+        "display": "sotalol hydrochloride 240 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "904591",
+        "display": "sotalol hydrochloride 240 MG Oral Tablet [Betapace]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "904632",
+        "display": "sotalol hydrochloride 200 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "904634",
+        "display": "sotalol hydrochloride 40 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "92254",
+        "display": "nadolol Oral Tablet [Corgard]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "977920",
+        "display": "amiloride hydrochloride 2.5 MG / atenolol 50 MG / hydrochlorothiazide 25 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "977949",
+        "display": "amiloride hydrochloride 2.5 MG / hydrochlorothiazide 25 MG / timolol maleate 10 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "978577",
+        "display": "carteolol hydrochloride 2.5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "978581",
+        "display": "carteolol hydrochloride 5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "998685",
+        "display": "acebutolol 400 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "998689",
+        "display": "acebutolol 200 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "998693",
+        "display": "acebutolol 100 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "998694",
+        "display": "acebutolol 200 MG / hydrochlorothiazide 12.5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "998695",
+        "display": "acebutolol 400 MG Oral Tablet"
+      }
+    ]
+  }
+}

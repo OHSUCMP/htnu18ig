@@ -1,0 +1,2779 @@
+{
+  "resourceType": "ValueSet",
+  "id": "bp-interfering-stimulants",
+  "url": "http://fhir.org/guides/ohsuhypertensionig/ValueSet/bp-interfering-stimulants",
+  "version": "20261229",
+  "name": "CentrallyActingSympathomimeticsStimulants",
+  "title": "Centrally Acting Sympathomimetics (Stimulants)",
+  "status": "draft",
+  "date": "2026-12-29",
+  "publisher": "Oregon Health and Science University (OHSU)",
+  "description": "Oral and transdermal drug products in RxNorm containing an ingredient in ATC class(es) N06BA, obtained from the NLM RxClass and RxNav APIs. Combination products are included in the value set of each class they contain. This is a point-in-time expansion and should be regenerated periodically.",
+  "expansion": {
+    "timestamp": "2026-12-29T00:00:00-08:00",
+    "total": 460,
+    "offset": 0,
+    "contains": [
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1006608",
+        "display": "24 HR dexmethylphenidate hydrochloride 40 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1006610",
+        "display": "24 HR dexmethylphenidate hydrochloride 40 MG Extended Release Oral Capsule [Focalin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1009145",
+        "display": "amphetamine aspartate 1.875 MG / amphetamine sulfate 1.875 MG / dextroamphetamine saccharate 1.875 MG / dextroamphetamine sulfate 1.875 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1009147",
+        "display": "amphetamine aspartate 1.875 MG / amphetamine sulfate 1.875 MG / dextroamphetamine saccharate 1.875 MG / dextroamphetamine sulfate 1.875 MG Oral Tablet [Adderall]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "105548",
+        "display": "methyltestosterone 5 MG / pemoline 10 MG / yohimbine 5 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1091133",
+        "display": "methylphenidate hydrochloride 2 MG/ML Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1091135",
+        "display": "methylphenidate hydrochloride 2 MG/ML Oral Solution [Methylin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1091139",
+        "display": "30/70 Release 24 HR methylphenidate hydrochloride 10 MG Extended Release Oral Capsule [Metadate]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1091143",
+        "display": "50/50 Release 24 HR methylphenidate hydrochloride 10 MG Extended Release Oral Capsule [Ritalin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1091145",
+        "display": "8 HR methylphenidate hydrochloride 10 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1091150",
+        "display": "methylphenidate hydrochloride 10 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1091152",
+        "display": "methylphenidate hydrochloride 10 MG Chewable Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1091155",
+        "display": "24 HR methylphenidate hydrochloride 18 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1091157",
+        "display": "24 HR methylphenidate hydrochloride 18 MG Extended Release Oral Tablet [Concerta]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1091163",
+        "display": "30/70 Release 24 HR methylphenidate hydrochloride 20 MG Extended Release Oral Capsule [Metadate]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1091167",
+        "display": "50/50 Release 24 HR methylphenidate hydrochloride 20 MG Extended Release Oral Capsule [Ritalin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1091170",
+        "display": "24 HR methylphenidate hydrochloride 27 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1091172",
+        "display": "24 HR methylphenidate hydrochloride 27 MG Extended Release Oral Tablet [Concerta]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1091178",
+        "display": "30/70 Release 24 HR methylphenidate hydrochloride 30 MG Extended Release Oral Capsule [Metadate]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1091182",
+        "display": "50/50 Release 24 HR methylphenidate hydrochloride 30 MG Extended Release Oral Capsule [Ritalin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1091185",
+        "display": "24 HR methylphenidate hydrochloride 36 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1091187",
+        "display": "24 HR methylphenidate hydrochloride 36 MG Extended Release Oral Tablet [Concerta]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1091193",
+        "display": "30/70 Release 24 HR methylphenidate hydrochloride 40 MG Extended Release Oral Capsule [Metadate]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1091197",
+        "display": "50/50 Release 24 HR methylphenidate hydrochloride 40 MG Extended Release Oral Capsule [Ritalin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1091204",
+        "display": "30/70 Release 24 HR methylphenidate hydrochloride 50 MG Extended Release Oral Capsule [Metadate]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1091210",
+        "display": "24 HR methylphenidate hydrochloride 54 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1091212",
+        "display": "24 HR methylphenidate hydrochloride 54 MG Extended Release Oral Tablet [Concerta]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1091220",
+        "display": "30/70 Release 24 HR methylphenidate hydrochloride 60 MG Extended Release Oral Capsule [Metadate]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1091225",
+        "display": "8 HR methylphenidate hydrochloride 20 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1091322",
+        "display": "methylphenidate hydrochloride 5 MG Chewable Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1091341",
+        "display": "methylphenidate hydrochloride 1 MG/ML Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1091343",
+        "display": "methylphenidate hydrochloride 1 MG/ML Oral Solution [Methylin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1091379",
+        "display": "methylphenidate hydrochloride 10 MG Oral Tablet [Ritalin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1091389",
+        "display": "methylphenidate hydrochloride 2.5 MG Chewable Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1091392",
+        "display": "methylphenidate hydrochloride 20 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1091395",
+        "display": "methylphenidate hydrochloride 20 MG Oral Tablet [Ritalin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1091488",
+        "display": "8 HR methylphenidate hydrochloride 20 MG Extended Release Oral Tablet [Metadate]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1091497",
+        "display": "methylphenidate hydrochloride 5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1091500",
+        "display": "methylphenidate hydrochloride 5 MG Oral Tablet [Ritalin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1091501",
+        "display": "methylphenidate hydrochloride 2.5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1101926",
+        "display": "24 HR dexmethylphenidate hydrochloride 25 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1101928",
+        "display": "24 HR dexmethylphenidate hydrochloride 25 MG Extended Release Oral Capsule [Focalin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1101932",
+        "display": "24 HR dexmethylphenidate hydrochloride 35 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1101934",
+        "display": "24 HR dexmethylphenidate hydrochloride 35 MG Extended Release Oral Capsule [Focalin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1152902",
+        "display": "amphetamine / dextroamphetamine Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1152903",
+        "display": "amphetamine / dextroamphetamine Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1152906",
+        "display": "amphetamine Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1152907",
+        "display": "amphetamine Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1154565",
+        "display": "dextroamphetamine Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1154566",
+        "display": "dextroamphetamine Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1157285",
+        "display": "modafinil Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1157286",
+        "display": "modafinil Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1157802",
+        "display": "dexmethylphenidate Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1158263",
+        "display": "armodafinil Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1158264",
+        "display": "armodafinil Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1158282",
+        "display": "atomoxetine Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1158283",
+        "display": "atomoxetine Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1158298",
+        "display": "dexmethylphenidate Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1161627",
+        "display": "methamphetamine Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1161628",
+        "display": "methamphetamine Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1163482",
+        "display": "methylphenidate Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1163483",
+        "display": "methylphenidate Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1163492",
+        "display": "methyltestosterone / pemoline / yohimbine Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1163493",
+        "display": "methyltestosterone / pemoline / yohimbine Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1164154",
+        "display": "pemoline Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1164155",
+        "display": "pemoline Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1164687",
+        "display": "lisdexamfetamine Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1164688",
+        "display": "lisdexamfetamine Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1168122",
+        "display": "Concerta Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1168123",
+        "display": "Concerta Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1170619",
+        "display": "Adderall Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1170620",
+        "display": "Adderall Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1171880",
+        "display": "Focalin Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1171881",
+        "display": "Focalin Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1174522",
+        "display": "Desoxyn Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1174523",
+        "display": "Desoxyn Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1175838",
+        "display": "Dexedrine Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1175839",
+        "display": "Dexedrine Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1176937",
+        "display": "Methylin Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1179387",
+        "display": "Nuvigil Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1179388",
+        "display": "Nuvigil Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1179519",
+        "display": "ProCentra Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1180205",
+        "display": "Strattera Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1180206",
+        "display": "Strattera Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1182479",
+        "display": "Provigil Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1182480",
+        "display": "Provigil Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1185047",
+        "display": "Metadate Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1185048",
+        "display": "Metadate Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1185343",
+        "display": "Ritalin Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1185344",
+        "display": "Ritalin Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1187603",
+        "display": "Vyvanse Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1187604",
+        "display": "Vyvanse Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1295430",
+        "display": "methylphenidate Transdermal Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1296352",
+        "display": "Daytrana Transdermal Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1312582",
+        "display": "methylphenidate Extended Release Suspension"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1312583",
+        "display": "24 HR methylphenidate hydrochloride 5 MG/ML Extended Release Suspension"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1312586",
+        "display": "methylphenidate Extended Release Suspension [Quillivant]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1312588",
+        "display": "Quillivant Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1312589",
+        "display": "24 HR methylphenidate hydrochloride 5 MG/ML Extended Release Suspension [Quillivant]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1425334",
+        "display": "dextroamphetamine Oral Tablet [Zenzedi]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1425335",
+        "display": "Zenzedi Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1425336",
+        "display": "Zenzedi Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1425337",
+        "display": "dextroamphetamine sulfate 10 MG Oral Tablet [Zenzedi]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1425339",
+        "display": "dextroamphetamine sulfate 5 MG Oral Tablet [Zenzedi]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1425847",
+        "display": "dextroamphetamine sulfate 2.5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1425854",
+        "display": "dextroamphetamine sulfate 7.5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1426251",
+        "display": "dextroamphetamine sulfate 2.5 MG Oral Tablet [Zenzedi]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1426253",
+        "display": "dextroamphetamine sulfate 7.5 MG Oral Tablet [Zenzedi]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1535451",
+        "display": "dextroamphetamine sulfate 15 MG Oral Tablet [Zenzedi]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1535454",
+        "display": "dextroamphetamine sulfate 20 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1535456",
+        "display": "dextroamphetamine sulfate 20 MG Oral Tablet [Zenzedi]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1535470",
+        "display": "dextroamphetamine sulfate 30 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1535472",
+        "display": "dextroamphetamine sulfate 30 MG Oral Tablet [Zenzedi]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1541609",
+        "display": "dextroamphetamine sulfate 10 MG Oral Tablet [Dexedrine]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1593856",
+        "display": "lisdexamfetamine dimesylate 10 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1593858",
+        "display": "lisdexamfetamine dimesylate 10 MG Oral Capsule [Vyvanse]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1600691",
+        "display": "Evekeo Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1600692",
+        "display": "Evekeo Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1600695",
+        "display": "amphetamine sulfate 10 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1600697",
+        "display": "amphetamine Oral Tablet [Evekeo]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1600698",
+        "display": "amphetamine sulfate 10 MG Oral Tablet [Evekeo]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1600700",
+        "display": "amphetamine sulfate 5 MG Oral Tablet [Evekeo]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1648177",
+        "display": "methylphenidate Extended Release Oral Capsule [Aptensio]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1648178",
+        "display": "Aptensio Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1648179",
+        "display": "Aptensio Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1648180",
+        "display": "40/60 Release 24 HR methylphenidate hydrochloride 10 MG Extended Release Oral Capsule [Aptensio]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1648183",
+        "display": "40/60 Release 24 HR methylphenidate hydrochloride 15 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1648185",
+        "display": "40/60 Release 24 HR methylphenidate hydrochloride 15 MG Extended Release Oral Capsule [Aptensio]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1648189",
+        "display": "40/60 Release 24 HR methylphenidate hydrochloride 20 MG Extended Release Oral Capsule [Aptensio]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1648192",
+        "display": "40/60 Release 24 HR methylphenidate hydrochloride 30 MG Extended Release Oral Capsule [Aptensio]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1648195",
+        "display": "40/60 Release 24 HR methylphenidate hydrochloride 40 MG Extended Release Oral Capsule [Aptensio]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1648198",
+        "display": "40/60 Release 24 HR methylphenidate hydrochloride 50 MG Extended Release Oral Capsule [Aptensio]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1648201",
+        "display": "40/60 Release 24 HR methylphenidate hydrochloride 60 MG Extended Release Oral Capsule [Aptensio]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1720585",
+        "display": "amphetamine Extended Release Suspension"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1720586",
+        "display": "24 HR amphetamine 2.5 MG/ML Extended Release Suspension"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1720589",
+        "display": "amphetamine Extended Release Suspension [Dyanavel]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1720591",
+        "display": "Dyanavel Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1720592",
+        "display": "24 HR amphetamine 2.5 MG/ML Extended Release Suspension [Dyanavel]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1727443",
+        "display": "24 HR methylphenidate hydrochloride 20 MG Chewable Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1727448",
+        "display": "QuilliChew Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1727449",
+        "display": "QuilliChew Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1727450",
+        "display": "24 HR methylphenidate hydrochloride 20 MG Chewable Extended Release Oral Tablet [QuilliChew]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1734928",
+        "display": "24 HR methylphenidate hydrochloride 30 MG Chewable Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1734930",
+        "display": "24 HR methylphenidate hydrochloride 30 MG Chewable Extended Release Oral Tablet [QuilliChew]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1734951",
+        "display": "24 HR methylphenidate hydrochloride 40 MG Chewable Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1734953",
+        "display": "24 HR methylphenidate hydrochloride 40 MG Chewable Extended Release Oral Tablet [QuilliChew]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1739802",
+        "display": "amphetamine Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1739803",
+        "display": "24 HR amphetamine 12.5 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1739806",
+        "display": "amphetamine Extended Release Oral Tablet [Adzenys]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1739807",
+        "display": "Adzenys Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1739808",
+        "display": "Adzenys Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1739809",
+        "display": "24 HR amphetamine 12.5 MG Extended Release Oral Tablet [Adzenys]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1739813",
+        "display": "24 HR amphetamine 15.7 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1739815",
+        "display": "24 HR amphetamine 15.7 MG Extended Release Oral Tablet [Adzenys]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1739819",
+        "display": "24 HR amphetamine 18.8 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1739821",
+        "display": "24 HR amphetamine 18.8 MG Extended Release Oral Tablet [Adzenys]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1739825",
+        "display": "24 HR amphetamine 3.1 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1739827",
+        "display": "24 HR amphetamine 3.1 MG Extended Release Oral Tablet [Adzenys]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1739831",
+        "display": "24 HR amphetamine 6.3 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1739833",
+        "display": "24 HR amphetamine 6.3 MG Extended Release Oral Tablet [Adzenys]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1739837",
+        "display": "24 HR amphetamine 9.4 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1739839",
+        "display": "24 HR amphetamine 9.4 MG Extended Release Oral Tablet [Adzenys]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1805912",
+        "display": "methylphenidate Transdermal System"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1805914",
+        "display": "methylphenidate Transdermal System [Daytrana]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1806177",
+        "display": "50/50 Release 24 HR methylphenidate hydrochloride 20 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1806179",
+        "display": "50/50 Release 24 HR methylphenidate hydrochloride 30 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1806181",
+        "display": "30/70 Release 24 HR methylphenidate hydrochloride 10 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1806183",
+        "display": "50/50 Release 24 HR methylphenidate hydrochloride 40 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1806185",
+        "display": "50/50 Release 24 HR methylphenidate hydrochloride 60 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1806187",
+        "display": "30/70 Release 24 HR methylphenidate hydrochloride 20 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1806189",
+        "display": "30/70 Release 24 HR methylphenidate hydrochloride 30 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1806191",
+        "display": "30/70 Release 24 HR methylphenidate hydrochloride 40 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1806193",
+        "display": "30/70 Release 24 HR methylphenidate hydrochloride 50 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1806195",
+        "display": "50/50 Release 24 HR methylphenidate hydrochloride 10 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1806197",
+        "display": "30/70 Release 24 HR methylphenidate hydrochloride 60 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1806200",
+        "display": "40/60 Release 24 HR methylphenidate hydrochloride 10 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1806202",
+        "display": "40/60 Release 24 HR methylphenidate hydrochloride 20 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1806204",
+        "display": "40/60 Release 24 HR methylphenidate hydrochloride 50 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1806206",
+        "display": "40/60 Release 24 HR methylphenidate hydrochloride 30 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1806208",
+        "display": "40/60 Release 24 HR methylphenidate hydrochloride 60 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1806210",
+        "display": "40/60 Release 24 HR methylphenidate hydrochloride 40 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1871455",
+        "display": "lisdexamfetamine Chewable Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1871456",
+        "display": "lisdexamfetamine dimesylate 40 MG Chewable Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1871457",
+        "display": "lisdexamfetamine Chewable Tablet [Vyvanse]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1871459",
+        "display": "lisdexamfetamine dimesylate 40 MG Chewable Tablet [Vyvanse]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1871460",
+        "display": "lisdexamfetamine dimesylate 30 MG Chewable Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1871461",
+        "display": "lisdexamfetamine dimesylate 30 MG Chewable Tablet [Vyvanse]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1871462",
+        "display": "lisdexamfetamine dimesylate 20 MG Chewable Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1871463",
+        "display": "lisdexamfetamine dimesylate 20 MG Chewable Tablet [Vyvanse]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1871464",
+        "display": "lisdexamfetamine dimesylate 10 MG Chewable Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1871465",
+        "display": "lisdexamfetamine dimesylate 10 MG Chewable Tablet [Vyvanse]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1871466",
+        "display": "lisdexamfetamine dimesylate 60 MG Chewable Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1871467",
+        "display": "lisdexamfetamine dimesylate 60 MG Chewable Tablet [Vyvanse]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1871468",
+        "display": "lisdexamfetamine dimesylate 50 MG Chewable Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1871469",
+        "display": "lisdexamfetamine dimesylate 50 MG Chewable Tablet [Vyvanse]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1926838",
+        "display": "methylphenidate Disintegrating Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1926839",
+        "display": "methylphenidate Disintegrating Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1926840",
+        "display": "methylphenidate 17.3 MG Disintegrating Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1926843",
+        "display": "methylphenidate Disintegrating Oral Tablet [Cotempla]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1926844",
+        "display": "Cotempla Disintegrating Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1926845",
+        "display": "Cotempla Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1926846",
+        "display": "Cotempla Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1926847",
+        "display": "methylphenidate 17.3 MG Disintegrating Oral Tablet [Cotempla]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1926849",
+        "display": "methylphenidate 25.9 MG Disintegrating Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1926851",
+        "display": "methylphenidate 25.9 MG Disintegrating Oral Tablet [Cotempla]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1926853",
+        "display": "methylphenidate 8.6 MG Disintegrating Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1926855",
+        "display": "methylphenidate 8.6 MG Disintegrating Oral Tablet [Cotempla]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1927610",
+        "display": "3-Bead 24 HR amphetamine aspartate 12.5 MG / amphetamine sulfate 12.5 MG / dextroamphetamine saccharate 12.5 MG / dextroamphetamine sulfate 12.5 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1927613",
+        "display": "amphetamine / dextroamphetamine Extended Release Oral Capsule [Mydayis]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1927614",
+        "display": "Mydayis Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1927615",
+        "display": "Mydayis Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1927616",
+        "display": "3-Bead 24 HR amphetamine aspartate 12.5 MG / amphetamine sulfate 12.5 MG / dextroamphetamine saccharate 12.5 MG / dextroamphetamine sulfate 12.5 MG Extended Release Oral Capsule [Mydayis]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1927617",
+        "display": "3-Bead 24 HR amphetamine aspartate 6.25 MG / amphetamine sulfate 6.25 MG / dextroamphetamine saccharate 6.25 MG / dextroamphetamine sulfate 6.25 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1927619",
+        "display": "3-Bead 24 HR amphetamine aspartate 6.25 MG / amphetamine sulfate 6.25 MG / dextroamphetamine saccharate 6.25 MG / dextroamphetamine sulfate 6.25 MG Extended Release Oral Capsule [Mydayis]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1927630",
+        "display": "3-Bead 24 HR amphetamine aspartate 3.125 MG / amphetamine sulfate 3.125 MG / dextroamphetamine saccharate 3.125 MG / dextroamphetamine sulfate 3.125 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1927632",
+        "display": "3-Bead 24 HR amphetamine aspartate 3.125 MG / amphetamine sulfate 3.125 MG / dextroamphetamine saccharate 3.125 MG / dextroamphetamine sulfate 3.125 MG Extended Release Oral Capsule [Mydayis]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1927637",
+        "display": "3-Bead 24 HR amphetamine aspartate 9.375 MG / amphetamine sulfate 9.375 MG / dextroamphetamine saccharate 9.375 MG / dextroamphetamine sulfate 9.375 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1927639",
+        "display": "3-Bead 24 HR amphetamine aspartate 9.375 MG / amphetamine sulfate 9.375 MG / dextroamphetamine saccharate 9.375 MG / dextroamphetamine sulfate 9.375 MG Extended Release Oral Capsule [Mydayis]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1945840",
+        "display": "amphetamine 1.25 MG/ML Extended Release Suspension"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "198068",
+        "display": "pemoline 75 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1995461",
+        "display": "24 HR methylphenidate hydrochloride 72 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2001564",
+        "display": "BX Rating 24 HR methylphenidate hydrochloride 18 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2001565",
+        "display": "BX Rating 24 HR methylphenidate hydrochloride 27 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2001566",
+        "display": "BX Rating 24 HR methylphenidate hydrochloride 36 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2001568",
+        "display": "BX Rating 24 HR methylphenidate hydrochloride 54 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2052823",
+        "display": "methylphenidate Extended Release Oral Tablet [Relexxii]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2052824",
+        "display": "Relexxii Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2052825",
+        "display": "Relexxii Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2052826",
+        "display": "24 HR methylphenidate hydrochloride 72 MG Extended Release Oral Tablet [Relexxii]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "205324",
+        "display": "modafinil 200 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2118893",
+        "display": "amphetamine Disintegrating Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2118894",
+        "display": "amphetamine Disintegrating Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2118895",
+        "display": "amphetamine sulfate 5 MG Disintegrating Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2118896",
+        "display": "amphetamine sulfate 10 MG Disintegrating Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2118898",
+        "display": "amphetamine sulfate 15 MG Disintegrating Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2118900",
+        "display": "amphetamine sulfate 20 MG Disintegrating Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2121753",
+        "display": "solriamfetol Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2121754",
+        "display": "solriamfetol Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2121755",
+        "display": "solriamfetol Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2121756",
+        "display": "solriamfetol 75 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2121758",
+        "display": "solriamfetol 150 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2121761",
+        "display": "solriamfetol Oral Tablet [Sunosi]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2121762",
+        "display": "Sunosi Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2121763",
+        "display": "Sunosi Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2121764",
+        "display": "solriamfetol 75 MG Oral Tablet [Sunosi]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "213471",
+        "display": "modafinil 200 MG Oral Tablet [Provigil]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2168841",
+        "display": "methylphenidate Extended Release Oral Capsule [Jornay]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2168842",
+        "display": "Jornay Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2168843",
+        "display": "Jornay Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2168857",
+        "display": "Evening Dosing 24 HR methylphenidate hydrochloride 60 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2168859",
+        "display": "Evening Dosing 24 HR methylphenidate hydrochloride 60 MG Extended Release Oral Capsule [Jornay]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2168861",
+        "display": "Evening Dosing 24 HR methylphenidate hydrochloride 80 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2168863",
+        "display": "Evening Dosing 24 HR methylphenidate hydrochloride 80 MG Extended Release Oral Capsule [Jornay]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2168864",
+        "display": "Evening Dosing 24 HR methylphenidate hydrochloride 100 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2168865",
+        "display": "Evening Dosing 24 HR methylphenidate hydrochloride 100 MG Extended Release Oral Capsule [Jornay]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2168866",
+        "display": "Evening Dosing 24 HR methylphenidate hydrochloride 20 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2168867",
+        "display": "Evening Dosing 24 HR methylphenidate hydrochloride 20 MG Extended Release Oral Capsule [Jornay]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2168868",
+        "display": "Evening Dosing 24 HR methylphenidate hydrochloride 40 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2168869",
+        "display": "Evening Dosing 24 HR methylphenidate hydrochloride 40 MG Extended Release Oral Capsule [Jornay]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2173841",
+        "display": "solriamfetol 150 MG Oral Tablet [Sunosi]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2175794",
+        "display": "amphetamine Disintegrating Oral Tablet [Evekeo]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2175795",
+        "display": "Evekeo Disintegrating Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2175796",
+        "display": "amphetamine sulfate 10 MG Disintegrating Oral Tablet [Evekeo]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2175891",
+        "display": "amphetamine sulfate 15 MG Disintegrating Oral Tablet [Evekeo]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2175893",
+        "display": "amphetamine sulfate 20 MG Disintegrating Oral Tablet [Evekeo]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2175894",
+        "display": "amphetamine sulfate 5 MG Disintegrating Oral Tablet [Evekeo]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "226426",
+        "display": "modafinil 100 MG Oral Tablet [Provigil]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2270756",
+        "display": "methylphenidate Chewable Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2270758",
+        "display": "methylphenidate Chewable Extended Release Oral Tablet [QuilliChew]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2562180",
+        "display": "dexmethylphenidate / serdexmethylphenidate Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2562181",
+        "display": "dexmethylphenidate / serdexmethylphenidate Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2562186",
+        "display": "dexmethylphenidate 5.2 MG / serdexmethylphenidate 26.1 MG Oral Capsule [Azstarys]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2562187",
+        "display": "dexmethylphenidate 5.2 MG / serdexmethylphenidate 26.1 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2562189",
+        "display": "dexmethylphenidate / serdexmethylphenidate Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2562191",
+        "display": "dexmethylphenidate 7.8 MG / serdexmethylphenidate 39.2 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2562194",
+        "display": "dexmethylphenidate 10.4 MG / serdexmethylphenidate 52.3 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2562198",
+        "display": "dexmethylphenidate / serdexmethylphenidate Oral Capsule [Azstarys]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2562199",
+        "display": "dexmethylphenidate 10.4 MG / serdexmethylphenidate 52.3 MG Oral Capsule [Azstarys]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2562200",
+        "display": "Azstarys Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2562203",
+        "display": "Azstarys Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2562204",
+        "display": "dexmethylphenidate 7.8 MG / serdexmethylphenidate 39.2 MG Oral Capsule [Azstarys]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2585457",
+        "display": "Dyanavel Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2585458",
+        "display": "amphetamine Extended Release Oral Tablet [Dyanavel]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2585460",
+        "display": "24 HR amphetamine 10 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2585461",
+        "display": "24 HR amphetamine 10 MG Extended Release Oral Tablet [Dyanavel]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2585462",
+        "display": "24 HR amphetamine 15 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2585465",
+        "display": "24 HR amphetamine 15 MG Extended Release Oral Tablet [Dyanavel]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2585468",
+        "display": "24 HR amphetamine 20 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2585471",
+        "display": "24 HR amphetamine 20 MG Extended Release Oral Tablet [Dyanavel]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2585473",
+        "display": "24 HR amphetamine 5 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2585476",
+        "display": "24 HR amphetamine 5 MG Extended Release Oral Tablet [Dyanavel]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "260218",
+        "display": "modafinil 100 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2605796",
+        "display": "24 HR methylphenidate hydrochloride 63 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2605798",
+        "display": "24 HR methylphenidate hydrochloride 45 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2605943",
+        "display": "24 HR methylphenidate hydrochloride 45 MG Extended Release Oral Tablet [Relexxii]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2605946",
+        "display": "24 HR methylphenidate hydrochloride 63 MG Extended Release Oral Tablet [Relexxii]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "261983",
+        "display": "pemoline 37.5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2624699",
+        "display": "dextroamphetamine Transdermal Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2624700",
+        "display": "dextroamphetamine Transdermal System"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2624701",
+        "display": "9 HR dextroamphetamine 1.5 MG/HR Transdermal System"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2624706",
+        "display": "Xelstrym Transdermal Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2624707",
+        "display": "dextroamphetamine Transdermal System [Xelstrym]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2624708",
+        "display": "9 HR dextroamphetamine 1.5 MG/HR Transdermal System [Xelstrym]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2624712",
+        "display": "9 HR dextroamphetamine 2 MG/HR Transdermal System"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2624715",
+        "display": "9 HR dextroamphetamine 2 MG/HR Transdermal System [Xelstrym]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2624726",
+        "display": "9 HR dextroamphetamine 0.5 MG/HR Transdermal System"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2624729",
+        "display": "9 HR dextroamphetamine 0.5 MG/HR Transdermal System [Xelstrym]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2624732",
+        "display": "9 HR dextroamphetamine 1 MG/HR Transdermal System"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2624735",
+        "display": "9 HR dextroamphetamine 1 MG/HR Transdermal System [Xelstrym]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2668496",
+        "display": "24 HR methylphenidate hydrochloride 18 MG Extended Release Oral Tablet [Relexxii]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2668499",
+        "display": "24 HR methylphenidate hydrochloride 27 MG Extended Release Oral Tablet [Relexxii]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2668502",
+        "display": "24 HR methylphenidate hydrochloride 36 MG Extended Release Oral Tablet [Relexxii]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2668505",
+        "display": "24 HR methylphenidate hydrochloride 54 MG Extended Release Oral Tablet [Relexxii]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2726045",
+        "display": "lisdexamfetamine Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2726048",
+        "display": "lisdexamfetamine dimesylate 10 MG/ML Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2726051",
+        "display": "Arynta Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2726053",
+        "display": "lisdexamfetamine Oral Solution [Arynta]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2726055",
+        "display": "lisdexamfetamine dimesylate 10 MG/ML Oral Solution [Arynta]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2739830",
+        "display": "atomoxetine Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2739831",
+        "display": "atomoxetine 4 MG/ML Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2739834",
+        "display": "Atoncy Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2739836",
+        "display": "atomoxetine Oral Solution [Atoncy]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2739837",
+        "display": "atomoxetine 4 MG/ML Oral Solution [Atoncy]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "315164",
+        "display": "pemoline 37.5 MG Chewable Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "349591",
+        "display": "atomoxetine 10 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "349592",
+        "display": "atomoxetine 18 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "349593",
+        "display": "atomoxetine 25 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "349594",
+        "display": "atomoxetine 40 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "349595",
+        "display": "atomoxetine 60 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "352317",
+        "display": "atomoxetine 10 MG Oral Capsule [Strattera]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "352318",
+        "display": "atomoxetine 18 MG Oral Capsule [Strattera]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "352319",
+        "display": "atomoxetine 25 MG Oral Capsule [Strattera]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "352320",
+        "display": "atomoxetine 40 MG Oral Capsule [Strattera]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "352321",
+        "display": "atomoxetine 60 MG Oral Capsule [Strattera]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "366499",
+        "display": "atomoxetine Oral Capsule [Strattera]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "368252",
+        "display": "modafinil Oral Tablet [Provigil]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "368776",
+        "display": "methylphenidate Oral Tablet [Ritalin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "369057",
+        "display": "methamphetamine Oral Tablet [Desoxyn]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "369176",
+        "display": "dextroamphetamine Oral Tablet [Dexedrine]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "369443",
+        "display": "dexmethylphenidate Oral Tablet [Focalin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "370331",
+        "display": "methylphenidate Extended Release Oral Tablet [Concerta]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "370893",
+        "display": "amphetamine Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "371751",
+        "display": "dextroamphetamine Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "371753",
+        "display": "dextroamphetamine Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "372809",
+        "display": "methamphetamine Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "372861",
+        "display": "methylphenidate Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "372862",
+        "display": "methylphenidate Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "372944",
+        "display": "modafinil Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "373252",
+        "display": "pemoline Chewable Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "373253",
+        "display": "pemoline Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "374655",
+        "display": "methylphenidate Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "376410",
+        "display": "amphetamine / dextroamphetamine Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "378308",
+        "display": "atomoxetine Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "378713",
+        "display": "dexmethylphenidate Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "378856",
+        "display": "amphetamine / dextroamphetamine Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "379268",
+        "display": "methyltestosterone / pemoline / yohimbine Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "476365",
+        "display": "methylphenidate Chewable Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "476368",
+        "display": "methylphenidate Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "540479",
+        "display": "amphetamine / dextroamphetamine Extended Release Oral Capsule [Adderall]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "541363",
+        "display": "amphetamine aspartate 7.5 MG / amphetamine sulfate 7.5 MG / dextroamphetamine saccharate 7.5 MG / dextroamphetamine sulfate 7.5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "541365",
+        "display": "amphetamine aspartate 7.5 MG / amphetamine sulfate 7.5 MG / dextroamphetamine saccharate 7.5 MG / dextroamphetamine sulfate 7.5 MG Oral Tablet [Adderall]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "541878",
+        "display": "amphetamine aspartate 1.25 MG / amphetamine sulfate 1.25 MG / dextroamphetamine saccharate 1.25 MG / dextroamphetamine sulfate 1.25 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "541879",
+        "display": "amphetamine aspartate 1.25 MG / amphetamine sulfate 1.25 MG / dextroamphetamine saccharate 1.25 MG / dextroamphetamine sulfate 1.25 MG Oral Tablet [Adderall]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "541892",
+        "display": "amphetamine aspartate 2.5 MG / amphetamine sulfate 2.5 MG / dextroamphetamine saccharate 2.5 MG / dextroamphetamine sulfate 2.5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "541894",
+        "display": "amphetamine aspartate 2.5 MG / amphetamine sulfate 2.5 MG / dextroamphetamine saccharate 2.5 MG / dextroamphetamine sulfate 2.5 MG Oral Tablet [Adderall]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "543272",
+        "display": "methylphenidate Oral Solution [Methylin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "562319",
+        "display": "pemoline 18.8 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "577227",
+        "display": "dexmethylphenidate Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "577957",
+        "display": "amphetamine aspartate 3.75 MG / amphetamine sulfate 3.75 MG / dextroamphetamine saccharate 3.75 MG / dextroamphetamine sulfate 3.75 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "577959",
+        "display": "amphetamine / dextroamphetamine Oral Tablet [Adderall]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "577960",
+        "display": "amphetamine aspartate 3.75 MG / amphetamine sulfate 3.75 MG / dextroamphetamine saccharate 3.75 MG / dextroamphetamine sulfate 3.75 MG Oral Tablet [Adderall]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "577961",
+        "display": "amphetamine aspartate 5 MG / amphetamine sulfate 5 MG / dextroamphetamine saccharate 5 MG / dextroamphetamine sulfate 5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "577962",
+        "display": "amphetamine aspartate 5 MG / amphetamine sulfate 5 MG / dextroamphetamine saccharate 5 MG / dextroamphetamine sulfate 5 MG Oral Tablet [Adderall]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "583299",
+        "display": "dexmethylphenidate Extended Release Oral Capsule [Focalin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "608139",
+        "display": "atomoxetine 100 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "608143",
+        "display": "atomoxetine 80 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "608682",
+        "display": "methylphenidate Extended Release Oral Capsule [Ritalin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "617945",
+        "display": "atomoxetine 100 MG Oral Capsule [Strattera]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "617947",
+        "display": "atomoxetine 80 MG Oral Capsule [Strattera]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "630810",
+        "display": "methylphenidate Extended Release Oral Capsule [Metadate]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "687043",
+        "display": "amphetamine aspartate 3.125 MG / amphetamine sulfate 3.125 MG / dextroamphetamine saccharate 3.125 MG / dextroamphetamine sulfate 3.125 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "687045",
+        "display": "amphetamine aspartate 3.125 MG / amphetamine sulfate 3.125 MG / dextroamphetamine saccharate 3.125 MG / dextroamphetamine sulfate 3.125 MG Oral Tablet [Adderall]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "700812",
+        "display": "lisdexamfetamine Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "705294",
+        "display": "lisdexamfetamine Oral Capsule [Vyvanse]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "724858",
+        "display": "armodafinil Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "724859",
+        "display": "armodafinil 150 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "724861",
+        "display": "armodafinil 250 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "724863",
+        "display": "armodafinil 50 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "753436",
+        "display": "9 HR methylphenidate 1.11 MG/HR Transdermal System"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "753437",
+        "display": "9 HR methylphenidate 1.11 MG/HR Transdermal System [Daytrana]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "753438",
+        "display": "9 HR methylphenidate 1.67 MG/HR Transdermal System"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "753439",
+        "display": "9 HR methylphenidate 1.67 MG/HR Transdermal System [Daytrana]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "753440",
+        "display": "9 HR methylphenidate 2.22 MG/HR Transdermal System"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "753441",
+        "display": "9 HR methylphenidate 3.33 MG/HR Transdermal System"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "753442",
+        "display": "9 HR methylphenidate 2.22 MG/HR Transdermal System [Daytrana]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "753443",
+        "display": "9 HR methylphenidate 3.33 MG/HR Transdermal System [Daytrana]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "757335",
+        "display": "dextroamphetamine Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "805658",
+        "display": "armodafinil Oral Tablet [Nuvigil]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "805659",
+        "display": "armodafinil 150 MG Oral Tablet [Nuvigil]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "805661",
+        "display": "armodafinil 250 MG Oral Tablet [Nuvigil]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "805663",
+        "display": "armodafinil 50 MG Oral Tablet [Nuvigil]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "847178",
+        "display": "dextroamphetamine Oral Solution [ProCentra]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "854830",
+        "display": "lisdexamfetamine dimesylate 20 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "854832",
+        "display": "lisdexamfetamine dimesylate 20 MG Oral Capsule [Vyvanse]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "854834",
+        "display": "lisdexamfetamine dimesylate 30 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "854836",
+        "display": "lisdexamfetamine dimesylate 30 MG Oral Capsule [Vyvanse]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "854838",
+        "display": "lisdexamfetamine dimesylate 40 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "854840",
+        "display": "lisdexamfetamine dimesylate 40 MG Oral Capsule [Vyvanse]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "854842",
+        "display": "lisdexamfetamine dimesylate 70 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "854844",
+        "display": "lisdexamfetamine dimesylate 70 MG Oral Capsule [Vyvanse]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "854846",
+        "display": "lisdexamfetamine dimesylate 60 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "854848",
+        "display": "lisdexamfetamine dimesylate 60 MG Oral Capsule [Vyvanse]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "854850",
+        "display": "lisdexamfetamine dimesylate 50 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "854852",
+        "display": "lisdexamfetamine dimesylate 50 MG Oral Capsule [Vyvanse]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "861221",
+        "display": "24 HR amphetamine aspartate 2.5 MG / amphetamine sulfate 2.5 MG / dextroamphetamine saccharate 2.5 MG / dextroamphetamine sulfate 2.5 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "861222",
+        "display": "24 HR amphetamine aspartate 2.5 MG / amphetamine sulfate 2.5 MG / dextroamphetamine saccharate 2.5 MG / dextroamphetamine sulfate 2.5 MG Extended Release Oral Capsule [Adderall]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "861223",
+        "display": "24 HR amphetamine aspartate 3.75 MG / amphetamine sulfate 3.75 MG / dextroamphetamine saccharate 3.75 MG / dextroamphetamine sulfate 3.75 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "861224",
+        "display": "24 HR amphetamine aspartate 3.75 MG / amphetamine sulfate 3.75 MG / dextroamphetamine saccharate 3.75 MG / dextroamphetamine sulfate 3.75 MG Extended Release Oral Capsule [Adderall]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "861225",
+        "display": "24 HR amphetamine aspartate 5 MG / amphetamine sulfate 5 MG / dextroamphetamine saccharate 5 MG / dextroamphetamine sulfate 5 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "861226",
+        "display": "24 HR amphetamine aspartate 5 MG / amphetamine sulfate 5 MG / dextroamphetamine saccharate 5 MG / dextroamphetamine sulfate 5 MG Extended Release Oral Capsule [Adderall]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "861227",
+        "display": "24 HR amphetamine aspartate 6.25 MG / amphetamine sulfate 6.25 MG / dextroamphetamine saccharate 6.25 MG / dextroamphetamine sulfate 6.25 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "861228",
+        "display": "24 HR amphetamine aspartate 6.25 MG / amphetamine sulfate 6.25 MG / dextroamphetamine saccharate 6.25 MG / dextroamphetamine sulfate 6.25 MG Extended Release Oral Capsule [Adderall]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "861232",
+        "display": "24 HR amphetamine aspartate 7.5 MG / amphetamine sulfate 7.5 MG / dextroamphetamine saccharate 7.5 MG / dextroamphetamine sulfate 7.5 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "861233",
+        "display": "24 HR amphetamine aspartate 7.5 MG / amphetamine sulfate 7.5 MG / dextroamphetamine saccharate 7.5 MG / dextroamphetamine sulfate 7.5 MG Extended Release Oral Capsule [Adderall]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "861237",
+        "display": "24 HR amphetamine aspartate 1.25 MG / amphetamine sulfate 1.25 MG / dextroamphetamine saccharate 1.25 MG / dextroamphetamine sulfate 1.25 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "861238",
+        "display": "24 HR amphetamine aspartate 1.25 MG / amphetamine sulfate 1.25 MG / dextroamphetamine saccharate 1.25 MG / dextroamphetamine sulfate 1.25 MG Extended Release Oral Capsule [Adderall]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "861960",
+        "display": "armodafinil 200 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "861962",
+        "display": "armodafinil 200 MG Oral Tablet [Nuvigil]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "880426",
+        "display": "dextroamphetamine Extended Release Oral Capsule [Dexedrine]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "884385",
+        "display": "dextroamphetamine sulfate 10 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "884386",
+        "display": "dextroamphetamine sulfate 5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "884520",
+        "display": "dextroamphetamine sulfate 10 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "884522",
+        "display": "dextroamphetamine sulfate 1 MG/ML Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "884526",
+        "display": "dextroamphetamine sulfate 1 MG/ML Oral Solution [ProCentra]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "884528",
+        "display": "dextroamphetamine sulfate 10 MG Extended Release Oral Capsule [Dexedrine]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "884532",
+        "display": "dextroamphetamine sulfate 15 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "884534",
+        "display": "dextroamphetamine sulfate 15 MG Extended Release Oral Capsule [Dexedrine]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "884535",
+        "display": "dextroamphetamine sulfate 5 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "884537",
+        "display": "dextroamphetamine sulfate 5 MG Extended Release Oral Capsule [Dexedrine]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "884655",
+        "display": "amphetamine sulfate 5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "884684",
+        "display": "dextroamphetamine sulfate 15 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "885414",
+        "display": "methylphenidate Extended Release Oral Tablet [Metadate]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "899439",
+        "display": "24 HR dexmethylphenidate hydrochloride 10 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "899441",
+        "display": "24 HR dexmethylphenidate hydrochloride 10 MG Extended Release Oral Capsule [Focalin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "899461",
+        "display": "24 HR dexmethylphenidate hydrochloride 15 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "899463",
+        "display": "24 HR dexmethylphenidate hydrochloride 15 MG Extended Release Oral Capsule [Focalin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "899485",
+        "display": "24 HR dexmethylphenidate hydrochloride 20 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "899487",
+        "display": "24 HR dexmethylphenidate hydrochloride 20 MG Extended Release Oral Capsule [Focalin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "899495",
+        "display": "24 HR dexmethylphenidate hydrochloride 30 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "899497",
+        "display": "24 HR dexmethylphenidate hydrochloride 30 MG Extended Release Oral Capsule [Focalin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "899511",
+        "display": "24 HR dexmethylphenidate hydrochloride 5 MG Extended Release Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "899513",
+        "display": "24 HR dexmethylphenidate hydrochloride 5 MG Extended Release Oral Capsule [Focalin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "899518",
+        "display": "dexmethylphenidate hydrochloride 5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "899519",
+        "display": "dexmethylphenidate hydrochloride 5 MG Oral Tablet [Focalin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "899548",
+        "display": "dexmethylphenidate hydrochloride 10 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "899549",
+        "display": "dexmethylphenidate hydrochloride 10 MG Oral Tablet [Focalin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "899557",
+        "display": "dexmethylphenidate hydrochloride 2.5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "899559",
+        "display": "dexmethylphenidate hydrochloride 2.5 MG Oral Tablet [Focalin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "977860",
+        "display": "methamphetamine hydrochloride 5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "977861",
+        "display": "methamphetamine hydrochloride 5 MG Oral Tablet [Desoxyn]"
+      }
+    ]
+  }
+}

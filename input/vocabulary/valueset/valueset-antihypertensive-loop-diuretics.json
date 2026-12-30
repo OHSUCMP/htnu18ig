@@ -1,0 +1,613 @@
+{
+  "resourceType": "ValueSet",
+  "id": "antihypertensive-loop-diuretics",
+  "url": "http://fhir.org/guides/ohsuhypertensionig/ValueSet/antihypertensive-loop-diuretics",
+  "version": "20261229",
+  "name": "LoopDiuretics",
+  "title": "Loop Diuretics",
+  "status": "draft",
+  "date": "2026-12-29",
+  "publisher": "Oregon Health and Science University (OHSU)",
+  "description": "Oral drug products in RxNorm containing an ingredient in ATC class(es) C03C, obtained from the NLM RxClass and RxNav APIs. Combination products are included in the value set of each class they contain. Also includes oral products with these ingredients carried over from VSAC value sets 2.16.840.1.113762.1.4.1178.10 and 2.16.840.1.113762.1.4.1200.242, some of which are retired RxNorm concepts. This is a point-in-time expansion and should be regenerated periodically.",
+  "expansion": {
+    "timestamp": "2026-12-29T00:00:00-08:00",
+    "total": 99,
+    "offset": 0,
+    "contains": [
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "104220",
+        "display": "furosemide 4 MG/ML Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "104222",
+        "display": "bumetanide 5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1151343",
+        "display": "bumetanide / potassium chloride Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1151344",
+        "display": "bumetanide / potassium chloride Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1151349",
+        "display": "bumetanide Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1151350",
+        "display": "bumetanide Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1151594",
+        "display": "amiloride / bumetanide Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1151595",
+        "display": "amiloride / bumetanide Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1151600",
+        "display": "amiloride / furosemide Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1151601",
+        "display": "amiloride / furosemide Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1156816",
+        "display": "ethacrynate Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1156817",
+        "display": "ethacrynate Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1162708",
+        "display": "furosemide / spironolactone Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1162709",
+        "display": "furosemide / spironolactone Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1162710",
+        "display": "furosemide / triamterene Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1162711",
+        "display": "furosemide / triamterene Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1162714",
+        "display": "furosemide Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1162715",
+        "display": "furosemide Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1162752",
+        "display": "torsemide Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1162753",
+        "display": "torsemide Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1168680",
+        "display": "Bumex Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1168681",
+        "display": "Bumex Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1173193",
+        "display": "Edecrin Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1173194",
+        "display": "Edecrin Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1175647",
+        "display": "Lasix Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1175648",
+        "display": "Lasix Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1185374",
+        "display": "Salix - substance Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1185375",
+        "display": "Salix - substance Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1251903",
+        "display": "ethacrynic acid 25 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1251905",
+        "display": "ethacrynic acid 25 MG Oral Tablet [Edecrin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1251907",
+        "display": "ethacrynic acid 50 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1546051",
+        "display": "furosemide Oral Tablet [Disal]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1546052",
+        "display": "Disal Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1546053",
+        "display": "Disal Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1546054",
+        "display": "furosemide 12.5 MG Oral Tablet [Disal]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1546056",
+        "display": "furosemide 50 MG Oral Tablet [Disal]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197417",
+        "display": "bumetanide 0.5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197418",
+        "display": "bumetanide 1 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197419",
+        "display": "bumetanide 2 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197730",
+        "display": "furosemide 10 MG/ML Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197731",
+        "display": "furosemide 8 MG/ML Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "197732",
+        "display": "furosemide 80 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "198369",
+        "display": "torsemide 10 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "198370",
+        "display": "torsemide 100 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "198371",
+        "display": "torsemide 20 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "198372",
+        "display": "torsemide 5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "199610",
+        "display": "furosemide 500 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "200801",
+        "display": "furosemide 20 MG Oral Tablet [Lasix]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "200809",
+        "display": "furosemide 40 MG Oral Tablet [Lasix]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "205488",
+        "display": "bumetanide 0.5 MG Oral Tablet [Bumex]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "205489",
+        "display": "bumetanide 1 MG Oral Tablet [Bumex]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "205490",
+        "display": "bumetanide 2 MG Oral Tablet [Bumex]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "205732",
+        "display": "furosemide 80 MG Oral Tablet [Lasix]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "208076",
+        "display": "torsemide 10 MG Oral Tablet [Demadex]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "208081",
+        "display": "torsemide 20 MG Oral Tablet [Demadex]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "246399",
+        "display": "furosemide 20 MG / spironolactone 50 MG Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "248657",
+        "display": "furosemide 50 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "250044",
+        "display": "torsemide 2.5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "250660",
+        "display": "bumetanide 0.2 MG/ML Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "250708",
+        "display": "furosemide 40 MG / triamterene 50 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "251308",
+        "display": "furosemide 1 MG/ML Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2589874",
+        "display": "Soaanz Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2589875",
+        "display": "Soaanz Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2589876",
+        "display": "torsemide Oral Tablet [Soaanz]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2589877",
+        "display": "torsemide 20 MG Oral Tablet [Soaanz]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2589881",
+        "display": "torsemide 40 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2589883",
+        "display": "torsemide 40 MG Oral Tablet [Soaanz]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2589885",
+        "display": "torsemide 60 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2589887",
+        "display": "torsemide 60 MG Oral Tablet [Soaanz]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2682554",
+        "display": "torsemide Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2682555",
+        "display": "torsemide 2 MG/ML Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2682558",
+        "display": "Upcard Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2682560",
+        "display": "torsemide Oral Solution [Upcard]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "2682561",
+        "display": "torsemide 2 MG/ML Oral Solution [Upcard]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "310429",
+        "display": "furosemide 20 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "313988",
+        "display": "furosemide 40 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "368487",
+        "display": "furosemide Oral Tablet [Lasix]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "369375",
+        "display": "bumetanide Oral Tablet [Bumex]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "370847",
+        "display": "amiloride / furosemide Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "370850",
+        "display": "amiloride / bumetanide Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "371157",
+        "display": "bumetanide Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "371158",
+        "display": "bumetanide Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "372280",
+        "display": "furosemide Oral Solution"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "372281",
+        "display": "furosemide Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "373944",
+        "display": "furosemide / spironolactone Oral Capsule"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "374168",
+        "display": "torsemide Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "374196",
+        "display": "furosemide / triamterene Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "431610",
+        "display": "bumetanide 0.5 MG / potassium chloride 573 MG Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "438106",
+        "display": "bumetanide / potassium chloride Extended Release Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "617327",
+        "display": "ethacrynate Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "619260",
+        "display": "ethacrynate Oral Tablet [Edecrin]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "630032",
+        "display": "furosemide 12.5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "630034",
+        "display": "furosemide Oral Tablet [Salix - substance]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "630035",
+        "display": "furosemide 12.5 MG Oral Tablet [Salix - substance]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "645036",
+        "display": "furosemide 50 MG Oral Tablet [Salix - substance]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "977890",
+        "display": "amiloride hydrochloride 10 MG / furosemide 80 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "977945",
+        "display": "amiloride hydrochloride 2.5 MG / furosemide 20 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "977951",
+        "display": "amiloride hydrochloride 5 MG / bumetanide 1 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "977959",
+        "display": "amiloride hydrochloride 5 MG / furosemide 40 MG Oral Tablet"
+      }
+    ]
+  }
+}

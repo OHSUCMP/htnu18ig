@@ -1,0 +1,247 @@
+{
+  "resourceType": "ValueSet",
+  "id": "antihypertensive-direct-renin-inhibitors",
+  "url": "http://fhir.org/guides/ohsuhypertensionig/ValueSet/antihypertensive-direct-renin-inhibitors",
+  "version": "20261229",
+  "name": "DirectReninInhibitors",
+  "title": "Direct Renin Inhibitors",
+  "status": "draft",
+  "date": "2026-12-29",
+  "publisher": "Oregon Health and Science University (OHSU)",
+  "description": "Oral drug products in RxNorm containing an ingredient in ATC class(es) C09XA, obtained from the NLM RxClass and RxNav APIs. Combination products are included in the value set of each class they contain. This is a point-in-time expansion and should be regenerated periodically.",
+  "expansion": {
+    "timestamp": "2026-12-29T00:00:00-08:00",
+    "total": 38,
+    "offset": 0,
+    "contains": [
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1009218",
+        "display": "aliskiren / amlodipine Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1011710",
+        "display": "aliskiren 150 MG / hydrochlorothiazide 12.5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1011712",
+        "display": "aliskiren 150 MG / hydrochlorothiazide 12.5 MG Oral Tablet [Tekturna HCT]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1011713",
+        "display": "aliskiren 150 MG / hydrochlorothiazide 25 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1011715",
+        "display": "aliskiren 150 MG / hydrochlorothiazide 25 MG Oral Tablet [Tekturna HCT]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1011718",
+        "display": "aliskiren 150 MG / valsartan 160 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1011729",
+        "display": "aliskiren 300 MG / valsartan 320 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1011736",
+        "display": "aliskiren 150 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1011738",
+        "display": "aliskiren 150 MG Oral Tablet [Tekturna]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1011739",
+        "display": "aliskiren 300 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1011741",
+        "display": "aliskiren 300 MG Oral Tablet [Tekturna]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1011750",
+        "display": "aliskiren 300 MG / hydrochlorothiazide 12.5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1011752",
+        "display": "aliskiren 300 MG / hydrochlorothiazide 12.5 MG Oral Tablet [Tekturna HCT]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1011753",
+        "display": "aliskiren 300 MG / hydrochlorothiazide 25 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1011755",
+        "display": "aliskiren 300 MG / hydrochlorothiazide 25 MG Oral Tablet [Tekturna HCT]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1050796",
+        "display": "aliskiren / amlodipine / hydrochlorothiazide Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1050798",
+        "display": "aliskiren 150 MG / amlodipine 5 MG / hydrochlorothiazide 12.5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1050803",
+        "display": "aliskiren 300 MG / amlodipine 10 MG / hydrochlorothiazide 12.5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1050806",
+        "display": "aliskiren 300 MG / amlodipine 10 MG / hydrochlorothiazide 25 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1050809",
+        "display": "aliskiren 300 MG / amlodipine 5 MG / hydrochlorothiazide 12.5 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1050812",
+        "display": "aliskiren 300 MG / amlodipine 5 MG / hydrochlorothiazide 25 MG Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1164294",
+        "display": "aliskiren / amlodipine / hydrochlorothiazide Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1164880",
+        "display": "aliskiren / amlodipine / hydrochlorothiazide Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1164883",
+        "display": "aliskiren / hydrochlorothiazide Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1164884",
+        "display": "aliskiren / hydrochlorothiazide Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1164885",
+        "display": "aliskiren / valsartan Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1164886",
+        "display": "aliskiren / valsartan Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1164887",
+        "display": "aliskiren Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1164888",
+        "display": "aliskiren Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1180880",
+        "display": "Tekturna Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1180881",
+        "display": "Tekturna Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1430140",
+        "display": "Tekturna HCT Oral Product"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "1430141",
+        "display": "Tekturna HCT Pill"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "692500",
+        "display": "aliskiren Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "700404",
+        "display": "aliskiren Oral Tablet [Tekturna]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "754717",
+        "display": "aliskiren / hydrochlorothiazide Oral Tablet"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "758550",
+        "display": "aliskiren / hydrochlorothiazide Oral Tablet [Tekturna HCT]"
+      },
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "version": "12072026",
+        "code": "864774",
+        "display": "aliskiren / valsartan Oral Tablet"
+      }
+    ]
+  }
+}
