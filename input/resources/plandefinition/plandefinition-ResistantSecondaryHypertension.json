@@ -9,7 +9,7 @@
     }
   ],
   "version": "0.1",
-  "name": "Resistant and Secondary Hypertension",
+  "name": "ResistantSecondaryHypertension",
   "title": "Resistant and Secondary Hypertension",
   "type": {
     "coding": [
@@ -21,10 +21,10 @@
     ]
   },
   "status": "draft",
-  "date": "2020-02-04T00:00:00-08:00",
+  "date": "2026-12-29T00:00:00-08:00",
   "publisher": "Oregon Health and Science University (OHSU)",
-  "description": "This PlanDefinition provides patient recommendations relating to resistant and secondary hypertension.",
-  "purpose": "REVISE THIS",
+  "description": "This PlanDefinition identifies possible resistant hypertension, and patients who should be evaluated for secondary causes of hypertension.",
+  "purpose": "The purpose of this is to identify patients with resistant hypertension or indications of secondary hypertension, and recommend appropriate screening, evaluation, and medication review.",
   "usage": "This is to be used in conjunction with a patient-facing FHIR application.",
   "useContext": [
     {
@@ -37,8 +37,8 @@
         "coding": [
           {
             "system": "http://snomed.info/sct",
-            "code": "371622005",
-            "display": "Elevated BP without HTN diagnosis"
+            "code": "38341003",
+            "display": "Hypertensive disorder"
           }
         ]
       }
@@ -66,19 +66,21 @@
   ],
   "action": [
     {
-      "title": "Recommendation",
-      "description": "REVISE THIS",
-      "trigger": [{
-        "type": "named-event",
-        "name":"patient-view"
-      }],
+      "title": "Obstructive Sleep Apnea Screening Recommendation",
+      "description": "Recommends STOP-BANG screening for patients with hypertension who have not been screened in the last 2 years.",
+      "trigger": [
+        {
+          "type": "named-event",
+          "name": "patient-view"
+        }
+      ],
       "condition": [
         {
           "kind": "applicability",
           "expression": {
-            "description": "If the patient is in the population",
+            "description": "Determine if patient has hypertension and has no STOP-BANG score in the last 2 years.",
             "language": "text/cql.identifier",
-            "expression": "Provide Recommendation"
+            "expression": "OSA Screening Action Path"
           }
         }
       ],
@@ -86,24 +88,114 @@
         {
           "path": "action.title",
           "expression": {
-            "description": "Patient Recommendation",
+            "description": "Recommendation for obstructive sleep apnea screening",
             "language": "text/cql.identifier",
-            "expression": "Recommendation"
+            "expression": "OSA Screening Recommendation"
           }
         },
         {
           "path": "action.description",
           "expression": {
-            "description": "Rationale for recommendation type.",
+            "description": "Rationale for obstructive sleep apnea screening",
             "language": "text/cql.identifier",
-            "expression": "Rationale Combined Data"
+            "expression": "OSA Screening Rationale Combined Data"
           }
         },
         {
           "path": "action.extension",
           "expression": {
             "language": "text/cql.identifier",
-            "expression": "Indicator Status"
+            "expression": "OSA Screening Indicator Status"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Secondary Hypertension Evaluation Recommendation",
+      "description": "Recommends evaluation for secondary hypertension for patients with resistant hypertension, hypokalemia, an at-risk STOP-BANG score, or young onset hypertension.",
+      "trigger": [
+        {
+          "type": "named-event",
+          "name": "patient-view"
+        }
+      ],
+      "condition": [
+        {
+          "kind": "applicability",
+          "expression": {
+            "description": "Determine if patient meets any criteria for secondary hypertension evaluation.",
+            "language": "text/cql.identifier",
+            "expression": "Secondary Hypertension Action Path"
+          }
+        }
+      ],
+      "dynamicValue": [
+        {
+          "path": "action.title",
+          "expression": {
+            "description": "Recommendation for secondary hypertension evaluation",
+            "language": "text/cql.identifier",
+            "expression": "Secondary Hypertension Recommendation"
+          }
+        },
+        {
+          "path": "action.description",
+          "expression": {
+            "description": "Rationale for secondary hypertension evaluation",
+            "language": "text/cql.identifier",
+            "expression": "Secondary Hypertension Rationale Combined Data"
+          }
+        },
+        {
+          "path": "action.extension",
+          "expression": {
+            "language": "text/cql.identifier",
+            "expression": "Secondary Hypertension Indicator Status"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Medication Optimization Recommendation",
+      "description": "Recommends medication review for patients with a previously prescribed diuretic that is no longer active, or an active medication that may raise blood pressure.",
+      "trigger": [
+        {
+          "type": "named-event",
+          "name": "patient-view"
+        }
+      ],
+      "condition": [
+        {
+          "kind": "applicability",
+          "expression": {
+            "description": "Determine if patient has a discontinued diuretic or an active interfering medication.",
+            "language": "text/cql.identifier",
+            "expression": "Medication Optimization Action Path"
+          }
+        }
+      ],
+      "dynamicValue": [
+        {
+          "path": "action.title",
+          "expression": {
+            "description": "Recommendation for medication optimization",
+            "language": "text/cql.identifier",
+            "expression": "Medication Optimization Recommendation"
+          }
+        },
+        {
+          "path": "action.description",
+          "expression": {
+            "description": "Rationale for medication optimization",
+            "language": "text/cql.identifier",
+            "expression": "Medication Optimization Rationale Combined Data"
+          }
+        },
+        {
+          "path": "action.extension",
+          "expression": {
+            "language": "text/cql.identifier",
+            "expression": "Medication Optimization Indicator Status"
           }
         }
       ]
