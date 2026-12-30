@@ -1,0 +1,25 @@
+{
+  "resourceType": "MedicationRequest",
+  "id": "medicationrequest-RSH-RestartThiazideAndLoop-2",
+  "note": [
+    {
+      "text": "On-hold Request for loop diuretic"
+    }
+  ],
+  "status": "on-hold",
+  "intent": "order",
+  "medicationCodeableConcept": {
+    "coding": [
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "code": "198371",
+        "display": "torsemide 20 MG Oral Tablet"
+      }
+    ],
+    "text": "torsemide 20 MG Oral Tablet"
+  },
+  "subject": {
+    "reference": "Patient/RSH-RestartThiazideAndLoop"
+  },
+  "authoredOn": "2025-06-15T16:00:00-07:00"
+}

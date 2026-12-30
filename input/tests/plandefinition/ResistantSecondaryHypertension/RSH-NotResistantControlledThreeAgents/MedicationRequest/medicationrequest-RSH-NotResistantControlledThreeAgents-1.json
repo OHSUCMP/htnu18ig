@@ -1,0 +1,25 @@
+{
+  "resourceType": "MedicationRequest",
+  "id": "medicationrequest-RSH-NotResistantControlledThreeAgents-1",
+  "note": [
+    {
+      "text": "Thiazide and potassium-sparing combination, counts as one agent"
+    }
+  ],
+  "status": "active",
+  "intent": "order",
+  "medicationCodeableConcept": {
+    "coding": [
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "code": "310812",
+        "display": "hydrochlorothiazide 25 MG / triamterene 37.5 MG Oral Tablet"
+      }
+    ],
+    "text": "hydrochlorothiazide 25 MG / triamterene 37.5 MG Oral Tablet"
+  },
+  "subject": {
+    "reference": "Patient/RSH-NotResistantControlledThreeAgents"
+  },
+  "authoredOn": "2026-06-15T16:00:00-07:00"
+}

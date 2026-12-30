@@ -1,0 +1,16 @@
+{
+  "resourceType": "Patient",
+  "id": "RSH-OSANeverScreened",
+  "active": true,
+  "name": [
+    {
+      "text": "OSA Never Screened",
+      "family": "Never Screened",
+      "given": [
+        "OSA"
+      ]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1968-12-05"
+}

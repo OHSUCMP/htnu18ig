@@ -1,0 +1,52 @@
+{
+  "resourceType": "Condition",
+  "id": "condition-RSH-ExcludedLowBPCrisis-2",
+  "note": [
+    {
+      "text": "Active hypokalemia; would trigger Secondary Hypertension Evaluation if the patient were in the population"
+    }
+  ],
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+          "code": "problem-list-item",
+          "display": "Problem List Item"
+        }
+      ],
+      "text": "Problem List Item"
+    }
+  ],
+  "clinicalStatus": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+        "code": "active"
+      }
+    ]
+  },
+  "verificationStatus": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+        "code": "confirmed"
+      }
+    ]
+  },
+  "code": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "43339004",
+        "display": "Hypokalemia (disorder)"
+      }
+    ],
+    "text": "Hypokalemia (disorder)"
+  },
+  "subject": {
+    "reference": "Patient/RSH-ExcludedLowBPCrisis"
+  },
+  "onsetDateTime": "2023-06-05T10:00:00-07:00",
+  "recordedDate": "2023-06-05T10:00:00-07:00"
+}

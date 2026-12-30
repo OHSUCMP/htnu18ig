@@ -1,0 +1,16 @@
+{
+  "resourceType": "Patient",
+  "id": "RSH-ResistantPotassiumSparingDiuretic",
+  "active": true,
+  "name": [
+    {
+      "text": "Resistant Potassium-Sparing Diuretic",
+      "family": "Potassium-Sparing Diuretic",
+      "given": [
+        "Resistant"
+      ]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1968-12-05"
+}

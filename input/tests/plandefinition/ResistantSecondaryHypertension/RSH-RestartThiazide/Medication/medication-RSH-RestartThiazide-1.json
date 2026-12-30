@@ -1,0 +1,13 @@
+{
+  "resourceType": "Medication",
+  "id": "medication-RSH-RestartThiazide-1",
+  "code": {
+    "coding": [
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "code": "310798",
+        "display": "hydrochlorothiazide 25 MG Oral Tablet"
+      }
+    ]
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "resourceType": "Bundle",
+  "id": "tests-RSH-OSANeverScreened-bundle",
+  "type": "transaction",
+  "entry": [ {
+    "resource": {
+      "resourceType": "Condition",
+      "id": "condition-RSH-OSANeverScreened-1",
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+          "code": "problem-list-item",
+          "display": "Problem List Item"
+        } ],
+        "text": "Problem List Item"
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "59621000",
+          "display": "Essential hypertension (disorder)"
+        } ],
+        "text": "Essential hypertension (disorder)"
+      },
+      "subject": {
+        "reference": "Patient/RSH-OSANeverScreened"
+      },
+      "onsetDateTime": "2017-03-15T15:16:21-05:00",
+      "recordedDate": "2017-03-15T15:16:21-05:00",
+      "note": [ {
+        "text": "Indicates Preexisting Diagnosis of Hypertension"
+      } ]
+    },
+    "request": {
+      "method": "PUT",
+      "url": "Condition/condition-RSH-OSANeverScreened-1"
+    }
+  }, {
+    "resource": {
+      "resourceType": "Observation",
+      "id": "observation-RSH-OSANeverScreened-1",
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "vital-signs",
+          "display": "Vital Signs"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "55284-4",
+          "display": "Blood pressure systolic and diastolic"
+        } ],
+        "text": "Blood pressure systolic and diastolic"
+      },
+      "subject": {
+        "reference": "Patient/RSH-OSANeverScreened"
+      },
+      "effectiveDateTime": "2026-12-15T10:00:00-08:00",
+      "note": [ {
+        "text": "Most recent blood pressure is controlled"
+      } ],
+      "component": [ {
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "8462-4",
+            "display": "Diastolic blood pressure"
+          } ],
+          "text": "Diastolic blood pressure"
+        },
+        "valueQuantity": {
+          "value": 74,
+          "unit": "mm[Hg]",
+          "system": "http://unitsofmeasure.org",
+          "code": "mm[Hg]"
+        }
+      }, {
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "8480-6",
+            "display": "Systolic blood pressure"
+          } ],
+          "text": "Systolic blood pressure"
+        },
+        "valueQuantity": {
+          "value": 122,
+          "unit": "mm[Hg]",
+          "system": "http://unitsofmeasure.org",
+          "code": "mm[Hg]"
+        }
+      } ]
+    },
+    "request": {
+      "method": "PUT",
+      "url": "Observation/observation-RSH-OSANeverScreened-1"
+    }
+  }, {
+    "resource": {
+      "resourceType": "Patient",
+      "id": "RSH-OSANeverScreened",
+      "active": true,
+      "name": [ {
+        "text": "OSA Never Screened",
+        "family": "Never Screened",
+        "given": [ "OSA" ]
+      } ],
+      "gender": "male",
+      "birthDate": "1968-12-05"
+    },
+    "request": {
+      "method": "PUT",
+      "url": "Patient/RSH-OSANeverScreened"
+    }
+  } ]
+}

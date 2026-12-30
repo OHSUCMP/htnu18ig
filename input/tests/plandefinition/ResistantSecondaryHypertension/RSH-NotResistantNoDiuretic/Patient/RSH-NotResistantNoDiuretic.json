@@ -1,0 +1,16 @@
+{
+  "resourceType": "Patient",
+  "id": "RSH-NotResistantNoDiuretic",
+  "active": true,
+  "name": [
+    {
+      "text": "Not Resistant No Diuretic",
+      "family": "Resistant No Diuretic",
+      "given": [
+        "Not"
+      ]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1968-12-05"
+}

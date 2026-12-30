@@ -1,0 +1,16 @@
+{
+  "resourceType": "Patient",
+  "id": "RSH-ExcludedUnder18",
+  "active": true,
+  "name": [
+    {
+      "text": "Excluded Under 18",
+      "family": "Under 18",
+      "given": [
+        "Excluded"
+      ]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "2014-06-15"
+}

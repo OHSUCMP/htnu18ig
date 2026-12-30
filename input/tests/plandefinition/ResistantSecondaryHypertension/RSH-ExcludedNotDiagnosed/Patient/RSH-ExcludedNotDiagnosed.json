@@ -1,0 +1,16 @@
+{
+  "resourceType": "Patient",
+  "id": "RSH-ExcludedNotDiagnosed",
+  "active": true,
+  "name": [
+    {
+      "text": "Excluded Not Diagnosed",
+      "family": "Not Diagnosed",
+      "given": [
+        "Excluded"
+      ]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1968-12-05"
+}

@@ -1,0 +1,16 @@
+{
+  "resourceType": "Patient",
+  "id": "RSH-ResistantControlledFourClasses",
+  "active": true,
+  "name": [
+    {
+      "text": "Resistant Controlled Four Classes",
+      "family": "Controlled Four Classes",
+      "given": [
+        "Resistant"
+      ]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1968-12-05"
+}

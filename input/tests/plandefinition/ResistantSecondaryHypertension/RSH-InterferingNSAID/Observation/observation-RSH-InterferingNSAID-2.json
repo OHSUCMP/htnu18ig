@@ -1,0 +1,36 @@
+{
+  "resourceType": "Observation",
+  "id": "observation-RSH-InterferingNSAID-2",
+  "status": "final",
+  "note": [
+    {
+      "text": "STOP-BANG score in the last 2 years, low risk"
+    }
+  ],
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "survey",
+          "display": "Survey"
+        }
+      ]
+    }
+  ],
+  "code": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "1367637007",
+        "display": "STOP-Bang questionnaire score"
+      }
+    ],
+    "text": "STOP-Bang questionnaire score"
+  },
+  "subject": {
+    "reference": "Patient/RSH-InterferingNSAID"
+  },
+  "effectiveDateTime": "2026-12-01T09:00:00-08:00",
+  "valueInteger": 1
+}

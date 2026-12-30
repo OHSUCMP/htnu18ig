@@ -1,0 +1,25 @@
+{
+  "resourceType": "MedicationRequest",
+  "id": "medicationrequest-RSH-ExcludedHighBPCrisis-1",
+  "note": [
+    {
+      "text": "Active NSAID; would trigger Medication Optimization if the patient were in the population"
+    }
+  ],
+  "status": "active",
+  "intent": "order",
+  "medicationCodeableConcept": {
+    "coding": [
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "code": "197805",
+        "display": "ibuprofen 400 MG Oral Tablet"
+      }
+    ],
+    "text": "ibuprofen 400 MG Oral Tablet"
+  },
+  "subject": {
+    "reference": "Patient/RSH-ExcludedHighBPCrisis"
+  },
+  "authoredOn": "2026-06-15T16:00:00-07:00"
+}

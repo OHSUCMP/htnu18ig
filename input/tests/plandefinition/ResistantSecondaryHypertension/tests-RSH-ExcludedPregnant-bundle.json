@@ -1,0 +1,245 @@
+{
+  "resourceType": "Bundle",
+  "id": "tests-RSH-ExcludedPregnant-bundle",
+  "type": "transaction",
+  "entry": [ {
+    "resource": {
+      "resourceType": "Condition",
+      "id": "condition-RSH-ExcludedPregnant-1",
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+          "code": "problem-list-item",
+          "display": "Problem List Item"
+        } ],
+        "text": "Problem List Item"
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "59621000",
+          "display": "Essential hypertension (disorder)"
+        } ],
+        "text": "Essential hypertension (disorder)"
+      },
+      "subject": {
+        "reference": "Patient/RSH-ExcludedPregnant"
+      },
+      "onsetDateTime": "2022-03-15T15:16:21-07:00",
+      "recordedDate": "2022-03-15T15:16:21-07:00",
+      "note": [ {
+        "text": "Indicates Preexisting Diagnosis of Hypertension"
+      } ]
+    },
+    "request": {
+      "method": "PUT",
+      "url": "Condition/condition-RSH-ExcludedPregnant-1"
+    }
+  }, {
+    "resource": {
+      "resourceType": "Condition",
+      "id": "condition-RSH-ExcludedPregnant-2",
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+          "code": "problem-list-item",
+          "display": "Problem List Item"
+        } ],
+        "text": "Problem List Item"
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "72892002",
+          "display": "Normal pregnancy (finding)"
+        } ],
+        "text": "Normal pregnancy (finding)"
+      },
+      "subject": {
+        "reference": "Patient/RSH-ExcludedPregnant"
+      },
+      "note": [ {
+        "text": "Active pregnancy excludes the patient. Has no onset or recorded date, so it does not expire 42 weeks after a fixed date"
+      } ]
+    },
+    "request": {
+      "method": "PUT",
+      "url": "Condition/condition-RSH-ExcludedPregnant-2"
+    }
+  }, {
+    "resource": {
+      "resourceType": "Condition",
+      "id": "condition-RSH-ExcludedPregnant-3",
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+          "code": "problem-list-item",
+          "display": "Problem List Item"
+        } ],
+        "text": "Problem List Item"
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "43339004",
+          "display": "Hypokalemia (disorder)"
+        } ],
+        "text": "Hypokalemia (disorder)"
+      },
+      "subject": {
+        "reference": "Patient/RSH-ExcludedPregnant"
+      },
+      "onsetDateTime": "2023-06-05T10:00:00-07:00",
+      "recordedDate": "2023-06-05T10:00:00-07:00",
+      "note": [ {
+        "text": "Active hypokalemia; would trigger Secondary Hypertension Evaluation if the patient were in the population"
+      } ]
+    },
+    "request": {
+      "method": "PUT",
+      "url": "Condition/condition-RSH-ExcludedPregnant-3"
+    }
+  }, {
+    "resource": {
+      "resourceType": "MedicationRequest",
+      "id": "medicationrequest-RSH-ExcludedPregnant-1",
+      "status": "active",
+      "intent": "order",
+      "medicationCodeableConcept": {
+        "coding": [ {
+          "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+          "code": "197805",
+          "display": "ibuprofen 400 MG Oral Tablet"
+        } ],
+        "text": "ibuprofen 400 MG Oral Tablet"
+      },
+      "subject": {
+        "reference": "Patient/RSH-ExcludedPregnant"
+      },
+      "authoredOn": "2026-06-15T16:00:00-07:00",
+      "note": [ {
+        "text": "Active NSAID; would trigger Medication Optimization if the patient were in the population"
+      } ]
+    },
+    "request": {
+      "method": "PUT",
+      "url": "MedicationRequest/medicationrequest-RSH-ExcludedPregnant-1"
+    }
+  }, {
+    "resource": {
+      "resourceType": "Observation",
+      "id": "observation-RSH-ExcludedPregnant-1",
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "vital-signs",
+          "display": "Vital Signs"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "55284-4",
+          "display": "Blood pressure systolic and diastolic"
+        } ],
+        "text": "Blood pressure systolic and diastolic"
+      },
+      "subject": {
+        "reference": "Patient/RSH-ExcludedPregnant"
+      },
+      "effectiveDateTime": "2026-12-15T10:00:00-08:00",
+      "note": [ {
+        "text": "Most recent blood pressure is controlled"
+      } ],
+      "component": [ {
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "8462-4",
+            "display": "Diastolic blood pressure"
+          } ],
+          "text": "Diastolic blood pressure"
+        },
+        "valueQuantity": {
+          "value": 74,
+          "unit": "mm[Hg]",
+          "system": "http://unitsofmeasure.org",
+          "code": "mm[Hg]"
+        }
+      }, {
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "8480-6",
+            "display": "Systolic blood pressure"
+          } ],
+          "text": "Systolic blood pressure"
+        },
+        "valueQuantity": {
+          "value": 122,
+          "unit": "mm[Hg]",
+          "system": "http://unitsofmeasure.org",
+          "code": "mm[Hg]"
+        }
+      } ]
+    },
+    "request": {
+      "method": "PUT",
+      "url": "Observation/observation-RSH-ExcludedPregnant-1"
+    }
+  }, {
+    "resource": {
+      "resourceType": "Patient",
+      "id": "RSH-ExcludedPregnant",
+      "active": true,
+      "name": [ {
+        "text": "Excluded Pregnant",
+        "family": "Pregnant",
+        "given": [ "Excluded" ]
+      } ],
+      "gender": "female",
+      "birthDate": "1990-01-01"
+    },
+    "request": {
+      "method": "PUT",
+      "url": "Patient/RSH-ExcludedPregnant"
+    }
+  } ]
+}

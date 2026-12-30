@@ -1,0 +1,16 @@
+{
+  "resourceType": "Patient",
+  "id": "RSH-AllRecommendations",
+  "active": true,
+  "name": [
+    {
+      "text": "All Recommendations",
+      "family": "Recommendations",
+      "given": [
+        "All"
+      ]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1990-06-12"
+}

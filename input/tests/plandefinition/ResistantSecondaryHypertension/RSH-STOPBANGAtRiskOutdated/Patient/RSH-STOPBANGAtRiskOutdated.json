@@ -1,0 +1,16 @@
+{
+  "resourceType": "Patient",
+  "id": "RSH-STOPBANGAtRiskOutdated",
+  "active": true,
+  "name": [
+    {
+      "text": "STOP-BANG At Risk Outdated",
+      "family": "At Risk Outdated",
+      "given": [
+        "STOP-BANG"
+      ]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1968-12-05"
+}

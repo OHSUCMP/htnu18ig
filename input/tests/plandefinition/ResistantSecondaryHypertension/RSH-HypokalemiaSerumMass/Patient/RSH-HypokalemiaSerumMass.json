@@ -1,0 +1,16 @@
+{
+  "resourceType": "Patient",
+  "id": "RSH-HypokalemiaSerumMass",
+  "active": true,
+  "name": [
+    {
+      "text": "Hypokalemia Serum Mass",
+      "family": "Serum Mass",
+      "given": [
+        "Hypokalemia"
+      ]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1968-12-05"
+}

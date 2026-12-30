@@ -1,0 +1,16 @@
+{
+  "resourceType": "Patient",
+  "id": "RSH-IncludedEncounterDiagnosis",
+  "active": true,
+  "name": [
+    {
+      "text": "Included Encounter Diagnosis",
+      "family": "Encounter Diagnosis",
+      "given": [
+        "Included"
+      ]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1968-12-05"
+}

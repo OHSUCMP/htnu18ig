@@ -1,0 +1,52 @@
+{
+  "resourceType": "Condition",
+  "id": "condition-RSH-IncludedEncounterDiagnosis-1",
+  "note": [
+    {
+      "text": "Hypertension is only documented as an encounter diagnosis"
+    }
+  ],
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+          "code": "encounter-diagnosis",
+          "display": "Encounter Diagnosis"
+        }
+      ],
+      "text": "Encounter Diagnosis"
+    }
+  ],
+  "clinicalStatus": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+        "code": "active"
+      }
+    ]
+  },
+  "verificationStatus": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+        "code": "confirmed"
+      }
+    ]
+  },
+  "code": {
+    "coding": [
+      {
+        "system": "http://hl7.org/fhir/sid/icd-10-cm",
+        "code": "I10",
+        "display": "Essential (primary) hypertension"
+      }
+    ],
+    "text": "Essential (primary) hypertension"
+  },
+  "subject": {
+    "reference": "Patient/RSH-IncludedEncounterDiagnosis"
+  },
+  "onsetDateTime": "2017-03-15T15:16:21-05:00",
+  "recordedDate": "2017-03-15T15:16:21-05:00"
+}

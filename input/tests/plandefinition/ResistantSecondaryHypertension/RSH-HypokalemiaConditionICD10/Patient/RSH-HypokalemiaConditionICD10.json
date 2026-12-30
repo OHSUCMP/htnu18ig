@@ -1,0 +1,16 @@
+{
+  "resourceType": "Patient",
+  "id": "RSH-HypokalemiaConditionICD10",
+  "active": true,
+  "name": [
+    {
+      "text": "Hypokalemia Condition ICD10",
+      "family": "Condition ICD10",
+      "given": [
+        "Hypokalemia"
+      ]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1968-12-05"
+}

@@ -1,0 +1,16 @@
+{
+  "resourceType": "Patient",
+  "id": "RSH-NoRecommendations",
+  "active": true,
+  "name": [
+    {
+      "text": "No Recommendations",
+      "family": "Recommendations",
+      "given": [
+        "No"
+      ]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1968-12-05"
+}

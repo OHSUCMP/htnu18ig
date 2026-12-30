@@ -1,0 +1,25 @@
+{
+  "resourceType": "MedicationRequest",
+  "id": "medicationrequest-RSH-AllRecommendations-6",
+  "note": [
+    {
+      "text": "Active Request for medication that may raise blood pressure: stimulants"
+    }
+  ],
+  "status": "active",
+  "intent": "order",
+  "medicationCodeableConcept": {
+    "coding": [
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "code": "1091150",
+        "display": "methylphenidate hydrochloride 10 MG Oral Tablet"
+      }
+    ],
+    "text": "methylphenidate hydrochloride 10 MG Oral Tablet"
+  },
+  "subject": {
+    "reference": "Patient/RSH-AllRecommendations"
+  },
+  "authoredOn": "2026-06-15T16:00:00-07:00"
+}

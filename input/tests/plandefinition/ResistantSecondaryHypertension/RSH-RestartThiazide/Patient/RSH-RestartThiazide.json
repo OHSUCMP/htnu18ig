@@ -1,0 +1,16 @@
+{
+  "resourceType": "Patient",
+  "id": "RSH-RestartThiazide",
+  "active": true,
+  "name": [
+    {
+      "text": "Restart Thiazide",
+      "family": "Thiazide",
+      "given": [
+        "Restart"
+      ]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1968-12-05"
+}

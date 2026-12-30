@@ -1,0 +1,16 @@
+{
+  "resourceType": "Patient",
+  "id": "RSH-ResistantLoopDiuretic",
+  "active": true,
+  "name": [
+    {
+      "text": "Resistant Loop Diuretic",
+      "family": "Loop Diuretic",
+      "given": [
+        "Resistant"
+      ]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1968-12-05"
+}

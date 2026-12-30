@@ -1,0 +1,25 @@
+{
+  "resourceType": "MedicationRequest",
+  "id": "medicationrequest-RSH-NotResistantControlledThreeAgents-2",
+  "note": [
+    {
+      "text": "Active Request for Antihypertensive"
+    }
+  ],
+  "status": "active",
+  "intent": "order",
+  "medicationCodeableConcept": {
+    "coding": [
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "code": "314076",
+        "display": "lisinopril 10 MG Oral Tablet"
+      }
+    ],
+    "text": "lisinopril 10 MG Oral Tablet"
+  },
+  "subject": {
+    "reference": "Patient/RSH-NotResistantControlledThreeAgents"
+  },
+  "authoredOn": "2026-06-15T16:00:00-07:00"
+}

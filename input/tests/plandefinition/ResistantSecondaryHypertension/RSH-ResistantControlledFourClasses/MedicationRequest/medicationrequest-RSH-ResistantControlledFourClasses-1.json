@@ -1,0 +1,25 @@
+{
+  "resourceType": "MedicationRequest",
+  "id": "medicationrequest-RSH-ResistantControlledFourClasses-1",
+  "note": [
+    {
+      "text": "Active Request for Antihypertensive"
+    }
+  ],
+  "status": "active",
+  "intent": "order",
+  "medicationCodeableConcept": {
+    "coding": [
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "code": "2679064",
+        "display": "aprocitentan 12.5 MG Oral Tablet"
+      }
+    ],
+    "text": "aprocitentan 12.5 MG Oral Tablet"
+  },
+  "subject": {
+    "reference": "Patient/RSH-ResistantControlledFourClasses"
+  },
+  "authoredOn": "2026-06-15T16:00:00-07:00"
+}

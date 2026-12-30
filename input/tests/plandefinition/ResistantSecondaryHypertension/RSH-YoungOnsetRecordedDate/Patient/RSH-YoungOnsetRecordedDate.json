@@ -1,0 +1,16 @@
+{
+  "resourceType": "Patient",
+  "id": "RSH-YoungOnsetRecordedDate",
+  "active": true,
+  "name": [
+    {
+      "text": "Young Onset Recorded Date",
+      "family": "Onset Recorded Date",
+      "given": [
+        "Young"
+      ]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1990-06-12"
+}

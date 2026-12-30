@@ -1,0 +1,25 @@
+{
+  "resourceType": "MedicationRequest",
+  "id": "medicationrequest-RSH-InterferingCorticosteroid-1",
+  "note": [
+    {
+      "text": "Active Request for medication that may raise blood pressure: systemic corticosteroids"
+    }
+  ],
+  "status": "active",
+  "intent": "order",
+  "medicationCodeableConcept": {
+    "coding": [
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "code": "198145",
+        "display": "prednisone 10 MG Oral Tablet"
+      }
+    ],
+    "text": "prednisone 10 MG Oral Tablet"
+  },
+  "subject": {
+    "reference": "Patient/RSH-InterferingCorticosteroid"
+  },
+  "authoredOn": "2026-06-15T16:00:00-07:00"
+}

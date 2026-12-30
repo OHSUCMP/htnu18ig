@@ -1,0 +1,25 @@
+{
+  "resourceType": "MedicationRequest",
+  "id": "medicationrequest-RSH-NotRestartDiureticsActive-1",
+  "note": [
+    {
+      "text": "Completed Request for thiazide diuretic, replaced by another thiazide"
+    }
+  ],
+  "status": "completed",
+  "intent": "order",
+  "medicationCodeableConcept": {
+    "coding": [
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "code": "310798",
+        "display": "hydrochlorothiazide 25 MG Oral Tablet"
+      }
+    ],
+    "text": "hydrochlorothiazide 25 MG Oral Tablet"
+  },
+  "subject": {
+    "reference": "Patient/RSH-NotRestartDiureticsActive"
+  },
+  "authoredOn": "2025-06-15T16:00:00-07:00"
+}

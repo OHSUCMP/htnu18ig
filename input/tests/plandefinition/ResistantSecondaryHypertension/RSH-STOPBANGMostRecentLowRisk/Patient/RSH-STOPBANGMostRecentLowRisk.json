@@ -1,0 +1,16 @@
+{
+  "resourceType": "Patient",
+  "id": "RSH-STOPBANGMostRecentLowRisk",
+  "active": true,
+  "name": [
+    {
+      "text": "STOP-BANG Most Recent Low Risk",
+      "family": "Most Recent Low Risk",
+      "given": [
+        "STOP-BANG"
+      ]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1968-12-05"
+}

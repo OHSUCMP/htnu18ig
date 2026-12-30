@@ -1,0 +1,16 @@
+{
+  "resourceType": "Patient",
+  "id": "RSH-HypokalemiaBloodMilliequivalents",
+  "active": true,
+  "name": [
+    {
+      "text": "Hypokalemia Blood Milliequivalents",
+      "family": "Blood Milliequivalents",
+      "given": [
+        "Hypokalemia"
+      ]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1968-12-05"
+}

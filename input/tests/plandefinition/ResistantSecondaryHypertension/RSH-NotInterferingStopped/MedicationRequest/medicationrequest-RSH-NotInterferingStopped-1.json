@@ -1,0 +1,25 @@
+{
+  "resourceType": "MedicationRequest",
+  "id": "medicationrequest-RSH-NotInterferingStopped-1",
+  "note": [
+    {
+      "text": "Stopped Request for NSAID"
+    }
+  ],
+  "status": "stopped",
+  "intent": "order",
+  "medicationCodeableConcept": {
+    "coding": [
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "code": "197805",
+        "display": "ibuprofen 400 MG Oral Tablet"
+      }
+    ],
+    "text": "ibuprofen 400 MG Oral Tablet"
+  },
+  "subject": {
+    "reference": "Patient/RSH-NotInterferingStopped"
+  },
+  "authoredOn": "2025-06-15T16:00:00-07:00"
+}

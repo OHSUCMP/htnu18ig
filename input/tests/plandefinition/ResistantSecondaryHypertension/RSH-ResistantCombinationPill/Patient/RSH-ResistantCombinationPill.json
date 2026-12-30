@@ -1,0 +1,16 @@
+{
+  "resourceType": "Patient",
+  "id": "RSH-ResistantCombinationPill",
+  "active": true,
+  "name": [
+    {
+      "text": "Resistant Combination Pill",
+      "family": "Combination Pill",
+      "given": [
+        "Resistant"
+      ]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1968-12-05"
+}

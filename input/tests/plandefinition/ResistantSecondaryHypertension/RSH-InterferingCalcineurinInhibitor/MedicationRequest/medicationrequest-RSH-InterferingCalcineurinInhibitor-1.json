@@ -1,0 +1,25 @@
+{
+  "resourceType": "MedicationRequest",
+  "id": "medicationrequest-RSH-InterferingCalcineurinInhibitor-1",
+  "note": [
+    {
+      "text": "Active Request for medication that may raise blood pressure: calcineurin inhibitors"
+    }
+  ],
+  "status": "active",
+  "intent": "order",
+  "medicationCodeableConcept": {
+    "coding": [
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "code": "198377",
+        "display": "tacrolimus 1 MG Oral Capsule"
+      }
+    ],
+    "text": "tacrolimus 1 MG Oral Capsule"
+  },
+  "subject": {
+    "reference": "Patient/RSH-InterferingCalcineurinInhibitor"
+  },
+  "authoredOn": "2026-06-15T16:00:00-07:00"
+}

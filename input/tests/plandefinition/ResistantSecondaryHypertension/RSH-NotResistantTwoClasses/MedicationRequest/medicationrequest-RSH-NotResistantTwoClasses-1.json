@@ -1,0 +1,25 @@
+{
+  "resourceType": "MedicationRequest",
+  "id": "medicationrequest-RSH-NotResistantTwoClasses-1",
+  "note": [
+    {
+      "text": "Active diuretic; all diuretics count as one class when above goal"
+    }
+  ],
+  "status": "active",
+  "intent": "order",
+  "medicationCodeableConcept": {
+    "coding": [
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "code": "197499",
+        "display": "chlorthalidone 25 MG Oral Tablet"
+      }
+    ],
+    "text": "chlorthalidone 25 MG Oral Tablet"
+  },
+  "subject": {
+    "reference": "Patient/RSH-NotResistantTwoClasses"
+  },
+  "authoredOn": "2026-06-15T16:00:00-07:00"
+}

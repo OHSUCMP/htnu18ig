@@ -1,0 +1,25 @@
+{
+  "resourceType": "MedicationRequest",
+  "id": "medicationrequest-RSH-InterferingOralContraceptive-1",
+  "note": [
+    {
+      "text": "Active Request for medication that may raise blood pressure: combined oral contraceptives"
+    }
+  ],
+  "status": "active",
+  "intent": "order",
+  "medicationCodeableConcept": {
+    "coding": [
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "code": "748878",
+        "display": "{21 (ethinyl estradiol 0.03 MG / levonorgestrel 0.15 MG Oral Tablet) / 7 (inert ingredients 1 MG Oral Tablet) } Pack"
+      }
+    ],
+    "text": "{21 (ethinyl estradiol 0.03 MG / levonorgestrel 0.15 MG Oral Tablet) / 7 (inert ingredients 1 MG Oral Tablet) } Pack"
+  },
+  "subject": {
+    "reference": "Patient/RSH-InterferingOralContraceptive"
+  },
+  "authoredOn": "2026-06-15T16:00:00-07:00"
+}

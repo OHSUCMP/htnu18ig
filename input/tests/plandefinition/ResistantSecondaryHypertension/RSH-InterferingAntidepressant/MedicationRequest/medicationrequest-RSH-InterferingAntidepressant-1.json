@@ -1,0 +1,25 @@
+{
+  "resourceType": "MedicationRequest",
+  "id": "medicationrequest-RSH-InterferingAntidepressant-1",
+  "note": [
+    {
+      "text": "Active Request for medication that may raise blood pressure: antidepressants"
+    }
+  ],
+  "status": "active",
+  "intent": "order",
+  "medicationCodeableConcept": {
+    "coding": [
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "code": "313586",
+        "display": "venlafaxine 75 MG Oral Tablet"
+      }
+    ],
+    "text": "venlafaxine 75 MG Oral Tablet"
+  },
+  "subject": {
+    "reference": "Patient/RSH-InterferingAntidepressant"
+  },
+  "authoredOn": "2026-06-15T16:00:00-07:00"
+}

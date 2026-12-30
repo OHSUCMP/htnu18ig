@@ -1,0 +1,16 @@
+{
+  "resourceType": "Patient",
+  "id": "RSH-RestartLoop",
+  "active": true,
+  "name": [
+    {
+      "text": "Restart Loop",
+      "family": "Loop",
+      "given": [
+        "Restart"
+      ]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1968-12-05"
+}

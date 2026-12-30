@@ -1,0 +1,16 @@
+{
+  "resourceType": "Patient",
+  "id": "RSH-HypokalemiaConditionBySystemOID",
+  "active": true,
+  "name": [
+    {
+      "text": "Hypokalemia Condition By System OID",
+      "family": "Condition By System OID",
+      "given": [
+        "Hypokalemia"
+      ]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1968-12-05"
+}

@@ -1,0 +1,25 @@
+{
+  "resourceType": "MedicationRequest",
+  "id": "medicationrequest-RSH-ResistantCombinationPill-1",
+  "note": [
+    {
+      "text": "One combination product containing three classes, including a thiazide diuretic"
+    }
+  ],
+  "status": "active",
+  "intent": "order",
+  "medicationCodeableConcept": {
+    "coding": [
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "code": "999967",
+        "display": "amlodipine 5 MG / hydrochlorothiazide 12.5 MG / olmesartan medoxomil 20 MG Oral Tablet"
+      }
+    ],
+    "text": "amlodipine 5 MG / hydrochlorothiazide 12.5 MG / olmesartan medoxomil 20 MG Oral Tablet"
+  },
+  "subject": {
+    "reference": "Patient/RSH-ResistantCombinationPill"
+  },
+  "authoredOn": "2026-06-15T16:00:00-07:00"
+}

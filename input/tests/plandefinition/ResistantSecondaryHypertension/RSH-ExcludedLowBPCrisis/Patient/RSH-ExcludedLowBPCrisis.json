@@ -1,0 +1,16 @@
+{
+  "resourceType": "Patient",
+  "id": "RSH-ExcludedLowBPCrisis",
+  "active": true,
+  "name": [
+    {
+      "text": "Excluded Low BP Crisis",
+      "family": "Low BP Crisis",
+      "given": [
+        "Excluded"
+      ]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1968-12-05"
+}

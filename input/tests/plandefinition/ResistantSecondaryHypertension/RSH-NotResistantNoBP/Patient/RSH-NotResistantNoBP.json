@@ -1,0 +1,16 @@
+{
+  "resourceType": "Patient",
+  "id": "RSH-NotResistantNoBP",
+  "active": true,
+  "name": [
+    {
+      "text": "Not Resistant No BP",
+      "family": "Resistant No BP",
+      "given": [
+        "Not"
+      ]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1968-12-05"
+}

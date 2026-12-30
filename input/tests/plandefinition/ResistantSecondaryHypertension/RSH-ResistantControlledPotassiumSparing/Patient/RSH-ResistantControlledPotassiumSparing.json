@@ -1,0 +1,16 @@
+{
+  "resourceType": "Patient",
+  "id": "RSH-ResistantControlledPotassiumSparing",
+  "active": true,
+  "name": [
+    {
+      "text": "Resistant Controlled Potassium-Sparing",
+      "family": "Controlled Potassium-Sparing",
+      "given": [
+        "Resistant"
+      ]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1968-12-05"
+}

@@ -1,0 +1,16 @@
+{
+  "resourceType": "Patient",
+  "id": "RSH-NotHypokalemiaNormalLabs",
+  "active": true,
+  "name": [
+    {
+      "text": "Not Hypokalemia Normal Labs",
+      "family": "Hypokalemia Normal Labs",
+      "given": [
+        "Not"
+      ]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1968-12-05"
+}

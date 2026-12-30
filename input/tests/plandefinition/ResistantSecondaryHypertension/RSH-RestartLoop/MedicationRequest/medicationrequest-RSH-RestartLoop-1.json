@@ -1,0 +1,25 @@
+{
+  "resourceType": "MedicationRequest",
+  "id": "medicationrequest-RSH-RestartLoop-1",
+  "note": [
+    {
+      "text": "Stopped Request for loop diuretic"
+    }
+  ],
+  "status": "stopped",
+  "intent": "order",
+  "medicationCodeableConcept": {
+    "coding": [
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "code": "310429",
+        "display": "furosemide 20 MG Oral Tablet"
+      }
+    ],
+    "text": "furosemide 20 MG Oral Tablet"
+  },
+  "subject": {
+    "reference": "Patient/RSH-RestartLoop"
+  },
+  "authoredOn": "2025-06-15T16:00:00-07:00"
+}

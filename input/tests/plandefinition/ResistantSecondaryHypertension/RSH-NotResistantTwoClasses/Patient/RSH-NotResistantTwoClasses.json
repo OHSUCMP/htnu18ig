@@ -1,0 +1,16 @@
+{
+  "resourceType": "Patient",
+  "id": "RSH-NotResistantTwoClasses",
+  "active": true,
+  "name": [
+    {
+      "text": "Not Resistant Two Classes",
+      "family": "Resistant Two Classes",
+      "given": [
+        "Not"
+      ]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1968-12-05"
+}

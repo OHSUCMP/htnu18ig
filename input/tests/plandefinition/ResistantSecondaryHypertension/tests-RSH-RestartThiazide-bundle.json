@@ -1,0 +1,240 @@
+{
+  "resourceType": "Bundle",
+  "id": "tests-RSH-RestartThiazide-bundle",
+  "type": "transaction",
+  "entry": [ {
+    "resource": {
+      "resourceType": "Condition",
+      "id": "condition-RSH-RestartThiazide-1",
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+          "code": "problem-list-item",
+          "display": "Problem List Item"
+        } ],
+        "text": "Problem List Item"
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "59621000",
+          "display": "Essential hypertension (disorder)"
+        } ],
+        "text": "Essential hypertension (disorder)"
+      },
+      "subject": {
+        "reference": "Patient/RSH-RestartThiazide"
+      },
+      "onsetDateTime": "2017-03-15T15:16:21-05:00",
+      "recordedDate": "2017-03-15T15:16:21-05:00",
+      "note": [ {
+        "text": "Indicates Preexisting Diagnosis of Hypertension"
+      } ]
+    },
+    "request": {
+      "method": "PUT",
+      "url": "Condition/condition-RSH-RestartThiazide-1"
+    }
+  }, {
+    "resource": {
+      "resourceType": "Medication",
+      "id": "medication-RSH-RestartThiazide-1",
+      "code": {
+        "coding": [ {
+          "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+          "code": "310798",
+          "display": "hydrochlorothiazide 25 MG Oral Tablet"
+        } ]
+      }
+    },
+    "request": {
+      "method": "PUT",
+      "url": "Medication/medication-RSH-RestartThiazide-1"
+    }
+  }, {
+    "resource": {
+      "resourceType": "Medication",
+      "id": "medication-RSH-RestartThiazide-2",
+      "code": {
+        "coding": [ {
+          "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+          "code": "314076",
+          "display": "lisinopril 10 MG Oral Tablet"
+        } ]
+      }
+    },
+    "request": {
+      "method": "PUT",
+      "url": "Medication/medication-RSH-RestartThiazide-2"
+    }
+  }, {
+    "resource": {
+      "resourceType": "MedicationRequest",
+      "id": "medicationrequest-RSH-RestartThiazide-1",
+      "status": "completed",
+      "intent": "order",
+      "medicationReference": {
+        "reference": "Medication/medication-RSH-RestartThiazide-1",
+        "display": "hydrochlorothiazide 25 MG Oral Tablet"
+      },
+      "subject": {
+        "reference": "Patient/RSH-RestartThiazide"
+      },
+      "authoredOn": "2025-06-15T16:00:00-07:00",
+      "note": [ {
+        "text": "Completed Request for thiazide diuretic"
+      } ]
+    },
+    "request": {
+      "method": "PUT",
+      "url": "MedicationRequest/medicationrequest-RSH-RestartThiazide-1"
+    }
+  }, {
+    "resource": {
+      "resourceType": "MedicationRequest",
+      "id": "medicationrequest-RSH-RestartThiazide-2",
+      "status": "active",
+      "intent": "order",
+      "medicationReference": {
+        "reference": "Medication/medication-RSH-RestartThiazide-2",
+        "display": "lisinopril 10 MG Oral Tablet"
+      },
+      "subject": {
+        "reference": "Patient/RSH-RestartThiazide"
+      },
+      "authoredOn": "2026-06-15T16:00:00-07:00",
+      "note": [ {
+        "text": "Active Request for Antihypertensive"
+      } ]
+    },
+    "request": {
+      "method": "PUT",
+      "url": "MedicationRequest/medicationrequest-RSH-RestartThiazide-2"
+    }
+  }, {
+    "resource": {
+      "resourceType": "Observation",
+      "id": "observation-RSH-RestartThiazide-1",
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "vital-signs",
+          "display": "Vital Signs"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "55284-4",
+          "display": "Blood pressure systolic and diastolic"
+        } ],
+        "text": "Blood pressure systolic and diastolic"
+      },
+      "subject": {
+        "reference": "Patient/RSH-RestartThiazide"
+      },
+      "effectiveDateTime": "2026-12-15T10:00:00-08:00",
+      "note": [ {
+        "text": "Most recent blood pressure is controlled"
+      } ],
+      "component": [ {
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "8462-4",
+            "display": "Diastolic blood pressure"
+          } ],
+          "text": "Diastolic blood pressure"
+        },
+        "valueQuantity": {
+          "value": 74,
+          "unit": "mm[Hg]",
+          "system": "http://unitsofmeasure.org",
+          "code": "mm[Hg]"
+        }
+      }, {
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "8480-6",
+            "display": "Systolic blood pressure"
+          } ],
+          "text": "Systolic blood pressure"
+        },
+        "valueQuantity": {
+          "value": 122,
+          "unit": "mm[Hg]",
+          "system": "http://unitsofmeasure.org",
+          "code": "mm[Hg]"
+        }
+      } ]
+    },
+    "request": {
+      "method": "PUT",
+      "url": "Observation/observation-RSH-RestartThiazide-1"
+    }
+  }, {
+    "resource": {
+      "resourceType": "Observation",
+      "id": "observation-RSH-RestartThiazide-2",
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "survey",
+          "display": "Survey"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "1367637007",
+          "display": "STOP-Bang questionnaire score"
+        } ],
+        "text": "STOP-Bang questionnaire score"
+      },
+      "subject": {
+        "reference": "Patient/RSH-RestartThiazide"
+      },
+      "effectiveDateTime": "2026-12-01T09:00:00-08:00",
+      "valueInteger": 1,
+      "note": [ {
+        "text": "STOP-BANG score in the last 2 years, low risk"
+      } ]
+    },
+    "request": {
+      "method": "PUT",
+      "url": "Observation/observation-RSH-RestartThiazide-2"
+    }
+  }, {
+    "resource": {
+      "resourceType": "Patient",
+      "id": "RSH-RestartThiazide",
+      "active": true,
+      "name": [ {
+        "text": "Restart Thiazide",
+        "family": "Thiazide",
+        "given": [ "Restart" ]
+      } ],
+      "gender": "male",
+      "birthDate": "1968-12-05"
+    },
+    "request": {
+      "method": "PUT",
+      "url": "Patient/RSH-RestartThiazide"
+    }
+  } ]
+}

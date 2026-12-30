@@ -1,0 +1,202 @@
+{
+  "resourceType": "Bundle",
+  "id": "tests-RSH-HypokalemiaBloodMilliequivalents-bundle",
+  "type": "transaction",
+  "entry": [ {
+    "resource": {
+      "resourceType": "Condition",
+      "id": "condition-RSH-HypokalemiaBloodMilliequivalents-1",
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+          "code": "problem-list-item",
+          "display": "Problem List Item"
+        } ],
+        "text": "Problem List Item"
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "59621000",
+          "display": "Essential hypertension (disorder)"
+        } ],
+        "text": "Essential hypertension (disorder)"
+      },
+      "subject": {
+        "reference": "Patient/RSH-HypokalemiaBloodMilliequivalents"
+      },
+      "onsetDateTime": "2017-03-15T15:16:21-05:00",
+      "recordedDate": "2017-03-15T15:16:21-05:00",
+      "note": [ {
+        "text": "Indicates Preexisting Diagnosis of Hypertension"
+      } ]
+    },
+    "request": {
+      "method": "PUT",
+      "url": "Condition/condition-RSH-HypokalemiaBloodMilliequivalents-1"
+    }
+  }, {
+    "resource": {
+      "resourceType": "Observation",
+      "id": "observation-RSH-HypokalemiaBloodMilliequivalents-1",
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "vital-signs",
+          "display": "Vital Signs"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "55284-4",
+          "display": "Blood pressure systolic and diastolic"
+        } ],
+        "text": "Blood pressure systolic and diastolic"
+      },
+      "subject": {
+        "reference": "Patient/RSH-HypokalemiaBloodMilliequivalents"
+      },
+      "effectiveDateTime": "2026-12-15T10:00:00-08:00",
+      "note": [ {
+        "text": "Most recent blood pressure is controlled"
+      } ],
+      "component": [ {
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "8462-4",
+            "display": "Diastolic blood pressure"
+          } ],
+          "text": "Diastolic blood pressure"
+        },
+        "valueQuantity": {
+          "value": 74,
+          "unit": "mm[Hg]",
+          "system": "http://unitsofmeasure.org",
+          "code": "mm[Hg]"
+        }
+      }, {
+        "code": {
+          "coding": [ {
+            "system": "http://loinc.org",
+            "code": "8480-6",
+            "display": "Systolic blood pressure"
+          } ],
+          "text": "Systolic blood pressure"
+        },
+        "valueQuantity": {
+          "value": 122,
+          "unit": "mm[Hg]",
+          "system": "http://unitsofmeasure.org",
+          "code": "mm[Hg]"
+        }
+      } ]
+    },
+    "request": {
+      "method": "PUT",
+      "url": "Observation/observation-RSH-HypokalemiaBloodMilliequivalents-1"
+    }
+  }, {
+    "resource": {
+      "resourceType": "Observation",
+      "id": "observation-RSH-HypokalemiaBloodMilliequivalents-2",
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "survey",
+          "display": "Survey"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "1367637007",
+          "display": "STOP-Bang questionnaire score"
+        } ],
+        "text": "STOP-Bang questionnaire score"
+      },
+      "subject": {
+        "reference": "Patient/RSH-HypokalemiaBloodMilliequivalents"
+      },
+      "effectiveDateTime": "2026-12-01T09:00:00-08:00",
+      "valueInteger": 1,
+      "note": [ {
+        "text": "STOP-BANG score in the last 2 years, low risk"
+      } ]
+    },
+    "request": {
+      "method": "PUT",
+      "url": "Observation/observation-RSH-HypokalemiaBloodMilliequivalents-2"
+    }
+  }, {
+    "resource": {
+      "resourceType": "Observation",
+      "id": "observation-RSH-HypokalemiaBloodMilliequivalents-3",
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "6298-4",
+          "display": "Potassium [Moles/volume] in Blood"
+        } ],
+        "text": "Potassium [Moles/volume] in Blood"
+      },
+      "subject": {
+        "reference": "Patient/RSH-HypokalemiaBloodMilliequivalents"
+      },
+      "effectiveDateTime": "2026-12-10T09:00:00-08:00",
+      "valueQuantity": {
+        "value": 3.4,
+        "unit": "mEq/L",
+        "system": "http://unitsofmeasure.org",
+        "code": "meq/L"
+      },
+      "note": [ {
+        "text": "Potassium below 3.5 mEq/L in the last year"
+      } ]
+    },
+    "request": {
+      "method": "PUT",
+      "url": "Observation/observation-RSH-HypokalemiaBloodMilliequivalents-3"
+    }
+  }, {
+    "resource": {
+      "resourceType": "Patient",
+      "id": "RSH-HypokalemiaBloodMilliequivalents",
+      "active": true,
+      "name": [ {
+        "text": "Hypokalemia Blood Milliequivalents",
+        "family": "Blood Milliequivalents",
+        "given": [ "Hypokalemia" ]
+      } ],
+      "gender": "male",
+      "birthDate": "1968-12-05"
+    },
+    "request": {
+      "method": "PUT",
+      "url": "Patient/RSH-HypokalemiaBloodMilliequivalents"
+    }
+  } ]
+}

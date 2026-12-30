@@ -1,0 +1,13 @@
+{
+  "resourceType": "Medication",
+  "id": "medication-RSH-ResistantLoopDiuretic-2",
+  "code": {
+    "coding": [
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "code": "866924",
+        "display": "metoprolol tartrate 25 MG Oral Tablet"
+      }
+    ]
+  }
+}

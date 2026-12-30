@@ -1,0 +1,13 @@
+{
+  "resourceType": "Medication",
+  "id": "medication-RSH-RestartThiazide-2",
+  "code": {
+    "coding": [
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "code": "314076",
+        "display": "lisinopril 10 MG Oral Tablet"
+      }
+    ]
+  }
+}

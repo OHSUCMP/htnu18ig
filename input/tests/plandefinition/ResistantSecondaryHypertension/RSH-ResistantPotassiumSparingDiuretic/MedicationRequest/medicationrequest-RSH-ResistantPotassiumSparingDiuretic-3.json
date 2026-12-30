@@ -1,0 +1,25 @@
+{
+  "resourceType": "MedicationRequest",
+  "id": "medicationrequest-RSH-ResistantPotassiumSparingDiuretic-3",
+  "note": [
+    {
+      "text": "Active Request for Antihypertensive"
+    }
+  ],
+  "status": "active",
+  "intent": "order",
+  "medicationCodeableConcept": {
+    "coding": [
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "code": "197626",
+        "display": "doxazosin 2 MG Oral Tablet"
+      }
+    ],
+    "text": "doxazosin 2 MG Oral Tablet"
+  },
+  "subject": {
+    "reference": "Patient/RSH-ResistantPotassiumSparingDiuretic"
+  },
+  "authoredOn": "2026-06-15T16:00:00-07:00"
+}

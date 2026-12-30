@@ -1,0 +1,13 @@
+{
+  "resourceType": "Medication",
+  "id": "medication-RSH-ResistantLoopDiuretic-3",
+  "code": {
+    "coding": [
+      {
+        "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+        "code": "884173",
+        "display": "clonidine hydrochloride 0.1 MG Oral Tablet"
+      }
+    ]
+  }
+}

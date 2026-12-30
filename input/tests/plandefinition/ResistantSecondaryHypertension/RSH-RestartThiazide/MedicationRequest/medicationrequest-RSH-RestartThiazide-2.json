@@ -1,0 +1,19 @@
+{
+  "resourceType": "MedicationRequest",
+  "id": "medicationrequest-RSH-RestartThiazide-2",
+  "note": [
+    {
+      "text": "Active Request for Antihypertensive"
+    }
+  ],
+  "status": "active",
+  "intent": "order",
+  "medicationReference": {
+    "reference": "Medication/medication-RSH-RestartThiazide-2",
+    "display": "lisinopril 10 MG Oral Tablet"
+  },
+  "subject": {
+    "reference": "Patient/RSH-RestartThiazide"
+  },
+  "authoredOn": "2026-06-15T16:00:00-07:00"
+}

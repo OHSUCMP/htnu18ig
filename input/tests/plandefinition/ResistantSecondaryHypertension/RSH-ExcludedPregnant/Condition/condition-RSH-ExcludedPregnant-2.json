@@ -1,0 +1,50 @@
+{
+  "resourceType": "Condition",
+  "id": "condition-RSH-ExcludedPregnant-2",
+  "note": [
+    {
+      "text": "Active pregnancy excludes the patient. Has no onset or recorded date, so it does not expire 42 weeks after a fixed date"
+    }
+  ],
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+          "code": "problem-list-item",
+          "display": "Problem List Item"
+        }
+      ],
+      "text": "Problem List Item"
+    }
+  ],
+  "clinicalStatus": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+        "code": "active"
+      }
+    ]
+  },
+  "verificationStatus": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+        "code": "confirmed"
+      }
+    ]
+  },
+  "code": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "72892002",
+        "display": "Normal pregnancy (finding)"
+      }
+    ],
+    "text": "Normal pregnancy (finding)"
+  },
+  "subject": {
+    "reference": "Patient/RSH-ExcludedPregnant"
+  }
+}

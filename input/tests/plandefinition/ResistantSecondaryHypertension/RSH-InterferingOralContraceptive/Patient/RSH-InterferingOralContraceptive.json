@@ -1,0 +1,16 @@
+{
+  "resourceType": "Patient",
+  "id": "RSH-InterferingOralContraceptive",
+  "active": true,
+  "name": [
+    {
+      "text": "Interfering Oral Contraceptive",
+      "family": "Oral Contraceptive",
+      "given": [
+        "Interfering"
+      ]
+    }
+  ],
+  "gender": "female",
+  "birthDate": "1984-04-20"
+}

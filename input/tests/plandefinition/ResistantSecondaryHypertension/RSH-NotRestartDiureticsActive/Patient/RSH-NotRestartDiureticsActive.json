@@ -1,0 +1,16 @@
+{
+  "resourceType": "Patient",
+  "id": "RSH-NotRestartDiureticsActive",
+  "active": true,
+  "name": [
+    {
+      "text": "Not Restart Diuretics Active",
+      "family": "Restart Diuretics Active",
+      "given": [
+        "Not"
+      ]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1968-12-05"
+}

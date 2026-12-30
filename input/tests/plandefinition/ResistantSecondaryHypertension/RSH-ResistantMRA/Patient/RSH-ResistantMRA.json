@@ -1,0 +1,16 @@
+{
+  "resourceType": "Patient",
+  "id": "RSH-ResistantMRA",
+  "active": true,
+  "name": [
+    {
+      "text": "Resistant Mineralocorticoid Receptor Antagonist",
+      "family": "Mineralocorticoid Receptor Antagonist",
+      "given": [
+        "Resistant"
+      ]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1968-12-05"
+}

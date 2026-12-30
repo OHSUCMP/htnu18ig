@@ -1,0 +1,16 @@
+{
+  "resourceType": "Patient",
+  "id": "RSH-ResistantThreeClasses",
+  "active": true,
+  "name": [
+    {
+      "text": "Resistant Three Classes",
+      "family": "Three Classes",
+      "given": [
+        "Resistant"
+      ]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1968-12-05"
+}

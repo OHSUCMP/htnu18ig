@@ -1,0 +1,19 @@
+{
+  "resourceType": "MedicationRequest",
+  "id": "medicationrequest-RSH-ResistantLoopDiuretic-3",
+  "note": [
+    {
+      "text": "Active Request for Antihypertensive"
+    }
+  ],
+  "status": "active",
+  "intent": "order",
+  "medicationReference": {
+    "reference": "Medication/medication-RSH-ResistantLoopDiuretic-3",
+    "display": "clonidine hydrochloride 0.1 MG Oral Tablet"
+  },
+  "subject": {
+    "reference": "Patient/RSH-ResistantLoopDiuretic"
+  },
+  "authoredOn": "2026-06-15T16:00:00-07:00"
+}
