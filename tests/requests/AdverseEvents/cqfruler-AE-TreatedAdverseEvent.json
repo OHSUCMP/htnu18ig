@@ -245,6 +245,7 @@
             "resource": {
               "resourceType": "AdverseEvent",
               "id": "adverseevent-AE-TreatedAdverseEvent-1",
+              "actuality": "actual",
               "subject": {
                 "reference": "Patient/AE-TreatedAdverseEvent"
               },
@@ -289,6 +290,7 @@
             "resource": {
               "resourceType": "AdverseEvent",
               "id": "adverseevent-AE-TreatedAdverseEvent-2",
+              "actuality": "actual",
               "subject": {
                 "reference": "Patient/AE-TreatedAdverseEvent"
               },
