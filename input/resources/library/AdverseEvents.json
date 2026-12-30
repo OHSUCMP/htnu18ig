@@ -11,6 +11,14 @@
   "version": "0.1",
   "name": "AdverseEvents",
   "title": "Adverse Event Logic",
+  "status": "active",
+  "type": {
+    "coding": [ {
+      "system": "http://terminology.hl7.org/CodeSystem/library-type",
+      "code": "logic-library",
+      "display": "Logic Library"
+    } ]
+  },
   "description": "Decision logic for identifying recent adverse reactions that may be related to hypertension medications",
   "relatedArtifact": [ {
     "type": "depends-on",

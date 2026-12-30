@@ -32,6 +32,13 @@
       "system": "http://hl7.org/fhir/usage-context-type",
       "code": "focus",
       "display": "Clinical Focus"
+    },
+    "valueCodeableConcept": {
+      "coding": [ {
+        "system": "http://snomed.info/sct",
+        "code": "371622005",
+        "display": "Elevated BP without HTN diagnosis"
+      } ]
     }
   } ],
   "jurisdiction": [ {

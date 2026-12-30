@@ -11,6 +11,14 @@
   "version": "0.1",
   "name": "HypertensiveEmergency",
   "title": "Very High Blood Pressure Alert Logic",
+  "status": "active",
+  "type": {
+    "coding": [ {
+      "system": "http://terminology.hl7.org/CodeSystem/library-type",
+      "code": "logic-library",
+      "display": "Logic Library"
+    } ]
+  },
   "description": "Decision logic for identifying a recent very high blood pressure",
   "relatedArtifact": [ {
     "type": "depends-on",

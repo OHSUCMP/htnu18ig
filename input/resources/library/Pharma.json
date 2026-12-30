@@ -11,6 +11,14 @@
   "version": "0.1",
   "name": "Pharma",
   "title": "Therapy - Medicines Logic",
+  "status": "active",
+  "type": {
+    "coding": [ {
+      "system": "http://terminology.hl7.org/CodeSystem/library-type",
+      "code": "logic-library",
+      "display": "Logic Library"
+    } ]
+  },
   "description": "Decision logic for recommendations concerning hypertension medications",
   "relatedArtifact": [ {
     "type": "depends-on",

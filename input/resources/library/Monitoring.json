@@ -11,6 +11,14 @@
   "version": "0.1",
   "name": "Monitoring",
   "title": "Monitoring Logic",
+  "status": "active",
+  "type": {
+    "coding": [ {
+      "system": "http://terminology.hl7.org/CodeSystem/library-type",
+      "code": "logic-library",
+      "display": "Logic Library"
+    } ]
+  },
   "description": "Decision logic for monitoring progress in a patient previously diagnosed with hypertension",
   "relatedArtifact": [ {
     "type": "depends-on",

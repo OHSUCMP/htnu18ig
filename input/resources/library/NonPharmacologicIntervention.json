@@ -11,6 +11,14 @@
   "version": "0.1",
   "name": "NonPharmacologicIntervention",
   "title": "Non-medicinal Therapy Logic",
+  "status": "active",
+  "type": {
+    "coding": [ {
+      "system": "http://terminology.hl7.org/CodeSystem/library-type",
+      "code": "logic-library",
+      "display": "Logic Library"
+    } ]
+  },
   "description": "Decision logic for providing tailored lifestyle recommendations based on patient behaviors.",
   "relatedArtifact": [ {
     "type": "depends-on",

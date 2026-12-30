@@ -11,6 +11,14 @@
   "version": "0.1",
   "name": "OHSUHTNCommon",
   "title": "Common Logic",
+  "status": "active",
+  "type": {
+    "coding": [ {
+      "system": "http://terminology.hl7.org/CodeSystem/library-type",
+      "code": "logic-library",
+      "display": "Logic Library"
+    } ]
+  },
   "description": "Common logic spanning multiple interventions.",
   "relatedArtifact": [ {
     "type": "depends-on",
