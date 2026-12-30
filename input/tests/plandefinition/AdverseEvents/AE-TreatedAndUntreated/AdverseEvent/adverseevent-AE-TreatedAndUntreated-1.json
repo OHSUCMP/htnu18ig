@@ -1,6 +1,7 @@
 {
   "resourceType": "AdverseEvent",
   "id": "adverseevent-AE-TreatedAndUntreated-1",
+  "actuality": "actual",
   "subject": {
     "reference": "Patient/AE-TreatedAndUntreated"
   },
