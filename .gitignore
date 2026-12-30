@@ -34,3 +34,5 @@ Thumbs.db
 /specification/debugging/cqfruler-input
 /specification/debugging/tests
 /input/tests/**/*PHI*
+
+bundles/
