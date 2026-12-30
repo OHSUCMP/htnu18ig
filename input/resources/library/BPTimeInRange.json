@@ -10,6 +10,16 @@
   "url": "http://fhir.org/guides/ohsuhypertensionig/Library/BPTimeInRange",
   "version": "1.0.0",
   "name": "BPTimeInRange",
+  "title": "Blood Pressure Time-in-Range Logic",
+  "status": "active",
+  "type": {
+    "coding": [ {
+      "system": "http://terminology.hl7.org/CodeSystem/library-type",
+      "code": "logic-library",
+      "display": "Logic Library"
+    } ]
+  },
+  "description": "Decision logic for reporting the percentage of time that blood pressure is in range",
   "relatedArtifact": [ {
     "type": "depends-on",
     "display": "FHIR model information",
