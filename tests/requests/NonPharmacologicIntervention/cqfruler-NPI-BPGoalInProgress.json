@@ -339,7 +339,7 @@
           {
             "resource": {
               "resourceType": "Observation",
-              "id": "observation-NPI-AlcoholModerationReminder-13",
+              "id": "observation-NPI-BPGoalInProgress-13",
               "status": "final",
               "note": [
                 {
@@ -377,7 +377,7 @@
                 "text": "Blood Pressure"
               },
               "subject": {
-                "reference": "Patient/NPI-AlcoholModerationReminder"
+                "reference": "Patient/NPI-BPGoalInProgress"
               },
               "effectiveDateTime": "2023-11-17T15:16:21-05:00",
               "component": [
@@ -427,7 +427,7 @@
           {
             "resource": {
               "resourceType": "Observation",
-              "id": "observation-NPI-AlcoholModerationReminder-12",
+              "id": "observation-NPI-BPGoalInProgress-12",
               "status": "final",
               "note": [
                 {
@@ -465,7 +465,7 @@
                 "text": "Blood Pressure"
               },
               "subject": {
-                "reference": "Patient/NPI-AlcoholModerationReminder"
+                "reference": "Patient/NPI-BPGoalInProgress"
               },
               "effectiveDateTime": "2023-11-12T15:16:21-05:00",
               "component": [
@@ -603,7 +603,7 @@
           {
             "resource": {
               "resourceType": "Observation",
-              "id": "observation-NPI-AlcoholModerationReminder-11",
+              "id": "observation-NPI-BPGoalInProgress-11",
               "status": "final",
               "note": [
                 {
@@ -641,7 +641,7 @@
                 "text": "Blood Pressure"
               },
               "subject": {
-                "reference": "Patient/NPI-AlcoholModerationReminder"
+                "reference": "Patient/NPI-BPGoalInProgress"
               },
               "effectiveDateTime": "2023-11-04T15:16:21-05:00",
               "component": [
@@ -691,7 +691,7 @@
           {
             "resource": {
               "resourceType": "Observation",
-              "id": "observation-NPI-AlcoholModerationReminder-10",
+              "id": "observation-NPI-BPGoalInProgress-10",
               "status": "final",
               "note": [
                 {
@@ -729,7 +729,7 @@
                 "text": "Blood Pressure"
               },
               "subject": {
-                "reference": "Patient/NPI-AlcoholModerationReminder"
+                "reference": "Patient/NPI-BPGoalInProgress"
               },
               "effectiveDateTime": "2023-10-26T15:16:21-05:00",
               "component": [
@@ -867,7 +867,7 @@
           {
             "resource": {
               "resourceType": "Observation",
-              "id": "observation-NPI-AlcoholModerationReminder-9",
+              "id": "observation-NPI-BPGoalInProgress-9",
               "status": "final",
               "note": [
                 {
@@ -905,7 +905,7 @@
                 "text": "Blood Pressure"
               },
               "subject": {
-                "reference": "Patient/NPI-AlcoholModerationReminder"
+                "reference": "Patient/NPI-BPGoalInProgress"
               },
               "effectiveDateTime": "2023-10-13T15:16:21-05:00",
               "component": [

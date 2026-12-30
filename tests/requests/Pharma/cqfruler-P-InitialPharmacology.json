@@ -209,7 +209,7 @@
           {
             "resource": {
               "resourceType": "MedicationRequest",
-              "id": "medicationrequest-P-InitialPharmacology-3",
+              "id": "medicationrequest-P-InitialPharmacology-4",
               "note": [
                 {
                   "text": "Active Request for Medication using CodeableConcept - Not an Antihypertensive"
@@ -265,7 +265,7 @@
           {
             "resource": {
               "resourceType": "MedicationRequest",
-              "id": "medicationrequest-P-InitialPharmacology-1",
+              "id": "medicationrequest-P-InitialPharmacology-2",
               "note": [
                 {
                   "text": "Completed Request"
